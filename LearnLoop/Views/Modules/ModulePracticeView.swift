@@ -72,7 +72,7 @@ struct ModulePracticeView: View {
                 BadgePill(text: question.kind.label, color: accentColor)
                 Spacer()
                 Button {
-                    progressStore.toggleMistakeBookmark(question.id)
+                    progressStore.toggleMistakeBookmark(questionId: question.id)
                 } label: {
                     let saved = progressStore.isInMistakeNotebook(question.id)
                     Label(saved ? "已在错题本" : "标为不懂", systemImage: saved ? "bookmark.fill" : "bookmark")

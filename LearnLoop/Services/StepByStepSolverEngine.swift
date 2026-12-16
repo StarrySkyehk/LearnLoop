@@ -184,7 +184,6 @@ enum StepByStepSolverEngine {
         let minusB = -b
 
         if abs(delta) < 1e-9 {
-            let root = minusB / twoA
             let exactRoot = formatExactAndDecimal(numerator: minusB, denominator: twoA)
             steps.append(TutorialStep(
                 id: "quad-3",
@@ -279,7 +278,6 @@ enum StepByStepSolverEngine {
         // Wait: if b1 is 0 or b2 is 0, handle directly!
         if abs(b1) < 1e-9 {
             let xVal = c1 / a1
-            let yVal = (c2 - a2 * xVal) / b2
             let xText = formatExactAndDecimal(numerator: c1, denominator: a1)
             let yText = formatExactAndDecimal(numerator: c2 - a2 * xVal, denominator: b2)
             steps.append(TutorialStep(
@@ -314,7 +312,6 @@ enum StepByStepSolverEngine {
 
         if abs(b2) < 1e-9 {
             let xVal = c2 / a2
-            let yVal = (c1 - a1 * xVal) / b1
             let xText = formatExactAndDecimal(numerator: c2, denominator: a2)
             let yText = formatExactAndDecimal(numerator: c1 - a1 * xVal, denominator: b1)
             steps.append(TutorialStep(

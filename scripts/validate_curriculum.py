@@ -20,6 +20,7 @@ FORBIDDEN_IOS17_APIS = [
     "MeshGradient",
     ".containerRelativeFrame",
     ".scrollTargetBehavior",
+    ".navigationDestination(item:",
 ]
 
 errors = []

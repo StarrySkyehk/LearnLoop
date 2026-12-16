@@ -4,7 +4,6 @@ struct RoadmapView: View {
     @EnvironmentObject private var repository: CurriculumRepository
     @EnvironmentObject private var progressStore: UserProgressStore
 
-    @State private var selectedModule: MathModule? = nil
     @State private var showGeneralAITutor: Bool = false
 
     var body: some View {
@@ -27,7 +26,7 @@ struct RoadmapView: View {
             }
             .background(AppTheme.groupedBackground)
             .navigationTitle("LearnLoop DSE 数学")
-            .navigationDestination(item: $selectedModule) { module in
+            .navigationDestination(for: MathModule.self) { module in
                 ModuleDetailView(module: module)
             }
             .sheet(isPresented: $showGeneralAITutor) {
@@ -102,9 +101,7 @@ struct RoadmapView: View {
 
     private func nextStepCTACard(module: MathModule) -> some View {
         let color = AppTheme.color(named: module.accentColorName)
-        return Button {
-            selectedModule = module
-        } label: {
+        return NavigationLink(value: module) {
             HStack(spacing: 14) {
                 Image(systemName: module.iconName)
                     .font(.title2.weight(.bold))
@@ -183,9 +180,7 @@ struct RoadmapView: View {
             .padding(.top, 4)
 
             ForEach(stageModules) { module in
-                Button {
-                    selectedModule = module
-                } label: {
+                NavigationLink(value: module) {
                     RoadmapModuleRow(module: module, progress: progressStore.moduleProgress(for: module))
                 }
                 .buttonStyle(.plain)
