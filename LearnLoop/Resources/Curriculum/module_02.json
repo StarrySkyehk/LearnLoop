@@ -1,0 +1,495 @@
+{
+  "id": "mod-02",
+  "order": 2,
+  "stage": "secureTwo",
+  "title": "主项变换（Paper 1 第2题 必拿3分）",
+  "englishTitle": "Change of Subject",
+  "dsePaperTerms": ["令 x 成為公式的主項 Make x the subject of the formula"],
+  "dseWeight": "Paper 1 第2题必考 3分 + Paper 2 必考 2分",
+  "targetMinutes": 25,
+  "iconName": "arrow.left.arrow.right",
+  "accentColorName": "indigo",
+  "prerequisiteNote": "只要会第 0 章的「拆括号」和「移项过桥」，就能像玩拼图一样把目标字母单独孤立出来！",
+  "introSummary": "「令 x 成为主项」翻译成人话就是：把这条公式拆拆补补，最后写成「x = 一大堆不含 x 的东西」。不管原题长得多吓人，永远只有固定 4 步：去分母 → 拆括号 → x全放左边 → 抽公因子除过去！",
+  "lessons": [
+    {
+      "id": "m2-l1",
+      "title": "第1课：什么叫「主项」？",
+      "plainAnalogy": "「主项 (Subject)」就是一个人住大豪宅：等号左边【只准住目标字母自己】，而且右边【绝对不能再出现目标字母】！",
+      "coreFormula": "目标格式：  目标字母 = 只含其他字母和数字的式子",
+      "symbolExplanation": "例如题干叫你「Make k the subject（令 k 成为主项）」，你的终极目标就是写出 k = ...，且等号右边不能有任何 k。",
+      "miniDemo": [
+        "合格：k = 3m + 2（左边只有 k，右边完全没有 k）",
+        "不合格：k = 3m + k（右边还躲着一个 k，没做完！）",
+        "不合格：2k = 3m + 1（左边还粘着 2，必须把 2 除过去！）"
+      ],
+      "dumbMistakeWarning": "如果题目叫你「令 x 成为主项」，千万别最后写成 x = 5 + 2x 就交卷！只要等号右边还有 x，就是没分家干净！"
+    },
+    {
+      "id": "m2-l2",
+      "title": "第2课：万能四步拆弹法（解决 95% DSE 主项题）",
+      "plainAnalogy": "拆快递流程：① 看到分数线先把分母乘去对面（拆外箱）；② 有括号就乘开（拆气泡膜）；③ 把所有带目标字母的项搬到等号左边，其他的搬右边（分家）；④ 如果左边不止一项有目标字母，把目标字母抽公因子提出来，再把括号整个除过去！",
+      "coreFormula": "① 乘走分母  →  ② 拆括号  →  ③ 目标放左、杂物放右  →  ④ 抽目标字母再除过去",
+      "symbolExplanation": "第④步叫「抽公因子 (Factorize)」，例如 ak + bk = k(a + b)，这样两个 k 就变回一个 k，再把 (a + b) 除过去就大功告成！",
+      "miniDemo": [
+        "例子：ak - 3k = 5  →  把 k 抽出来变 k(a - 3) = 5  →  除过去 k = [[5|a - 3]]",
+        "例子：[[2x + 1|y]] = 3  →  把分母 y 乘去右边得 2x + 1 = 3y  →  2x = 3y - 1  →  x = [[3y - 1|2]]"
+      ],
+      "dumbMistakeWarning": "把分母 y 乘到右边时，记住右边【整边】都要乘以 y（如果右边有两项记得加括号），不要只乘第一项！"
+    },
+    {
+      "id": "m2-l3",
+      "title": "第3课：两个分数相等怎么办？（交叉相乘神技）",
+      "plainAnalogy": "如果等号左边是一个大分数，右边也是一个大分数（或者把右边整数看成 [[数字|1]]），直接画一个大「×」交叉相乘，分母一秒钟全部消失！",
+      "coreFormula": "[[A|B]] = [[C|D]]   ⇒   A × D = B × C",
+      "symbolExplanation": "左边分子乘右边分母 = 左边分母乘右边分子；如果分子或分母有加减号，相乘时一定要加括号！",
+      "miniDemo": [
+        "例子：[[a + 2|b]] = [[3|c]]",
+        "交叉相乘：c(a + 2) = 3b（a + 2 必须加括号！）",
+        "拆开：ac + 2c = 3b"
+      ],
+      "dumbMistakeWarning": "交叉相乘时，分子如果像 a + 2 有两项，忘记加括号就会变成 ca + 2 而不是 c(a + 2)，少乘了一个 c！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m2-ex1",
+      "title": "例题1：只出现一次目标字母的基础题",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "令 y 成為公式 3x + 2y = 8 的主項。",
+      "questionDecoder": [
+        { "examTerm": "令 y 成為主項", "plainMeaning": "目标是把公式改成 y = ... 的样子" }
+      ],
+      "strategyOverview": "这里 y 只出现了一次，就像普通解方程一样把不带 y 的 3x 移去右边，再除以 2 即可。",
+      "steps": [
+        {
+          "id": "m2-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "把不带 y 的 3x 移过等号去右边",
+          "beforeExpression": "3x + 2y = 8",
+          "operationBadge": "+3x 过桥变 -3x",
+          "afterExpression": "2y = 8 - 3x",
+          "plainExplanation": "我们要留 y 在左边，所以把多余的 +3x 搬到右边变成 -3x。",
+          "ultraBasicNote": "记住：3x 前面没写符号就是 +3x，搬过去等号右边就要变成 -3x。8 留在右边没动，符号不变。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 y 前面的倍数 2 除到右边去",
+          "beforeExpression": "2y = 8 - 3x",
+          "operationBadge": "两边同时除以 2",
+          "afterExpression": "y = [[8 - 3x|2]]",
+          "plainExplanation": "右边是一个整体 (8 - 3x)，所以直接一条长分数线写上除以 2 即可（也可以拆成 4 - [[3x|2]]，但合在一起写最不容易错！）。",
+          "ultraBasicNote": "很多人会只把 8 除以 2 而忘记 3x 也要除以 2！记住用一条长分数线把右边整个包起来除以 2，永远不会错！",
+          "pitfallAlert": "千万不能写成 y = 4 - 3x（漏除了 3x）！"
+        },
+        {
+          "id": "m2-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "最后检查：左边只有 y，右边没有 y",
+          "beforeExpression": "y = [[8 - 3x|2]]",
+          "operationBadge": "检查完毕",
+          "afterExpression": "y = [[8 - 3x|2]]",
+          "plainExplanation": "完全符合主项要求，3 分轻松到手。",
+          "ultraBasicNote": "写成 y = [[8 - 3x|2]] 或 y = 4 - [[3|2]]x 都是 DSE 标准满分答案。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "y = [[8 - 3x|2]]",
+      "dseMarkingTip": "遇到有除法的最后一步，强烈建议整边拉一条长分数线，不要自己拆开约分，避免只约一半丢分。"
+    },
+    {
+      "id": "m2-ex2",
+      "title": "例题2：真题经典（出现两次目标字母 + 分母）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "考慮公式 [[3(a + b)|a - 1]] = 2。令 a 成為上述公式的主項。",
+      "questionDecoder": [
+        { "examTerm": "令 a 成為主項", "plainMeaning": "a 同时出现在分子和分母！别慌，按四步拆弹法来！" }
+      ],
+      "strategyOverview": "四步：去分母 → 拆括号 → a放左、数字放右 → 抽公因子 a 再除过去。",
+      "steps": [
+        {
+          "id": "m2-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "第1步：把分母 (a - 1) 整个乘去等号右边",
+          "beforeExpression": "[[3(a + b)|a - 1]] = 2",
+          "operationBadge": "两边乘以 (a - 1)",
+          "afterExpression": "3(a + b) = 2(a - 1)",
+          "plainExplanation": "分母 (a - 1) 移去右边变成乘号，记住要给 (a - 1) 加上括号！",
+          "ultraBasicNote": "为什么要给 (a - 1) 加括号？因为分母是一个整体，2 要乘以整个分母，不能只乘以 a 写成 2a - 1！",
+          "pitfallAlert": "这里如果不加括号写成 2a - 1，整题后面全错！"
+        },
+        {
+          "id": "m2-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "第2步：把左右两边的括号全部拆开",
+          "beforeExpression": "3(a + b) = 2(a - 1)",
+          "operationBadge": "分配律展开",
+          "afterExpression": "3a + 3b = 2a - 2",
+          "plainExplanation": "左边 3×a + 3×b = 3a + 3b；右边 2×a + 2×(-1) = 2a - 2。",
+          "ultraBasicNote": "每个括号里面有两项，外面的数要分别乘两次。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "第3步：分家（带 a 的全去左，不带 a 的全去右）",
+          "beforeExpression": "3a + 3b = 2a - 2",
+          "operationBadge": "+2a 过桥变 -2a；+3b 过桥变 -3b",
+          "afterExpression": "3a - 2a = -2 - 3b",
+          "plainExplanation": "右边的 2a 搬去左边变成 -2a；左边的 +3b 搬去右边变成 -3b。",
+          "ultraBasicNote": "原本在右边的 -2 没搬家，所以它前面的负号照旧留着。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-ex2-s4",
+          "stepNumber": 4,
+          "actionTitle": "第4步：合并 3a - 2a，得出结果",
+          "beforeExpression": "3a - 2a = -2 - 3b",
+          "operationBadge": "3a - 2a = a",
+          "afterExpression": "a = -2 - 3b（或 -(3b + 2)）",
+          "plainExplanation": "左边刚好 3 个 a 减 2 个 a 只剩 1 个 a，直接出答案！",
+          "ultraBasicNote": "如果左边不是刚好能减（例如 ax - 2x），就需要把 x 抽出来写成 x(a - 2)，再除过去。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "a = -2 - 3b",
+      "dseMarkingTip": "Paper 1 主项变换永远按「去分母→拆括号→分家→抽因子」走，哪怕最后算错一小步，前两步照样能拿 2 分！"
+    },
+    {
+      "id": "m2-ex3",
+      "title": "例题3：必须抽公因子的进阶主项题",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "令 k 成為公式 m = [[2k + 3|k - 4]] 的主項。",
+      "questionDecoder": [
+        { "examTerm": "令 k 成為主項", "plainMeaning": "最后要把式子写成 k = (只含 m 和数字的式子)" }
+      ],
+      "strategyOverview": "先去分母，拆括号后把带 k 的搬到左边，这里 k 和 mk 不能直接加减，必须用「抽公因子 k(m - 2)」合并成一个 k！",
+      "steps": [
+        {
+          "id": "m2-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "去分母：把 (k - 4) 乘去左边并拆括号",
+          "beforeExpression": "m = [[2k + 3|k - 4]]",
+          "operationBadge": "m(k - 4) = 2k + 3",
+          "afterExpression": "mk - 4m = 2k + 3",
+          "plainExplanation": "分母 (k - 4) 乘去左边变成 m(k - 4)，拆括号得 mk - 4m。",
+          "ultraBasicNote": "注意 m × k 写成 mk，m × (-4) 写成 -4m。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "分家：所有带 k 的放左边，没 k 的放右边",
+          "beforeExpression": "mk - 4m = 2k + 3",
+          "operationBadge": "+2k 过桥变 -2k；-4m 过桥变 +4m",
+          "afterExpression": "mk - 2k = 4m + 3",
+          "plainExplanation": "把右边的 2k 搬到左边变 -2k，左边的 -4m 搬到右边变 +4m。",
+          "ultraBasicNote": "现在左边全都有 k，右边全都没有 k！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "关键一步：抽公因子把两个 k 变成一个 k",
+          "beforeExpression": "mk - 2k = 4m + 3",
+          "operationBadge": "抽走 k，剩下放括号里",
+          "afterExpression": "k(m - 2) = 4m + 3",
+          "plainExplanation": "mk 抽走 k 剩 m，-2k 抽走 k 剩 -2，变成 k(m - 2)。",
+          "ultraBasicNote": "如果不确定抽对了没有，在心里倒乘回去检验：k × m - k × 2 = mk - 2k，一模一样就对了！",
+          "pitfallAlert": "没有这一步抽公因子，就无法把 k 单独解放出来！"
+        },
+        {
+          "id": "m2-ex3-s4",
+          "stepNumber": 4,
+          "actionTitle": "把括号 (m - 2) 整个除到右边去",
+          "beforeExpression": "k(m - 2) = 4m + 3",
+          "operationBadge": "两边除以 (m - 2)",
+          "afterExpression": "k = [[4m + 3|m - 2]]",
+          "plainExplanation": "k 旁边乘着 (m - 2)，直接把 (m - 2) 整块扔去右边分母！",
+          "ultraBasicNote": "注意此时右边分子分母上的 m 不能约分，因为上面和下面都有加减号锁住了！",
+          "pitfallAlert": "千万不能把上面的 4m 和下面的 m 乱约分！"
+        }
+      ],
+      "finalAnswer": "k = [[4m + 3|m - 2]]",
+      "dseMarkingTip": "「分家 → 抽公因子 → 除过去」是 DSE 主项变换 3 分题和 4 分题的必胜套路，练熟它等于白送分！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m2-q1",
+      "kind": "guidedStep",
+      "prompt": "要令 a 成为公式 [[a + 5|b]] = c 的主项，第一步把分母 b 乘去右边后应该是什么？",
+      "options": ["a + 5 = bc", "a + 5b = c", "a = bc + 5", "a + 5 = [[c|b]]"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "完全正确！左边整个在分数线上面，两边乘以 b 消掉左边分母，右边变成 bc。",
+        "左边乘以 b 是为了跟分母 b 约分消掉的，所以左边的 a + 5 不会多出 b，右边才会多乘一个 b！",
+        "你顺手把 +5 也移过去了，但移过去应该变 -5（a = bc - 5），不能变 +5！",
+        "b 本来在左边做分母（除法），移去右边要变成乘法（× b），不是除法！"
+      ],
+      "hint1Idea": "分母 b 在左边当除法，想消掉它就在等号两边同时乘以 b。",
+      "hint2FirstStep": "左边乘 b 刚好跟分母 b 抵消只剩 a + 5；右边 c 乘以 b 变成 bc。",
+      "solutionSteps": [
+        {
+          "id": "m2-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "两边同时乘以分母 b",
+          "beforeExpression": "[[a + 5|b]] = c",
+          "operationBadge": "左边消掉 b，右边 × b",
+          "afterExpression": "a + 5 = bc",
+          "plainExplanation": "直接得到 a + 5 = bc。",
+          "ultraBasicNote": "分子原本的 +5 只是在拆外箱（去分母），所以这一步还不用动 +5。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "如果要继续求主项 a",
+          "beforeExpression": "a + 5 = bc",
+          "operationBadge": "+5 移右边变 -5",
+          "afterExpression": "a = bc - 5",
+          "plainExplanation": "题目只问第一步，所以选 A (a + 5 = bc)。",
+          "ultraBasicNote": "一步一脚印，先去分母再移项绝对不会出错。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认选项",
+          "beforeExpression": "a + 5 = bc",
+          "operationBadge": "核对",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "很棒！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "a + 5 = bc",
+      "dseTakeaway": "遇到一整个大分数，永远第一步先把分母乘去对面。"
+    },
+    {
+      "id": "m2-q2",
+      "kind": "guidedStep",
+      "prompt": "化到这一步：ax - 4x = 7 + b，如果要求的主项是 x，下一步应该怎么抽公因子？",
+      "options": ["x(a + 4) = 7 + b", "x(a - 4) = 7 + b", "(a - 4x) = 7 + b", "x = [[7 + b|a + 4]]"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "左边原本是减号 (- 4x)，抽走 x 之后括号里应该保留减号 (a - 4)，不是加号！",
+        "太对了！ax 抽走 x 剩 a，-4x 抽走 x 剩 -4，所以是 x(a - 4) = 7 + b！",
+        "第二个 x 没有被抽出来，两边必须把所有 x 合并成唯一一个 x。",
+        "分母符号抄反啦，原本是 -4x 不是 +4x。"
+      ],
+      "hint1Idea": "把 ax 和 -4x 里的 x 拿出来放到括号外面，看看括号里还剩什么（连同符号）。",
+      "hint2FirstStep": "x( ? ) = 7 + b，用乘法分配律检查括号里是不是等于 ax - 4x。",
+      "solutionSteps": [
+        {
+          "id": "m2-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "提取公因子 x",
+          "beforeExpression": "ax - 4x = 7 + b",
+          "operationBadge": "抽出共同的 x",
+          "afterExpression": "x(a - 4) = 7 + b",
+          "plainExplanation": "把两项里都有的 x 提出来写在括号前面。",
+          "ultraBasicNote": "倒回去乘检验：x × a - x × 4 = ax - 4x，完全正确。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "顺便看看最后一步答案",
+          "beforeExpression": "x(a - 4) = 7 + b",
+          "operationBadge": "除以 (a - 4)",
+          "afterExpression": "x = [[7 + b|a - 4]]",
+          "plainExplanation": "下一步除过去就是 x = [[7 + b|a - 4]]。",
+          "ultraBasicNote": "一步一步写，稳得不行。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "核对选项",
+          "beforeExpression": "x(a - 4) = 7 + b",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "记住抽公因子就是把合并不了的字母绑在一起。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x(a - 4) = 7 + b",
+      "dseTakeaway": "左边同时有几个带 x 的不同字母项时，用 x(...) 抽出公因子。"
+    },
+    {
+      "id": "m2-q3",
+      "kind": "dseDrill",
+      "prompt": "令 x 成為公式 y = [[4x - 3|5]] 的主項。",
+      "options": ["x = [[5y + 3|4]]", "x = [[5y - 3|4]]", "x = [[y + 3|20]]", "x = [[5(y + 3)|4]]"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "完全正确！5y = 4x - 3 → 5y + 3 = 4x → x = [[5y + 3|4]]！",
+        "把 -3 移去对面时忘记变号啦！-3 过桥要变成 +3。",
+        "去分母后应该是 5y = 4x - 3，先把 -3 移去 5y 那边，不能先乘 4×5。",
+        "只有 5y 需要乘 5，那个 -3 本来就在分数线上面，跟 5 约掉了，不能乘以 5！"
+      ],
+      "hint1Idea": "先把分母 5 乘去左边，再把 -3 移过去变 +3，最后除以 4。",
+      "hint2FirstStep": "第一步：5y = 4x - 3。",
+      "solutionSteps": [
+        {
+          "id": "m2-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "去分母：两边乘以 5",
+          "beforeExpression": "y = [[4x - 3|5]]",
+          "operationBadge": "5 乘去左边",
+          "afterExpression": "5y = 4x - 3",
+          "plainExplanation": "左边变成 5y，右边分母 5 消失。",
+          "ultraBasicNote": "分子的 4x - 3 照抄。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 -3 移项并交换左右（让 x 在左）",
+          "beforeExpression": "5y = 4x - 3",
+          "operationBadge": "-3 过桥变 +3",
+          "afterExpression": "4x = 5y + 3",
+          "plainExplanation": "把 -3 搬去 5y 那边变成 5y + 3 = 4x，左右对调写成 4x = 5y + 3。",
+          "ultraBasicNote": "等号左右整边一起互换（A = B 写成 B = A）不需要变任何符号！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "两边除以 4",
+          "beforeExpression": "4x = 5y + 3",
+          "operationBadge": "两边 ÷ 4",
+          "afterExpression": "x = [[5y + 3|4]]",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "整边拉长分数线除以 4 最保险。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = [[5y + 3|4]]",
+      "dseTakeaway": "A = B 整体左右掉头时不用变号，单一项跨过等号才变号。"
+    },
+    {
+      "id": "m2-q4",
+      "kind": "dseDrill",
+      "prompt": "令 p 成為公式 [[1|p]] + [[1|q]] = 2 的主項。",
+      "options": ["p = [[1|2 - q]]", "p = [[q|2q - 1]]", "p = [[1|2]] - q", "p = [[2q - 1|q]]"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "千万不能直接把每个分数各自上下颠倒！[[1|p]] + [[1|q]] = 2 绝对不能直接翻成 p + q = [[1|2]]！",
+        "高手！先把 [[1|p]] = 2 - [[1|q]] = [[2q - 1|q]]，再左右同时倒转得 p = [[q|2q - 1]]（或者全式乘 pq 也可）！",
+        "又中了“各自倒转”的圈套！分数相加必须先通分（或全式乘 pq）才能倒转。",
+        "最后一步忘记把 [[1|p]] 倒转成 p 了，你算出的是 [[1|p]] 的值而不是 p！"
+      ],
+      "hint1Idea": "绝招：先把 [[1|q]] 移去右边并通分合并成一个大分数，然后左右两边同时上下倒转！",
+      "hint2FirstStep": "第一步：[[1|p]] = 2 - [[1|q]] = [[2q|q]] - [[1|q]] = [[2q - 1|q]]。",
+      "solutionSteps": [
+        {
+          "id": "m2-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "把没有 p 的 [[1|q]] 移到右边",
+          "beforeExpression": "[[1|p]] + [[1|q]] = 2",
+          "operationBadge": "过桥变减",
+          "afterExpression": "[[1|p]] = 2 - [[1|q]]",
+          "plainExplanation": "先把不带 p 的分数移去右边。",
+          "ultraBasicNote": "也可以全式乘以 pq：q + p = 2pq → p - 2pq = -q → p(1 - 2q) = -q，两种方法答案等价！",
+          "pitfallAlert": "绝对不能直接把每一项分别翻过来写成 p + q = 1/2！"
+        },
+        {
+          "id": "m2-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "把右边通分合并成「单一分数」",
+          "beforeExpression": "[[1|p]] = 2 - [[1|q]]",
+          "operationBadge": "把 2 写成 [[2q|q]]",
+          "afterExpression": "[[1|p]] = [[2q - 1|q]]",
+          "plainExplanation": "2 等于 [[2q|q]]，分母一样就可以合并成 [[2q - 1|q]]。",
+          "ultraBasicNote": "只有右边合并成了一个分数后，左右两边的倒数才相等。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "左右两边同时上下颠倒",
+          "beforeExpression": "[[1|p]] = [[2q - 1|q]]",
+          "operationBadge": "分子分母互换",
+          "afterExpression": "p = [[q|2q - 1]]",
+          "plainExplanation": "[[1|p]] 倒转变成 p，右边倒转变成 [[q|2q - 1]]，选 B！",
+          "ultraBasicNote": "可以代入 p=1, q=1 测试：1 + 1 = 2；代入公式 p = 1/(2-1) = 1，完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "p = [[q|2q - 1]]",
+      "dseTakeaway": "遇到 [[1|p]] + [[1|q]]，绝对不能直接把每项各自倒转！要先通分或全式乘 pq。"
+    },
+    {
+      "id": "m2-q5",
+      "kind": "dseDrill",
+      "prompt": "令 b 成為公式 a(b - 3) = 2b + c 的主項。",
+      "options": ["b = [[3a + c|a - 2]]", "b = [[c - 3a|a - 2]]", "b = [[3a + c|a + 2]]", "b = [[3 + c|a - 2]]"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "漂亮！ab - 3a = 2b + c → ab - 2b = 3a + c → b(a - 2) = 3a + c → b = [[3a + c|a - 2]]！",
+        "把 -3a 从左边搬到右边时忘记变号啦！-3a 过桥要变 +3a。",
+        "右边的 2b 搬到左边时要变 -2b，抽公因子后分母是 a - 2，不是 a + 2。",
+        "拆括号 a(b - 3) 时漏乘了 -3！记住 a 要乘以括号里的每一项：ab - 3a。"
+      ],
+      "hint1Idea": "套用万能四步：先拆左边括号 → 把带 b 的都搬去左边，不带 b 的搬去右边 → 抽公因子 b → 除过去。",
+      "hint2FirstStep": "第一步：ab - 3a = 2b + c。",
+      "solutionSteps": [
+        {
+          "id": "m2-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆开左边的括号",
+          "beforeExpression": "a(b - 3) = 2b + c",
+          "operationBadge": "a×b - a×3",
+          "afterExpression": "ab - 3a = 2b + c",
+          "plainExplanation": "展开成 ab - 3a = 2b + c。",
+          "ultraBasicNote": "不能漏乘 -3！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "分家：b 放左，非 b 放右",
+          "beforeExpression": "ab - 3a = 2b + c",
+          "operationBadge": "2b 过左变 -2b；-3a 过右变 +3a",
+          "afterExpression": "ab - 2b = 3a + c",
+          "plainExplanation": "所有带 b 的已经在左边，没有 b 的全部在右边。",
+          "ultraBasicNote": "每次移项只改过桥那几项的符号。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m2-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "抽公因子 b 后除过去",
+          "beforeExpression": "b(a - 2) = 3a + c",
+          "operationBadge": "两边 ÷ (a - 2)",
+          "afterExpression": "b = [[3a + c|a - 2]]",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "这就是近几年 DSE Paper 1 第 2 题的原味题型！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "b = [[3a + c|a - 2]]",
+      "dseTakeaway": "牢记四步口诀：去分母 → 拆括号 → 分家 → 抽因子除过去。"
+    }
+  ],
+  "calculatorTip": {
+    "title": "代入随机数字法，10秒验算主项变换有没有写错！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "把主项变换当成「代入数值测试」",
+    "buttonSequence": ["3", "×", "(", "5", "+", "2", ")", "÷", "(", "5", "-", "1", ")"],
+    "readingGuide": "比如把 a=5, b=2 代入原题的公式算出一个值（例如 m = 5.25），再把算出来的 m=5.25 和 b=2 代回你的答案式子，看算出来的 a 是不是刚好等于 5！如果等于 5，你的主项变换 100% 正确！",
+    "warningNote": "测试时尽量选 2, 3, 5 这种普通数字，避开 0 和 1。"
+  },
+  "examCheatNotes": [
+    "等号左边只能留目标字母，右边绝对不能再出现目标字母！",
+    "分母移去对面时，如果对面有数字或算式，一定要加括号再乘。",
+    "目标字母出现两次以上：分家放一边 → 抽公因子提出来 → 把括号整个踢去分母。",
+    "做完一定要检查：负号过桥有没有变正，正号过桥有没有变负。"
+  ]
+}

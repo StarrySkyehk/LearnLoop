@@ -1,0 +1,492 @@
+{
+  "id": "mod-11",
+  "order": 11,
+  "stage": "pushThree",
+  "title": "率、比与变分（冲 3 必拿大题！）",
+  "englishTitle": "Rate, Ratio & Variation",
+  "dsePaperTerms": [
+    "正變 Direct variation",
+    "反變 Inverse variation",
+    "聯變 Joint variation",
+    "部分變 Partial variation",
+    "比 Ratio (a : b)"
+  ],
+  "dseWeight": "Paper 1 必考 4–5分 + Paper 2 必考 4分",
+  "targetMinutes": 25,
+  "iconName": "arrow.triangle.branch",
+  "accentColorName": "orange",
+  "prerequisiteNote": "「变分 (Variation)」是全港补习老师公认的冲 3 第一神题！套路死板到极点，永远只有三行字：设 k 写公式 → 代已知数求 k → 代新数求答案！",
+  "introSummary": "如果你觉得几何太难看图，这一章的【比 (Ratio)】和【变分 (Variation)】绝对是你的救命稻草！Paper 1 每年必出一道 4–5 分的部分变分（Partial variation）大题，连着两步直接套进联立方程（第6章学过的），会做就稳稳比别人多拿 5 分！",
+  "lessons": [
+    {
+      "id": "m11-l1",
+      "title": "第1课：比 (Ratio) 的「k 份大法」",
+      "plainAnalogy": "看到 a : b = 3 : 5，翻译成人话就是「a 有 3 份，b 有 5 份」！千万别直接当成 a=3, b=5，最安全的做法是设【每份是 k】：a = 3k，b = 5k！",
+      "coreFormula": "若 a : b = 3 : 5  ⇒  设 a = 3k, b = 5k；\n若遇到 2a = 3b  ⇒  交叉写比：a : b = 3 : 2",
+      "symbolExplanation": "如果出现连比（例如已知 a:b = 2:3 且 b:c = 4:5），找到共同桥梁 b，把 3 和 4 通分变成一样的 12（第一对乘 4 → 8:12，第二对乘 3 → 12:15），合起来就是 a:b:c = 8:12:15！",
+      "miniDemo": [
+        "例子1：甲和乙按 2 : 3 分 $500 → 共 2+3=5 份 → 每份 k = 500÷5 = $100 → 甲=$200, 乙=$300",
+        "例子2：3x = 4y → 问 x : y = ? → 交叉看系数：x 配 4，y 配 3 → x : y = 4 : 3！（验算：3×4 = 4×3 = 12）"
+      ],
+      "dumbMistakeWarning": "遇到 3x = 4y 求 x : y 时，千万别顺着抄成 3 : 4！记住交叉对调，也可以代入检验：3×3 ≠ 4×4，而 3×4 = 4×3！"
+    },
+    {
+      "id": "m11-l2",
+      "title": "第2课：变分三兄弟——正变、反变、联变",
+      "plainAnalogy": "「变分」就像买奶茶：\n• 【正变 (varies directly as x)】：买越多杯付越多钱，乘在分子上 → y = kx。\n• 【反变 (varies inversely as x)】：人越多平分蛋糕每人拿越少，放在分母上 → y = [[k|x]]。\n• 【联变 (varies jointly)】：同时跟几个东西有关，全乘在 k 后面！",
+      "coreFormula": "正变：y = kx；   反变：y = [[k|x]]；   联变：z = kxy；   （其中 k ≠ 0 是非零常数！）",
+      "symbolExplanation": "看到「隨 x² 正變 (directly as x²)」，那就写 y = kx²（别漏掉平方！）；看到「隨 √x 反變」，就写 y = [[k|√x]]。",
+      "miniDemo": [
+        "步骤① 翻译写式子（必须写清楚「其中 k 为非零常数 / k ≠ 0」）",
+        "步骤② 代入题干给的一组已知数字算出 k = ?",
+        "步骤③ 把算出来的 k 塞回公式，再代新的数算出答案！"
+      ],
+      "dumbMistakeWarning": "在 Paper 1 写变分题的第一行，如果只写 y = kx 却漏写「其中 k 为非零常数 (where k is a non-zero constant)」，或者直接用「∝」符号不写等号和 k，可能会被扣掉 1 分定义分！"
+    },
+    {
+      "id": "m11-l3",
+      "title": "第3课：DSE Paper 1 必考大题——部分变 (Partial Variation)",
+      "plainAnalogy": "打出租车（的士）：一上车不管走不走先收 $29 起步价（固定不变的常数 k₁），然后每多走 1 公里再加 $10（正变部分 k₂x）。合起来车费 C = k₁ + k₂x！这就叫「部分为常数，另一部分随 x 正变」！",
+      "coreFormula": "C = k₁ + k₂x （注意这里有两个不同的常数 k₁ 和 k₂，千万不能都写成 k！）",
+      "symbolExplanation": "因为有两个未知常数 k₁ 和 k₂，题目一定会给你两组数据，让你列两条方程做一次超简单的联立方程（第 6 章）求出 k₁ 和 k₂！",
+      "miniDemo": [
+        "翻译：「y 一部分为常数，另一部分随 x² 正变」 →  y = k₁ + k₂x²",
+        "翻译：「y 一部分随 x 正变，另一部分随 √x 正变」 →  y = k₁x + k₂√x",
+        "必须注明：其中 k₁, k₂ 为非零常数！"
+      ],
+      "dumbMistakeWarning": "部分变里两个常数必须用不同的名字（k₁ 和 k₂，或者 a 和 b）！全写成同一个 k 会直接死翘翘！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m11-ex1",
+      "title": "例题1：正变与反变三步法",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "已知 y 隨 x² 正變，且當 x = 3 時，y = 36。\n(a) 以 x 表示 y。\n(b) 當 x = 5 時，求 y 的值。",
+      "questionDecoder": [
+        { "examTerm": "隨 x² 正變", "plainMeaning": "立刻写成 y = kx²（注意有平方！）" },
+        { "examTerm": "以 x 表示 y", "plainMeaning": "算出 k 之后，把 y = (数字)x² 这条式子写出来" }
+      ],
+      "strategyOverview": "严格走三步：设 k 写公式 → 代 x=3, y=36 求 k → 代 x=5 求 y。",
+      "steps": [
+        {
+          "id": "m11-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "设 k 写出公式",
+          "beforeExpression": "y 隨 x² 正變",
+          "operationBadge": "设非零常数 k",
+          "afterExpression": "y = kx²（其中 k ≠ 0）",
+          "plainExplanation": "直接写出 y = kx²。",
+          "ultraBasicNote": "加上「其中 k 为非零常数」保住定义分。",
+          "pitfallAlert": "别忘记 x 上的平方 ²！"
+        },
+        {
+          "id": "m11-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "代入 x = 3, y = 36 求出 k",
+          "beforeExpression": "y = kx²",
+          "operationBadge": "x=3, y=36",
+          "afterExpression": "36 = k(3²)  →  36 = 9k  →  k = 4",
+          "plainExplanation": "3 的平方是 9，所以 9k = 36，除以 9 得 k = 4。因此 (a) 问答案是 y = 4x²。",
+          "ultraBasicNote": "3² 是 3 × 3 = 9，不是 3 × 2 = 6！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "做 (b) 问：把 x = 5 代入 y = 4x²",
+          "beforeExpression": "y = 4x²",
+          "operationBadge": "代 x = 5",
+          "afterExpression": "y = 4(5²) = 4 × 25 = 100",
+          "plainExplanation": "5² = 25，再乘以 4 等于 100。",
+          "ultraBasicNote": "先算乘方 5²=25，再乘 4（不要先算 4×5=20 再平方成 400！）。",
+          "pitfallAlert": "先乘方后乘法！绝对不能算成 (4×5)² = 400！"
+        }
+      ],
+      "finalAnswer": "(a) y = 4x²；  (b) y = 100",
+      "dseMarkingTip": "只写出 y = kx² 并代入 36 = k(3²) 就能先拿 2 分！"
+    },
+    {
+      "id": "m11-ex2",
+      "title": "例题2：DSE Paper 1 必考部分变大题（4-5分！）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "製作一個蛋糕的成本 $C 為兩部分之和：一部分為常數，另一部分隨蛋糕半徑 r cm 的平方正變。\n當 r = 10 時，C = 70；當 r = 20 時，C = 190。\n(a) 以 r 表示 C。\n(b) 求製作一個半徑為 12 cm 的蛋糕的成本。",
+      "questionDecoder": [
+        { "examTerm": "一部分為常數，另一部分隨 r² 正變", "plainMeaning": "公式模板：C = k₁ + k₂r²" },
+        { "examTerm": "給了兩組 (r, C)", "plainMeaning": "代入两组数字，列出联立方程，两条直接相减一秒消掉 k₁！" }
+      ],
+      "strategyOverview": "写出 C = k₁ + k₂r² → 代入两组数 → (2) - (1) 秒杀消掉 k₁ 算出 k₂ → 代回求 k₁ → 算 r=12！",
+      "steps": [
+        {
+          "id": "m11-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "设 k₁ 和 k₂，写出部分变公式",
+          "beforeExpression": "一部分常数，另一部分随 r² 正变",
+          "operationBadge": "用两个不同常数",
+          "afterExpression": "C = k₁ + k₂r²（其中 k₁, k₂ 为非零常数）",
+          "plainExplanation": "常数部分写 k₁，正变部分写 k₂r²。",
+          "ultraBasicNote": "只要写了这一行，就已经拿到第 1 分 (A1)！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "把两组数 (10, 70) 和 (20, 190) 代入，列两条方程",
+          "beforeExpression": "r=10, C=70； r=20, C=190",
+          "operationBadge": "10²=100；20²=400",
+          "afterExpression": "(1) k₁ + 100k₂ = 70\n(2) k₁ + 400k₂ = 190",
+          "plainExplanation": "第一组得 k₁ + 100k₂ = 70；第二组得 k₁ + 400k₂ = 190。",
+          "ultraBasicNote": "k₁ 前面全都是 1，两条式子相减必定瞬间消掉 k₁！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "用 (2) - (1) 消掉 k₁，求出 k₂ 和 k₁",
+          "beforeExpression": "(k₁ + 400k₂) - (k₁ + 100k₂) = 190 - 70",
+          "operationBadge": "300k₂ = 120",
+          "afterExpression": "k₂ = [[120|300]] = 0.4；  k₁ = 70 - 100(0.4) = 30",
+          "plainExplanation": "算出 k₂ = 0.4（或 [[2|5]]），代回 (1) 算出 k₁ = 70 - 40 = 30。所以 (a) 问公式是 C = 30 + 0.4r²！",
+          "ultraBasicNote": "同样可以用 Casio EQN 联立模式 (a₁=1, b₁=100, c₁=70...) 验算一下！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-ex2-s4",
+          "stepNumber": 4,
+          "actionTitle": "做 (b) 问：代入 r = 12 算成本",
+          "beforeExpression": "C = 30 + 0.4r²",
+          "operationBadge": "r = 12 → 12² = 144",
+          "afterExpression": "C = 30 + 0.4 × 144 = 30 + 57.6 = $87.6",
+          "plainExplanation": "用计算器一按 30 + 0.4 × 12² = 87.6，所以成本为 $87.6！",
+          "ultraBasicNote": "写完检查：r=12 比 10 大比 20 小，成本 $87.6 确实落在 $70 和 $190 之间，非常合理！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) C = 30 + 0.4r²；  (b) $87.6",
+      "dseMarkingTip": "部分变几乎年年 Paper 1 出 4–5 分，只要套住「C = k₁ + k₂... → 联立相减」这个死模板，稳拿满分！"
+    },
+    {
+      "id": "m11-ex3",
+      "title": "例题3：DSE Paper 2 必考「百分数联变题」（赋 1 法秒杀！）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "已知 z 隨 x 正變且隨 y 反變。若 x 增加 20% 且 y 減少 20%，求 z 的百分數變化。",
+      "questionDecoder": [
+        { "examTerm": "隨 x 正變且隨 y 反變", "plainMeaning": "x 放分子，y 放分母：z = [[kx|y]]" },
+        { "examTerm": "x 增加 20%, y 減少 20%", "plainMeaning": "直接设原本的 k=1, x=1, y=1（则原本 z=1）！新的 x=1.2, 新的 y=0.8！" }
+      ],
+      "strategyOverview": "遇到完全没给数字的变分百分数题，全部字母原本都设成 1，直接按计算器算新 z 是几！",
+      "steps": [
+        {
+          "id": "m11-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "写出公式，并把原来的数全部设成 1",
+          "beforeExpression": "z = [[kx|y]]",
+          "operationBadge": "神技：设 k=1, 原x=1, 原y=1",
+          "afterExpression": "原 z = [[1×1|1]] = 1",
+          "plainExplanation": "原本所有数都是 1，算起来零难度！",
+          "ultraBasicNote": "因为 k 是常数，不管怎么变 k 都不会变，所以把 k 也一直当 1 就好！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "代入变化后的新 x 和新 y",
+          "beforeExpression": "x 增加 20% → 新x = 1.2；  y 减少 20% → 新y = 0.8",
+          "operationBadge": "代入新数字",
+          "afterExpression": "新 z = [[1.2|0.8]] = 1.5",
+          "plainExplanation": "用计算器按 1.2 ÷ 0.8 = 1.5！",
+          "ultraBasicNote": "这里最容易出错的地方是 y 在分母所以要除以 0.8，不能乘以 0.8。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "对比新 z (1.5) 和原 z (1)",
+          "beforeExpression": "从 1 变成 1.5",
+          "operationBadge": "(1.5 - 1) ÷ 1 × 100%",
+          "afterExpression": "增加了 50%",
+          "plainExplanation": "1.5 比 1 多了 0.5，也就是增加了 50%！",
+          "ultraBasicNote": "如果算出来是 0.85，比 1 少了 0.15，那就是减少了 15%。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "增加了 50%",
+      "dseMarkingTip": "Paper 2 遇到变分百分数变化题，无脑设原本全为 1，10 秒用计算器搞定！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m11-q1",
+      "kind": "guidedStep",
+      "prompt": "甲和乙按 3 : 7 的比例分 $500 奖金，甲能分到多少钱？",
+      "options": ["$150", "$200", "$350", "$300"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太对了！总共有 3 + 7 = 10 份，每份 = $500 ÷ 10 = $50，甲拿 3 份 = 3 × $50 = $150！",
+        "你算成了 500 ÷ 10 × 4 或把份数加错了，再加一次 3 + 7 = 10 份。",
+        "$350 是【乙】（占 7 份）拿到的钱，题目问的是【甲】（占 3 份）！",
+        "总份数是 3 + 7 = 10 份，不是 5 份。"
+      ],
+      "hint1Idea": "先把两个人的份数加起来算「一共几份」，再用总钱除以总份数算出「1 份多少钱」。",
+      "hint2FirstStep": "总份数 = 3 + 7 = 10 份 → 每份 = 500 ÷ 10 = $50 → 甲 = 3 × $50。",
+      "solutionSteps": [
+        {
+          "id": "m11-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "算出一共分成几份",
+          "beforeExpression": "甲 : 乙 = 3 : 7",
+          "operationBadge": "3 + 7",
+          "afterExpression": "共 10 份",
+          "plainExplanation": "总共有 10 份。",
+          "ultraBasicNote": "切蛋糕一样，一共切 10 块。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "算出每份多少钱，再乘甲的 3 份",
+          "beforeExpression": "$500 ÷ 10 份 = $50/份",
+          "operationBadge": "甲拿 3 份",
+          "afterExpression": "3 × 50 = $150",
+          "plainExplanation": "甲分到 $150，乙分到 $350，加起来刚好 $500。",
+          "ultraBasicNote": "选 A。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "完成",
+          "beforeExpression": "$150",
+          "operationBadge": "确认",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "稳稳拿分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "$150",
+      "dseTakeaway": "按比例分配永远走两步：① 先求总份数；② 算每份值多少钱。"
+    },
+    {
+      "id": "m11-q2",
+      "kind": "guidedStep",
+      "prompt": "把句子翻译成变分公式：「y 随 x 的平方根 (√x) 反变」。",
+      "options": ["y = k√x", "y = [[k|√x]]", "y = k₁ + [[k₂|√x]]", "y = [[k|x²]]"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "y = k√x 乘在上面是【正变 (directly)】，题目写的是【反变 (inversely)】！",
+        "满分！反变把 √x 放到分母下面：y = [[k|√x]]！",
+        "题目没有说「一部分为常数」，不要自己多加一个 k₁！",
+        "平方根是 √x，不是 x²（平方）！"
+      ],
+      "hint1Idea": "记住：「正变」放分子相乘；「反变」放分母做除法！",
+      "hint2FirstStep": "反变 + 平方根 √x → k 除以 √x。",
+      "solutionSteps": [
+        {
+          "id": "m11-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆解关键词",
+          "beforeExpression": "随 √x 反变",
+          "operationBadge": "反变 → 放分母",
+          "afterExpression": "y = [[k|√x]]",
+          "plainExplanation": "把 √x 放进分母，分子放常数 k。",
+          "ultraBasicNote": "一定要写对 √x（开平方根）而不是 x²。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "选 B",
+          "beforeExpression": "y = [[k|√x]]",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "翻译对了整题就成功一半！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "Paper 1 提醒",
+          "beforeExpression": "y = [[k|√x]] (k ≠ 0)",
+          "operationBadge": "加注 k≠0",
+          "afterExpression": "拿稳步骤分",
+          "plainExplanation": "记住补一句 k 为非零常数。",
+          "ultraBasicNote": "完美。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "y = [[k|√x]]",
+      "dseTakeaway": "正变在分子，反变在分母，部分变用加号拆两项！"
+    },
+    {
+      "id": "m11-q3",
+      "kind": "dseDrill",
+      "prompt": "已知 y 随 x 反变。当 x = 4 时，y = 9。求当 x = 6 时，y 的值。",
+      "options": ["13.5", "6", "1.5", "24"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你当成正变去算 9 × 6 ÷ 4 = 13.5 了！题目是【反变】，x 变大了 y 应该变小才对！",
+        "完全正确！设 y = [[k|x]]，代入 9 = [[k|4]] → k = 36，所以当 x = 6 时 y = [[36|6]] = 6！",
+        "k 等于 9 × 4 = 36，不是 9 ÷ 4！",
+        "算成 6 × 4 = 24 是随便乘的，乖乖用三步法求 k = 36。"
+      ],
+      "hint1Idea": "先写 y = [[k|x]]，把 x=4, y=9 代进去求出 k，再代 x=6！",
+      "hint2FirstStep": "9 = [[k|4]] → k = 4 × 9 = 36。",
+      "solutionSteps": [
+        {
+          "id": "m11-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "写出反变公式并求 k",
+          "beforeExpression": "y = [[k|x]]，当 x=4 时 y=9",
+          "operationBadge": "9 = [[k|4]]",
+          "afterExpression": "k = 36",
+          "plainExplanation": "4 乘过去得 k = 36，所以公式是 y = [[36|x]]。",
+          "ultraBasicNote": "反变最明显的特点是：每次 x 乘以 y 的乘积永远固定等于 k（4×9=36，所以 6×6=36）！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "代入 x = 6",
+          "beforeExpression": "y = [[36|6]]",
+          "operationBadge": "36 ÷ 6",
+          "afterExpression": "y = 6",
+          "plainExplanation": "算出 y = 6，选 B。",
+          "ultraBasicNote": "验证：x 从 4 变大到 6，y 从 9 变小到 6，符合反变！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "6",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "又拿下一题！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "6",
+      "dseTakeaway": "反变 xy = k（乘积恒定）；正变 [[y|x]] = k（比值恒定）。"
+    },
+    {
+      "id": "m11-q4",
+      "kind": "dseDrill",
+      "prompt": "若 a : b = 2 : 3 且 b : c = 4 : 5，求连比 a : b : c。",
+      "options": ["2 : 3 : 5", "8 : 12 : 15", "6 : 12 : 15", "8 : 7 : 15"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "中间的 b 一边是 3、一边是 4，还没统一成同一个数字不能直接拼在一起！",
+        "满分！把共同桥梁 b 通分成 12：第一组全乘 4 得 8 : 12；第二组全乘 3 得 12 : 15 → 连起来 8 : 12 : 15！",
+        "第一组应该全部乘以 4（2×4 = 8，不是 6！）。",
+        "b 要变成 3 和 4 的公倍数 12，不是把 3+4 加成 7。"
+      ],
+      "hint1Idea": "找到两个比例里共同出现的字母 b！一个是 3 份，一个是 4 份，把 b 通分成 12 份就能连起来！",
+      "hint2FirstStep": "a:b = 2:3 两边乘 4 → 8:12；b:c = 4:5 两边乘 3 → 12:15。",
+      "solutionSteps": [
+        {
+          "id": "m11-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "找出桥梁字母 b 的公倍数（3×4 = 12）",
+          "beforeExpression": "a : b = 2 : 3\nb : c = 4 : 5",
+          "operationBadge": "把 b 都变成 12",
+          "afterExpression": "第一组×4；第二组×3",
+          "plainExplanation": "让两个式子里的 b 都等于 12。",
+          "ultraBasicNote": "比的两边同时乘以同一个数，比例大小完全不变。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "两边同步放大并拼接",
+          "beforeExpression": "a:b = 8:12； b:c = 12:15",
+          "operationBadge": "b 相等了，直接合并",
+          "afterExpression": "a : b : c = 8 : 12 : 15",
+          "plainExplanation": "直接写成 8 : 12 : 15，选 B。",
+          "ultraBasicNote": "检验：8:12 约除以 4 = 2:3；12:15 约除以 3 = 4:5，完全正确！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "8 : 12 : 15",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "稳拿分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "8 : 12 : 15",
+      "dseTakeaway": "合并两个比例：先对齐中间重复出现的字母，再像火车一样接起来！"
+    },
+    {
+      "id": "m11-q5",
+      "kind": "dseDrill",
+      "prompt": "已知 z 随 x 正变且随 y² 反变。若 x 减少 20% 且 y 增加 100%（变成原来的 2 倍），z 会如何变化？",
+      "options": ["减少 60%", "减少 80%", "减少 40%", "增加 20%"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你忘记给 y 平方了！y 变成 2 倍，分母上是 y²，所以分母变成了 2² = 4 倍！",
+        "神速！设原 x=1, y=1, k=1 → 原 z=1。新 x=0.8, 新 y=2 → 新 z = [[0.8|2²]] = [[0.8|4]] = 0.2 → 比 1 少了 0.8，就是减少 80%！",
+        "重新按一遍 0.8 ÷ (2²) = 0.8 ÷ 4 = 0.2。",
+        "x 变小且分母 y 变大，z 肯定大幅度变小，不可能是增加！"
+      ],
+      "hint1Idea": "用「赋 1 法」：写公式 z = [[kx|y²]]，原本 k=1, x=1, y=1, z=1。新的 x=0.8, 新 y=2（记住 y 增加 100% 是变成 1+1 = 2 倍！）。",
+      "hint2FirstStep": "新 z = [[0.8|2²]] = [[0.8|4]] = 0.2 → 从 1 变成 0.2 减少了多少%？",
+      "solutionSteps": [
+        {
+          "id": "m11-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "写出公式，设初始值全为 1",
+          "beforeExpression": "z = [[kx|y²]]",
+          "operationBadge": "原 k=1, x=1, y=1",
+          "afterExpression": "原 z = 1",
+          "plainExplanation": "设原本所有字母都等于 1。",
+          "ultraBasicNote": "任何百分数变化题，设 1 最简单。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m11-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "算出变化后的新 x 和新 y",
+          "beforeExpression": "x 减少 20%；y 增加 100%",
+          "operationBadge": "新x = 0.8；新y = 1 + 1 = 2",
+          "afterExpression": "新 z = [[0.8|2²]] = [[0.8|4]] = 0.2",
+          "plainExplanation": "注意 y 增加 100% 意思是变为 1 × (1 + 100%) = 2，再平方变成 4！",
+          "ultraBasicNote": "用计算器按 0.8 ÷ 2² = 0.2。",
+          "pitfallAlert": "别忘记分母要平方 2²=4！"
+        },
+        {
+          "id": "m11-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "对比新 z (0.2) 和原 z (1)",
+          "beforeExpression": "1 → 0.2",
+          "operationBadge": "(0.2 - 1) ÷ 1 × 100%",
+          "afterExpression": "-80%（减少了 80%）",
+          "plainExplanation": "从 1 跌到 0.2，跌了 0.8，也就是减少了 80%，选 B！",
+          "ultraBasicNote": "这题在 Paper 2 属于中高难度冲 3 题，用赋 1 法直接降维打击！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "减少 80%",
+      "dseTakeaway": "变分百分数题无脑用「赋 1 法」：原值全设 1，算出新值减 1 即是变化%！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "验证部分变联立方程 & 百分数赋 1 速算",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "算完部分变 k₁, k₂ 后快速核对",
+    "buttonSequence": ["3", "0", "+", "0", ".", "4", "×", "2", "0", "x²", "="],
+    "readingGuide": "求出 C = 30 + 0.4r² 后，立刻拿题目的第二组数 r=20 按一遍 30 + 0.4 × 20² =，看看屏幕是不是刚好等于 190！如果等于 190，说明整道 4–5 分大题 100% 拿满了！",
+    "warningNote": "部分变的第二组数字是最好的免费验算器，绝对不要懒得按！"
+  },
+  "examCheatNotes": [
+    "部分变记住模板：y = k₁ + k₂(...)，两个常数要用 k₁, k₂ 区分！",
+    "写变分公式第一步记得补写「其中 k 为非零常数」。",
+    "Paper 2 变分百分数题直接设原本所有字母 = 1，10 秒算完。"
+  ]
+}

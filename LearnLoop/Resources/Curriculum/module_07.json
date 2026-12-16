@@ -1,0 +1,490 @@
+{
+  "id": "mod-07",
+  "order": 7,
+  "stage": "secureTwo",
+  "title": "估算、舍入与科学记数法（Paper 1 必拿3分）",
+  "englishTitle": "Estimation, Rounding & Scientific Notation",
+  "dsePaperTerms": [
+    "上捨入 round up",
+    "下捨入 round down",
+    "捨入至最接近的 round off to the nearest",
+    "有效數字 significant figures"
+  ],
+  "dseWeight": "Paper 1 必考 3分 + Paper 2 必考 2分",
+  "targetMinutes": 20,
+  "iconName": "number.circle",
+  "accentColorName": "blue",
+  "prerequisiteNote": "不需要任何复杂计算！只靠小学「四舍五入」外加分清「上舍入 / 下舍入 / 有效数字」这三个名词，开考 2 分钟拿稳 3 分！",
+  "introSummary": "DSE 几乎每年 Paper 1 都会有一题超送分的小题，一口气问你三个数字舍入结果（最接近的整数、两位小数、两位有效数字），或者让你用「上舍入 / 下舍入」判断钱够不够买东西！",
+  "lessons": [
+    {
+      "id": "m7-l1",
+      "title": "第1课：三兄弟分清楚——四舍五入 vs 上舍入 vs 下舍入",
+      "plainAnalogy": "【四舍五入 (round off)】就是平常习惯的：看后一位 ≥5 就进1，≤4 就舍掉；【上舍入 (round up)】是「霸道老板」：只要后面还有哪怕一丁点 0.0001（非零），统统往前进 1！；【下舍入 (round down)】是「大砍刀」：不管后面是不是 .9999，一刀切掉全变 0，绝对不进位！",
+      "coreFormula": "Round off = 看 5 决定；  Round up = 见零头就进 1；  Round down = 直接切掉尾巴",
+      "symbolExplanation": "注意：如果要舍入到「最接近的十位 (nearest ten)」，被砍掉的个位必须补 0（例如 243 下舍入到十位是 240，不是 24！）。",
+      "miniDemo": [
+        "数字 12.31 准确至「最接近的整数」：",
+        "• 四舍五入 (round off) = 12（因为 .3 < 5）",
+        "• 上舍入 (round up) = 13（因为后面 .31 不是 0，霸道进 1！）",
+        "• 下舍入 (round down) = 12（切掉 .31）",
+        "再看 12.89 下舍入 (round down) 至整数 = 12（就算 .89 很大也直接切掉！）"
+      ],
+      "dumbMistakeWarning": "遇到「12.01 上舍入至整数」，不要以为小数点后是 0 就舍掉！只要后面还有 01（不是全0），上舍入一样要进 1 变成 13！"
+    },
+    {
+      "id": "m7-l2",
+      "title": "第2课：有效数字 (sig. fig.) 到底从哪一位开始数？",
+      "plainAnalogy": "记住一句超级简单的话：【开头的 0 全部不算数，从第一个不是 0 的数字开始数！】一旦开始数了，中间和尾巴的 0 全部都要算数！",
+      "coreFormula": "左边开头的 0.00 不算；从第 1 个非零数字往右数 n 位，再看第 n+1 位四舍五入",
+      "symbolExplanation": "英文叫 significant figures（简写 sig. fig.）；小数位叫 decimal places（简写 d.p.，从小数点右边第一位立刻数起）。",
+      "miniDemo": [
+        "例子1：0.004567 准确至 2 位有效数字 (2 sig. fig.)",
+        "→ 跳过开头的 0.00，第一个非零数是 4（第1位），5（第2位），看第3位是 6（≥5 进 1） → 0.0046！",
+        "例子2：30749 准确至 2 位有效数字",
+        "→ 第1位是 3，第2位是 0，第3位是 7（≥5 进 1）→ 31000（后面3个位置补0占位，绝对不能写成 31！）",
+        "例子3：0.004567 准确至 2 位小数 (2 d.p.) → 小数点后数两位：0.00！"
+      ],
+      "dumbMistakeWarning": "把 30749 舍入到 2 位有效数字时，千万别丢掉后面的 0 写成 31！3万多怎么可能四舍五入变成 31 块呢？整数位没进的都要用 0 补齐位数 → 31000！"
+    },
+    {
+      "id": "m7-l3",
+      "title": "第3课：DSE 必考「上舍入/下舍入判断够不够钱」",
+      "plainAnalogy": "DSE 最爱出这种生活题：「小明去超市买 4 件东西，每件大概二十几块，问带 $100 够不够付钱？」怎么证明一定够或一定不够？想证明【够钱】，就故意把每件价钱往高了估（上舍入），连最贵都不超过预算，那实际肯定够！",
+      "coreFormula": "证明「够钱 / 不超过上限」→ 全部【上舍入】估算上限；\n证明「超过上限 / 不够钱」→ 全部【下舍入】估算下限",
+      "symbolExplanation": "如果题目直接给「上舍入至最接近的元」，每件都往大的估，加起来仍 ≤ 预算，就证明肯定够！反之，如果每件都往小的砍（下舍入），连最低价钱加起来都比预算贵，那肯定不够！",
+      "miniDemo": [
+        "商品价格：$28.4、$31.2、$19.1，问 $90 够不够买？",
+        "把每个全部「上舍入」到十元：$30 + $40 + $20 = $90",
+        "因为真实价格都比估出来的更便宜，所以总价一定小于 $90 → 一定够钱！"
+      ],
+      "dumbMistakeWarning": "用「下舍入」算出总价 < $90 并不能证明够钱（因为真实价格可能比下舍入贵而爆预算）！只有把每样东西「往贵了估（上舍入）」还买得起，才叫 100% 肯定买得起！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m7-ex1",
+      "title": "例题1：DSE Paper 1 经典的“一题三问”舍入题",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "將 246.8054 捨入至：\n(a) 最接近的十位；\n(b) 兩位小數；\n(c) 兩位有效數字。",
+      "questionDecoder": [
+        { "examTerm": "最接近的十位", "plainMeaning": "round off to the nearest ten（保留到十位，个位变 0，小数全删）" },
+        { "examTerm": "兩位小數", "plainMeaning": "decimal places（小数点右边只留 2 个数字）" },
+        { "examTerm": "兩位有效數字", "plainMeaning": "significant figures（从左边第一个不是 0 的数字起数 2 位）" }
+      ],
+      "strategyOverview": "全部都是「四舍五入 (round off)」，只是看准切在哪一位、后面补不补 0。",
+      "steps": [
+        {
+          "id": "m7-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：最接近的十位",
+          "beforeExpression": "246.8054",
+          "operationBadge": "十位是 4，看下一位(个位) 6 ≥ 5 → 进 1",
+          "afterExpression": "250",
+          "plainExplanation": "十位是 4，个位是 6（≥5 要进位），所以 4 变成 5，个位补 0，小数点后全部丢掉，得到 250。",
+          "ultraBasicNote": "246 显然离 250 比离 240 更近！切记不要漏掉个位的 0 写成 25。",
+          "pitfallAlert": "常见错误：写成 25 或 250.0000（小数点后不应留多余 0）。"
+        },
+        {
+          "id": "m7-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问：两位小数",
+          "beforeExpression": "246.8054",
+          "operationBadge": "小数点后两位是 .80，看第3位 5 ≥ 5 → 进 1",
+          "afterExpression": "246.81",
+          "plainExplanation": "小数点后第1位是 8，第2位是 0，看第3位是 5（满 5 进 1），0 变成 1，得 246.81。",
+          "ultraBasicNote": "遇到刚好等于 5 时，在 DSE 四舍五入里永远算「进 1」。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "做 (c) 问：两位有效数字",
+          "beforeExpression": "246.8054",
+          "operationBadge": "前2位是 2 和 4，看第3位 6 ≥ 5 → 进 1",
+          "afterExpression": "250",
+          "plainExplanation": "从最左边数前两位是 2 和 4，第 3 位是 6（≥5 进 1），4 进成 5，个位补 0 占位，得 250。",
+          "ultraBasicNote": "虽然结果碰巧和 (a) 问一样都是 250，但思路不一样：这里是数「2 个非零开头数字」。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) 250；  (b) 246.81；  (c) 250",
+      "dseMarkingTip": "Paper 1 这种 3 分题就是送分题，1 问 1 分，注意整数位要补 0 占位。"
+    },
+    {
+      "id": "m7-ex2",
+      "title": "例题2：带 0.00 开头的有效数字与上下舍入",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "將 0.05049 捨入至：\n(a) 兩位有效數字；\n(b) 上捨入至三位小數；\n(c) 下捨入至兩位小數。",
+      "questionDecoder": [
+        { "examTerm": "上捨入 round up", "plainMeaning": "后面只要不是全 0，一律往前加 1" },
+        { "examTerm": "下捨入 round down", "plainMeaning": "后面不管数字多大，一刀砍掉不进位" }
+      ],
+      "strategyOverview": "先分清开头的 0 不算有效数字，再严格区分 round off / round up / round down。",
+      "steps": [
+        {
+          "id": "m7-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：两位有效数字",
+          "beforeExpression": "0.05049",
+          "operationBadge": "跳过 0.0，从 5 开始数 2 位：5, 0；第3位是 4 < 5",
+          "afterExpression": "0.050",
+          "plainExplanation": "开头两个 0 不算！第 1 位有效数字是 5，第 2 位是 5 后面的那个 0！看第 3 位是 4（小于 5 舍去），所以保留 0.050！",
+          "ultraBasicNote": "最后那个 0 绝对不能省掉写成 0.05！因为 0.05 只有 1 位有效数字，题目要求 2 位，尾巴的 0 必须留着表示精准度！",
+          "pitfallAlert": "90% 同学会删掉末尾的 0 写成 0.05 而丢分！"
+        },
+        {
+          "id": "m7-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问：上舍入至三位小数",
+          "beforeExpression": "0.05049",
+          "operationBadge": "保留小数点后 3 位 (0.050)，后面还有 49 ≠ 0 → 进 1",
+          "afterExpression": "0.051",
+          "plainExplanation": "三位小数是 0.050，后面还有 49（不是 0），因为题目指定【上舍入 (round up)】，哪怕 4 比 5 小也要强制进 1 变成 0.051！",
+          "ultraBasicNote": "千万别用四舍五入看 4 小于 5 就不进！看清题目写的字是「上舍入」。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "做 (c) 问：下舍入至两位小数",
+          "beforeExpression": "0.05049",
+          "operationBadge": "保留 2 位小数，后面一刀砍掉",
+          "afterExpression": "0.05",
+          "plainExplanation": "小数点后两位是 0.05，后面的 049 全部砍掉，得 0.05。",
+          "ultraBasicNote": "下舍入就是直接截断。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) 0.050；  (b) 0.051；  (c) 0.05",
+      "dseMarkingTip": "有效数字题目结尾如果需要留 0（例如 0.050 或 2.0），那个 0 千万别手贱删掉！"
+    },
+    {
+      "id": "m7-ex3",
+      "title": "例题3：DSE 经典应用题（用估算判断钱够不够）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "家豪在超市買了 3 盒餅乾（每盒 $18.6）和 4 瓶果汁（每瓶 $11.2）。他只帶了 $120。\n利用適當的捨入方法，解釋他是否足夠付款。",
+      "questionDecoder": [
+        { "examTerm": "解釋他是否足夠付款", "plainMeaning": "Paper 1 必考解释题！不能按计算器直接算总价了事，必须按题目要求用「估算/舍入」来证明！" }
+      ],
+      "strategyOverview": "先用计算器偷看总价：3×18.6 + 4×11.2 = 55.8 + 44.8 = 100.6 < 120（够付）。既然要证明「够付」，就必须把单价「上舍入」往大了估！",
+      "steps": [
+        {
+          "id": "m7-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "先偷算真实总价，确定结论是「够」还是「不够」",
+          "beforeExpression": "3 × 18.6 + 4 × 11.2",
+          "operationBadge": "计算器偷算",
+          "afterExpression": "55.8 + 44.8 = $100.6 (< $120 → 够付)",
+          "plainExplanation": "知道真实价钱一定够付，所以我们选择把每样商品的单价都【上舍入 (round up)】。",
+          "ultraBasicNote": "先偷算才知道该往大估（上舍入）还是往小估（下舍入）！要证明「够付」，就上舍入！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "把每样单价上舍入至最接近的元（或十元）",
+          "beforeExpression": "$18.6 上舍入 → $19（或 $20）；  $11.2 上舍入 → $12",
+          "operationBadge": "估大总价",
+          "afterExpression": "估大总价 ≤ 3 × 20 + 4 × 12 = 60 + 48 = $108",
+          "plainExplanation": "就算把饼干当成 $20 一盒、果汁当成 $12 一瓶，估大的总价最多也才 $108！",
+          "ultraBasicNote": "如果上舍入到最接近整数 $19 和 $12：3×19 + 4×12 = 57 + 48 = $105，同样小于 $120！",
+          "pitfallAlert": "这里如果错用「下舍入」写成 3×18 + 4×11 = $98 < $120，阅卷老师一分都不给（逻辑无效）！"
+        },
+        {
+          "id": "m7-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "写下满分标准解释句",
+          "beforeExpression": "實際總金額 < $108 < $120",
+          "operationBadge": "下结论",
+          "afterExpression": "因此，家豪有足夠金錢付款。",
+          "plainExplanation": "「即使把所有单价上舍入，总金额仍小于 $120，所以实际金额一定够付。」",
+          "ultraBasicNote": "背下这句模板，考场只要把数字换掉就能拿满 3 分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "足够付款（把每项上舍入至整数得 3×19 + 4×12 = $105 < $120）",
+      "dseMarkingTip": "记住：证明【够钱 / 不超标】→ 用【上舍入】；证明【不够钱 / 超载】→ 用【下舍入】！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m7-q1",
+      "kind": "guidedStep",
+      "prompt": "把 7.012「上舍入 (round up)」至两位小数，结果是多少？",
+      "options": ["7.01", "7.02", "7.00", "7.10"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你用成了普通的「四舍五入」！看清题目是【上舍入 (round up)】，后面第3位有个 2（不是 0），所以必须强制进 1！",
+        "太棒了！第3位小数是 2（非零），上舍入霸道进 1，7.01 变成 7.02！",
+        "7.00 既不是四舍五入也不是上舍入。",
+        "进位应该进到第2位小数（百分位），不是第1位小数！"
+      ],
+      "hint1Idea": "上舍入 (round up) 的规则是：切掉的部分只要不是全 0，前面最后一位无条件 +1！",
+      "hint2FirstStep": "两位小数切在 7.01 | 2，被切掉的 2 不是 0，所以 1 必须 +1。",
+      "solutionSteps": [
+        {
+          "id": "m7-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "在两位小数后划一条线",
+          "beforeExpression": "7.01 | 2",
+          "operationBadge": "看线后面的数字",
+          "afterExpression": "后面是 2（不是 0）",
+          "plainExplanation": "线左边是 7.01，线右边是 2。",
+          "ultraBasicNote": "只要线右边不是 0，上舍入就要进位。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "把末尾 1 进位成 2",
+          "beforeExpression": "7.01 + 0.01",
+          "operationBadge": "上舍入进 1",
+          "afterExpression": "7.02",
+          "plainExplanation": "答案是 7.02。",
+          "ultraBasicNote": "即使后面是 7.0100001，上舍入至两位小数照样是 7.02！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "7.02",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "完美分清四舍五入和上舍入！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "7.02",
+      "dseTakeaway": "上舍入 (round up) 完全不看五不五，见非零尾巴就进 1！"
+    },
+    {
+      "id": "m7-q2",
+      "kind": "guidedStep",
+      "prompt": "数字 0.0030840 准确至「2 位有效数字 (2 sig. fig.)」，应该写成什么？",
+      "options": ["0.00", "0.0030", "0.0031", "0.00308"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "开头的 0.00 不算有效数字！要跳过开头的 0，从第一个非零数字 3 开始数！",
+        "第 1 位是 3，第 2 位是 0，但第 3 位是 8（≥5 必须进 1！），所以 30 应该进成 31！",
+        "满分！跳过开头 0.00，第1位是 3、第2位是 0，看第3位 8 ≥ 5 进 1，所以变成 0.0031！",
+        "0.00308 有 3 位有效数字 (3, 0, 8)，题目只要求 2 位有效数字！"
+      ],
+      "hint1Idea": "记住规则：左边开头的 0 全部划掉不算，从第一个非零数字 3 开始数 2 位，看第 3 位决定进不进 1！",
+      "hint2FirstStep": "跳过 0.00，第1位=3，第2位=0，第3位=8（≥5 进位！）。",
+      "solutionSteps": [
+        {
+          "id": "m7-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "划掉开头的 0，定位前 2 位有效数字",
+          "beforeExpression": "0.00[30]840",
+          "operationBadge": "第1位=3，第2位=0",
+          "afterExpression": "看第3位数字 8",
+          "plainExplanation": "从 3 开始数：3 是第1位，0 是第2位，8 是第3位。",
+          "ultraBasicNote": "中间夹在 3 和 8 之间的 0 是算数（算有效数字）的！只有最左边的 0 不算。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "看第 3 位是 8 ≥ 5，进 1",
+          "beforeExpression": "0.0030 | 840",
+          "operationBadge": "8 ≥ 5 → 0 进成 1",
+          "afterExpression": "0.0031",
+          "plainExplanation": "得到 0.0031，选 C。",
+          "ultraBasicNote": "别忘了保留前面用来占小数位的 0.00！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "0.0031",
+          "operationBadge": "2 sig. fig.",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "0.0031",
+      "dseTakeaway": "有效数字口诀：开头 0 全不算，中间和尾巴的 0 全算！"
+    },
+    {
+      "id": "m7-q3",
+      "kind": "dseDrill",
+      "prompt": "把 847.95「下舍入 (round down)」至最接近的十位，结果是？",
+      "options": ["850", "840", "847", "84"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你用成了四舍五入或上舍入！题目是【下舍入 (round down)】，十位后面不管是不是 7.95 都要直接砍掉变 0！",
+        "满分！保留十位 84x，后面 7.95 直接一刀砍掉补 0 → 840！",
+        "题目要求精确到「十位」，不能精确到个位 847！",
+        "砍掉个位后必须补 0 占位！840 块不能变成 84 块！"
+      ],
+      "hint1Idea": "找到「十位」是 4，因为题目说【下舍入】，十位后面的所有数字一刀砍成 0！",
+      "hint2FirstStep": "847.95 切在十位 4 后面，7.95 全部变成 0。",
+      "solutionSteps": [
+        {
+          "id": "m7-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "找到十位数字",
+          "beforeExpression": "8[4]7.95",
+          "operationBadge": "百位8，十位4，个位7",
+          "afterExpression": "保留到十位 4",
+          "plainExplanation": "十位数字是 4。",
+          "ultraBasicNote": "小数点前依次是个、十、百位。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "下舍入：十位后面全部归零舍去",
+          "beforeExpression": "84 | 7.95",
+          "operationBadge": "下舍入不进位，个位补 0",
+          "afterExpression": "840",
+          "plainExplanation": "虽然个位是 7，但下舍入不进位，个位写 0，小数点丢掉，等于 840。",
+          "ultraBasicNote": "永远不会小于 800 而是 840。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "840",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "稳妥！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "840",
+      "dseTakeaway": "整数位舍入（十位/百位/千位）时，被砍掉的整数位置必须用 0 占位！"
+    },
+    {
+      "id": "m7-q4",
+      "kind": "dseDrill",
+      "prompt": "把 6095 舍入至 3 位有效数字 (3 sig. fig.)，结果是？",
+      "options": ["609", "610", "6100", "6090"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "个位必须补 0 占位！6095 不可能变成 609！",
+        "少补了一个 0 占位！",
+        "太厉害了！前 3 位是 6, 0, 9；第 4 位是 5（≥5 进 1），所以 09 进位变成 10，个位再补 0 占位 → 6100！",
+        "第 4 位是 5，四舍五入「满 5 要进 1」，所以 9 进位会连带把前面的 09 变成 10！"
+      ],
+      "hint1Idea": "6095 前 3 位是 6, 0, 9，第 4 位是 5 要进 1，相当于 609 + 1 = 610，最后别忘个位补 0！",
+      "hint2FirstStep": "609 + 1 = 610，再加上占个位的 0 → ?",
+      "solutionSteps": [
+        {
+          "id": "m7-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "找出前 3 位有效数字",
+          "beforeExpression": "[609]5",
+          "operationBadge": "第4位是 5 ≥ 5 → 进 1",
+          "afterExpression": "609 进 1 变成 610",
+          "plainExplanation": "9 加 1 满十进 1，所以 609 变成 610。",
+          "ultraBasicNote": "609 + 1 = 610，注意这时候有效数字位数是 6, 1, 0 这三位。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "把原来的个位 5 补上 0 占位",
+          "beforeExpression": "610_ (千位6、百位1、十位0、个位补0)",
+          "operationBadge": "补回第4位占位符 0",
+          "afterExpression": "6100",
+          "plainExplanation": "结果是 6100，选 C！",
+          "ultraBasicNote": "6095 接近 6100，不可能变成六百一十。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "6100",
+          "operationBadge": "完成",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "遇到连续进位 (9 进 1) 要非常细心！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "6100",
+      "dseTakeaway": "整数舍入先看数量级（六千多舍入完还是六千多），一眼就能排除少写 0 的错误选项！"
+    },
+    {
+      "id": "m7-q5",
+      "kind": "dseDrill",
+      "prompt": "电梯最大载重为 500 kg。现有 6 名乘客，他们的体重都超过 85 kg。要证明「他们绝对不能同时乘这部电梯」，应该用什么舍入方式最严谨？",
+      "options": [
+        "用四舍五入把每位乘客估成 90 kg",
+        "把每位乘客的体重下舍入至 85 kg：6 × 85 = 510 kg > 500 kg",
+        "把每位乘客的体重要上舍入至 100 kg：6 × 100 = 600 kg > 500 kg",
+        "直接假设平均体重是 80 kg"
+      ],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "四舍五入不一定严格证明超过上限，DSE 解释题专门考「下舍入」和「上舍入」的逻辑方向。",
+        "神级理解！把所有人往最轻估（下舍入成 85 kg），最轻的总重量都已经 510 kg 超过 500 kg 了，真实情况更重，所以 100% 超载！",
+        "用上舍入 100 kg 算出来超重没有说服力！因为别人会反驳你：「万一每个人都只有 80 kg 呢？」只有拿「下限」去比都超标，才无懈可击！",
+        "题目明确说了每个人都超过 85 kg，不能假设 80 kg。"
+      ],
+      "hint1Idea": "要证明「肯定超载（超过 500 kg）」，就故意往【小】了估（下舍入），如果连最小值加起来都超过 500 kg，就彻底没救了！",
+      "hint2FirstStep": "真实总重 > 6 × 85 = 510 > 500。",
+      "solutionSteps": [
+        {
+          "id": "m7-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "确定要证明的目标：总重 > 500（超载）",
+          "beforeExpression": "每人体重 > 85 kg，共 6 人",
+          "operationBadge": "要证明肯定超过上限 → 算下限（下舍入）",
+          "afterExpression": "真实总重 > 6 × 85 = 510 kg",
+          "plainExplanation": "故意按最小可能值 85 kg 来算，6 个人最少也有 510 kg。",
+          "ultraBasicNote": "记住反证直觉：要证明坏事肯定发生（钱不够 / 电梯超重），永远往【保守/小了估（下舍入）】；要证明好事肯定能成（钱够付），永远往【大了估（上舍入）】！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "对比最大载重 500 kg",
+          "beforeExpression": "510 kg > 500 kg",
+          "operationBadge": "肯定超重",
+          "afterExpression": "选项 B 逻辑最严谨",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "这套逻辑几乎每年 Paper 1 都会考 1 次！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m7-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "总结口诀",
+          "beforeExpression": "够付吗？→ 上舍入； 会超吗？→ 下舍入",
+          "operationBadge": "牢记",
+          "afterExpression": "稳拿 3 分解释题",
+          "plainExplanation": "彻底吃透。",
+          "ultraBasicNote": "很棒！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "把每位乘客的体重下舍入至 85 kg：6 × 85 = 510 kg > 500 kg",
+      "dseTakeaway": "证明够用 → 全部往大了估 (round up)；证明超载/不够 → 全部往小了估 (round down)！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "用 Casio Fix / Sci 模式自动检查小数位和有效数字！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "怕数错 2 d.p. 或 3 sig. fig.？计算器能帮你四舍五入！",
+    "buttonSequence": ["MODE", "MODE", "MODE", "1", "2"],
+    "readingGuide": "在计算器按几次 MODE 直到出现 Fix / Sci / Norm：选 Fix 2 会自动把所有结果四舍五入到 2 位小数；选 Sci 3 会用科学记数法显示 3 位有效数字。用完记得按 MODE → Norm → 1 恢复正常显示！",
+    "warningNote": "计算器只支持四舍五入 (round off)，不支持上舍入/下舍入；且考完试一定要切回 Norm 1，不然全卷小数都只显示两位会害死自己！"
+  },
+  "examCheatNotes": [
+    "Round off = 四舍五入；Round up = 见非零尾巴就进 1；Round down = 直接切掉。",
+    "有效数字从最左边第一个不是 0 的数字开始数；整数位切掉要补 0 占位。",
+    "保留 2 sig. fig. 时如遇 0.050，尾巴的 0 不能删掉！"
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "id": "mod-05",
+  "order": 5,
+  "stage": "secureTwo",
+  "title": "百分数：盈亏、折扣与标价（Paper 1 必拿4分）",
+  "englishTitle": "Percentages: Profit, Loss & Discount",
+  "dsePaperTerms": ["標價 Marked price", "售價 Selling price", "成本 Cost", "盈利百分率 Profit percentage"],
+  "dseWeight": "Paper 1 必考 4分 + Paper 2 必考 2–4分",
+  "targetMinutes": 25,
+  "iconName": "percent",
+  "accentColorName": "rose",
+  "prerequisiteNote": "只要能听懂买东西「打八折」和「赚了多少钱」，再学会画一条小链条，这 4 分就像去超市买单一样简单！",
+  "introSummary": "百分数应用题是 DSE Paper 1 最贴近日常生活的送分大题！很多同学一做就错，全都是因为没分清「成本、标价、售价」三兄弟的关系，或者反推原价时用成了乘法。记住：顺推用乘，反推用除；盈亏百分率永远除以成本！",
+  "lessons": [
+    {
+      "id": "m5-l1",
+      "title": "第1课：老板做生意的三角关系（成本 → 标价 → 售价）",
+      "plainAnalogy": "想象你开了一间球鞋店：① 你去工厂进货花了 $100，这叫【成本 Cost】；② 你在鞋盒贴上标签写 $200，这叫【标价 Marked Price】；③ 客人跟你砍价或打八折后实际掏钱买了，付给你 $160，这叫【售价 Selling Price】！",
+      "coreFormula": "成本 (Cost) ──[+盈利% / -亏损%]──▶ 售价 (Selling) ◀──[折扣 Discount%]── 标价 (Marked)",
+      "symbolExplanation": "【售价 Selling Price】是中间的桥梁！左边连着老板赚赔（跟成本比），右边连着客人打折（跟标价比）。",
+      "miniDemo": [
+        "例子1：标价 $500，打 7 折（30% off）→ 售价 = 500 × (1 - 30%) = 500 × 0.7 = $350",
+        "例子2：成本 $200，盈利 25% → 售价 = 200 × (1 + 25%) = 200 × 1.25 = $250",
+        "例子3：成本 $200，售价 $250 → 赚了 $50（售价 - 成本 = 盈利）"
+      ],
+      "dumbMistakeWarning": "千万别用「标价」去减「成本」来算赚钱！老板如果标价写 $1000，最后只卖了 $150，进货成本 $200，老板其实是亏钱的！永远只能拿【实际售价】对比【成本】！"
+    },
+    {
+      "id": "m5-l2",
+      "title": "第2课：绝不搞反「顺乘反除」& 盈利% 永远除以成本",
+      "plainAnalogy": "买东西打 8 折后付了 $400，原标价是多少？原标价肯定比 $400 贵！如果你用 $400 ÷ 0.8 = $500（变贵了，合理！）；如果你错用 $400 × 1.2 = $480（错了！折扣是以原标价为基准乘 0.8 得来的！）。",
+      "coreFormula": "求标价 = [[售价|1 - 折扣%]]；  求成本 = [[售价|1 + 盈利%]]；  盈利% = [[售价 - 成本|成本]] × 100%",
+      "symbolExplanation": "记住铁律：已知结果反推「原来的钱（原标价 / 原成本）」，无条件用【除法】；问「盈利或亏损百分率」，分母无条件写【成本 Cost】！",
+      "miniDemo": [
+        "反推标价：打 20% 折后售价 $320 → 标价 = [[320|1 - 20%]] = [[320|0.8]] = $400",
+        "反推成本：赚 25% 后卖 $500 → 成本 = [[500|1 + 25%]] = [[500|1.25]] = $400",
+        "算盈利%：成本 $400，卖 $500 → 赚 $100 → 盈利% = [[100|400]] × 100% = 25%"
+      ],
+      "dumbMistakeWarning": "DSE 两大送命题坑：① 已知八折后卖 $400，直接用 400 × 1.2 = 480（大错特错，应该是 400 ÷ 0.8 = 500！）；② 算盈利% 时分母错放成售价！"
+    },
+    {
+      "id": "m5-l3",
+      "title": "第3课：DSE 最爱「百分数变化」& 中文「折」vs 英文「% off」",
+      "plainAnalogy": "香港考卷中文写「七折」= 只付 70% = 折扣 30%（减了 30%）；英文写「at a discount of 30% / 30% off」也是减 30%、只付 70%！另外遇到「先加 10% 再减 10%」，最后不是回到 100%，而是变成 1.1 × 0.9 = 0.99（少了 1%！）！",
+      "coreFormula": "百分数变化 (Percentage Change) = [[新值 - 旧值|旧值]] × 100%",
+      "symbolExplanation": "正数代表上升/增加 (increase)，负数代表下降/减少 (decrease)。八折 = 乘 0.8；七五折 = 乘 0.75；减价 25% = 乘 (1 - 25%) = 0.75。",
+      "miniDemo": [
+        "中文「八五折」= 付 85% = 减价 15%（折扣率 15%）",
+        "英文「30% discount」= 减价 30% = 乘以 (1 - 30%) = 0.7",
+        "连续变化：先涨 20% 再打八折 → 1 × 1.2 × 0.8 = 0.96 → 总共少了 4%！"
+      ],
+      "dumbMistakeWarning": "中文看到「八折」千万别乘以 (1 - 80%) = 0.2！八折就是乘 0.8（折扣是 20%）！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m5-ex1",
+      "title": "例题1：已知标价和折扣，求售价与盈利百分率",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "一件外套的成本為 $400，標價為 $600。現以七折出售該外套。\n(a) 求該外套的售價。\n(b) 求盈利百分率。",
+      "questionDecoder": [
+        { "examTerm": "成本 $400", "plainMeaning": "Cost = 400" },
+        { "examTerm": "標價 $600", "plainMeaning": "Marked price = 600" },
+        { "examTerm": "七折出售", "plainMeaning": "Selling price = 600 × 70% = 600 × 0.7（注意不是乘 0.3！）" }
+      ],
+      "strategyOverview": "(a) 先用标价乘 0.7 算出实际售价；(b) 用 (售价 - 成本) ÷ 成本 × 100% 算出盈利百分率。",
+      "steps": [
+        {
+          "id": "m5-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：标价 × 0.7 算售价",
+          "beforeExpression": "標價 = $600，七折",
+          "operationBadge": "600 × 0.7",
+          "afterExpression": "售價 = $420",
+          "plainExplanation": "七折代表客人付标价的 70%，所以 600 × 0.7 = $420。",
+          "ultraBasicNote": "用计算器按 600 × 70 ÷ 100 = 420，或者直接按 600 × 0.7 = 420。",
+          "pitfallAlert": "记住七折 = 付 70% = 乘以 0.7，千万别乘 0.3！"
+        },
+        {
+          "id": "m5-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问第一步：算实际赚了多少钱",
+          "beforeExpression": "售價 = $420，成本 = $400",
+          "operationBadge": "售價 - 成本",
+          "afterExpression": "盈利 = 420 - 400 = $20",
+          "plainExplanation": "卖出 420 块，扣掉进货成本 400 块，净赚 20 块。",
+          "ultraBasicNote": "售价大于成本，所以是盈利（赚钱）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "套公式：盈利 ÷ 成本 × 100%",
+          "beforeExpression": "盈利 = $20，成本 = $400",
+          "operationBadge": "[[20|400]] × 100%",
+          "afterExpression": "盈利百分率 = 5%",
+          "plainExplanation": "20 ÷ 400 = 0.05，再乘以 100% 就是 5%。",
+          "ultraBasicNote": "分母一定是成本 400，绝对不能写成售价 420 或标价 600！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) $420；  (b) 5%",
+      "dseMarkingTip": "Paper 1 第 5 题左右最常考这种两步小应用题，写清「售價 = 600 × 0.7」立刻拿步骤分 M1！"
+    },
+    {
+      "id": "m5-ex2",
+      "title": "例题2：DSE Paper 1 必考「两段连环推（反推成本与标价）」",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "某手錶以八折出售，售價為 $720。\n(a) 求該手錶的標價。\n(b) 若售出該手錶後可獲利 20%，求該手錶的成本。",
+      "questionDecoder": [
+        { "examTerm": "以八折出售，售價為 $720", "plainMeaning": "已经告诉你打完折后的价钱 $720，反过来求原本标价！" },
+        { "examTerm": "獲利 20%", "plainMeaning": "售价 $720 比成本多了 20%，也是已知售价反过来求原成本！" }
+      ],
+      "strategyOverview": "两问全都是「反推原价」，所以两问全部用【除法】！千万别用乘法！",
+      "steps": [
+        {
+          "id": "m5-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：设标价为 $M，列方程求标价",
+          "beforeExpression": "M × 0.8 = 720",
+          "operationBadge": "两边 ÷ 0.8",
+          "afterExpression": "M = [[720|0.8]] = $900",
+          "plainExplanation": "标价乘以 0.8 才得到售价 720，所以反推标价要除以 0.8：720 ÷ 0.8 = $900。",
+          "ultraBasicNote": "用常识检验：没打折前的标价 $900 确实比折后 $720 贵！如果你错用 720 × 1.2 = $864，检验一下 864 × 0.8 = $691.2 ≠ 720，立刻发现错了！",
+          "pitfallAlert": "90% 同学这里错按成 720 × 1.2 = 864！"
+        },
+        {
+          "id": "m5-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问：设成本为 $C，列方程求成本",
+          "beforeExpression": "C × (1 + 20%) = 720",
+          "operationBadge": "1.2C = 720 → ÷ 1.2",
+          "afterExpression": "C = [[720|1.2]] = $600",
+          "plainExplanation": "老板赚 20% 后卖了 $720，代表售价是成本的 1.2 倍。把 1.2 除过去：720 ÷ 1.2 = $600！",
+          "ultraBasicNote": "同样用常识检验：成本 $600，赚 20% 就是多赚 600×0.2 = $120，卖价 600 + 120 = $720，完全吻合！",
+          "pitfallAlert": "如果错用 720 × (1 - 20%) = $576，就错在基准搞反了！"
+        },
+        {
+          "id": "m5-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "总结防错口诀",
+          "beforeExpression": "已知售价求标价 / 求成本",
+          "operationBadge": "全是反推",
+          "afterExpression": "一律用除法（÷ 0.8 和 ÷ 1.2）",
+          "plainExplanation": "顺推用乘法，反推用除法，写完拿结果顺着乘回去检验一遍！",
+          "ultraBasicNote": "就算不想背公式，每次乖乖设未知数 x 列方程（x × 0.8 = 720），永远不会搞错乘除！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) $900；  (b) $600",
+      "dseMarkingTip": "遇到反推原价题，养成设 x 列一次方程「x × 倍率 = 售价」的习惯，DSE 步骤分和答案分一起稳拿！"
+    },
+    {
+      "id": "m5-ex3",
+      "title": "例题3：DSE 真题进阶（未知数串联：标价比成本高 50%）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "某商品的標價較其成本高 50%。若該商品以六折出售，則虧蝕 $25。求該商品的成本。",
+      "questionDecoder": [
+        { "examTerm": "標價較成本高 50%", "plainMeaning": "设成本为 $x，那么标价就是 x × (1 + 50%) = 1.5x" },
+        { "examTerm": "以六折出售", "plainMeaning": "售价 = 标价 × 0.6 = 1.5x × 0.6" },
+        { "examTerm": "虧蝕 $25", "plainMeaning": "亏钱了，意思是「成本 - 售价 = 25」" }
+      ],
+      "strategyOverview": "把最源头的「成本」设成 x，顺着链条写出标价和售价，最后用「成本 - 售价 = 25」列出方程解出 x！",
+      "steps": [
+        {
+          "id": "m5-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "设成本为 $x，写出标价",
+          "beforeExpression": "設成本 = $x",
+          "operationBadge": "标价比成本高 50%",
+          "afterExpression": "標價 = (1 + 50%)x = 1.5x",
+          "plainExplanation": "高 50% 就是原来的 1.5 倍，所以标价写成 1.5x。",
+          "ultraBasicNote": "1 + 50% = 1 + 0.5 = 1.5。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "算六折后的售价",
+          "beforeExpression": "標價 = 1.5x，六折出售",
+          "operationBadge": "1.5x × 0.6",
+          "afterExpression": "售價 = 0.9x",
+          "plainExplanation": "标价 1.5x 乘以 0.6，得到实际售价 = 0.9x（只收回了成本的 90%，确实亏钱了！）。",
+          "ultraBasicNote": "用计算器按 1.5 × 0.6 = 0.9。0.9x 比原本的 1x 少，正好印证了题目说的「亏损」。",
+          "pitfallAlert": "不要错用成本 x 直接乘 0.6！打折永远打在【标价 1.5x】上面！"
+        },
+        {
+          "id": "m5-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "用「亏损 $25」列方程解出 x",
+          "beforeExpression": "成本 - 售價 = 25",
+          "operationBadge": "x - 0.9x = 25",
+          "afterExpression": "0.1x = 25  →  x = [[25|0.1]] = $250",
+          "plainExplanation": "1x 减 0.9x 等于 0.1x，两边除以 0.1，得出成本 = $250！",
+          "ultraBasicNote": "验算：成本 $250 → 标价高 50% 变 $375 → 打六折卖 375×0.6 = $225 → 成本 $250 减售价 $225 刚好亏 $25！完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "$250",
+      "dseMarkingTip": "Paper 1 遇到这种题，只要把成本设为 $x，写出 標價=1.5x 和 售價=0.9x，就能先稳拿 2 分步骤分 (M1+M1)！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m5-q1",
+      "kind": "guidedStep",
+      "prompt": "一条牛仔裤标价 $400，现在「七五折」(25% off) 出售，它的售价是多少？",
+      "options": ["$100", "$300", "$325", "$375"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你乘了 25% ($400 × 0.25 = $100)，那只是「减掉的钱（折扣额）」，不是打完折要付的售价！400 - 100 = $300！",
+        "满分！七五折就是付 75%，400 × 0.75 = $300！",
+        "400 × 0.75 用计算器按一下，4 × 75 = 300，不是 325。",
+        "不要直接用 400 减去 25 块！25% 是百分率，不是减 25 块钱！"
+      ],
+      "hint1Idea": "「七五折 / 25% off」意思是在原价基础上减掉 25%，所以客人要付原价的 75%（0.75 倍）。",
+      "hint2FirstStep": "售价 = 标价 × (1 - 25%) = 400 × 0.75。",
+      "solutionSteps": [
+        {
+          "id": "m5-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "把七五折换成小数倍率",
+          "beforeExpression": "七五折 = 25% off",
+          "operationBadge": "1 - 25%",
+          "afterExpression": "倍率 = 0.75",
+          "plainExplanation": "客人只需付标价的 75%，即 0.75 倍。",
+          "ultraBasicNote": "七五折就是 0.75，八折就是 0.8，九折就是 0.9。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "标价乘以倍率",
+          "beforeExpression": "400 × 0.75",
+          "operationBadge": "计算器直接按",
+          "afterExpression": "$300",
+          "plainExplanation": "400 × 0.75 = $300。",
+          "ultraBasicNote": "也可以先算减了多少钱：400 × 25% = $100，再算 400 - 100 = $300。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "$300",
+          "operationBadge": "核对",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "非常清晰！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "$300",
+      "dseTakeaway": "打几折 = 乘零点几，不要忘记最后减掉折扣额才是售价。"
+    },
+    {
+      "id": "m5-q2",
+      "kind": "guidedStep",
+      "prompt": "一个书包进货成本 $200，卖出价 $260。求盈利百分率 (Profit percentage) 的算式应该怎么列？",
+      "options": [
+        "[[60|260]] × 100%",
+        "[[60|200]] × 100%",
+        "[[260|200]] × 100%",
+        "[[200|260]] × 100%"
+      ],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "分母放错啦！盈利百分率的分母永远只能是【成本 $200】，绝对不能放售价 $260！",
+        "太棒了！赚了 260 - 200 = $60，除以成本 $200 再乘 100%（= 30%）！",
+        "260 ÷ 200 算出的是「售价是成本的 130%」，忘了把本钱 100% 减掉！",
+        "分子应该放赚到的利润 $60，分母放成本 $200。"
+      ],
+      "hint1Idea": "盈利百分率 = 赚了多少钱 ÷ 老板自己的成本 × 100%。",
+      "hint2FirstStep": "分子 = 260 - 200 = 60；分母 = 成本 = 200。",
+      "solutionSteps": [
+        {
+          "id": "m5-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "先算净赚多少钱",
+          "beforeExpression": "售价 $260，成本 $200",
+          "operationBadge": "260 - 200",
+          "afterExpression": "盈利 = $60",
+          "plainExplanation": "赚了 $60。",
+          "ultraBasicNote": "利润 = 卖出去收的钱 - 进货花的本钱。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "除以成本再乘 100%",
+          "beforeExpression": "[[盈利|成本]] × 100%",
+          "operationBadge": "分母一定是成本 200",
+          "afterExpression": "[[60|200]] × 100% (= 30%)",
+          "plainExplanation": "算式选 B。",
+          "ultraBasicNote": "记住口诀：算盈亏百分率，分母死守成本！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "[[60|200]] × 100%",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "稳稳拿分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[60|200]] × 100%",
+      "dseTakeaway": "盈利/亏损百分率的分母永远是【成本 Cost】！"
+    },
+    {
+      "id": "m5-q3",
+      "kind": "dseDrill",
+      "prompt": "一双球鞋以 30% 的折扣出售，售价为 $420。求这双球鞋的标价 (Marked price)。",
+      "options": ["$546", "$600", "$294", "$550"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你按成了 420 × (1 + 30%) = 546！记住反推原标价要用【除法】，不能用乘法！",
+        "高手！420 ÷ (1 - 30%) = 420 ÷ 0.7 = $600！验算：$600 打七折 = 600 × 0.7 = $420，100% 正确！",
+        "你用成了 420 × 0.7 = 294，标价怎么可能比打完折后的售价还要便宜呢！",
+        "再列方程 0.7x = 420 用计算器按一下 420 ÷ 0.7 = ?"
+      ],
+      "hint1Idea": "已知打折后的售价反推原本的标价，一定要用【除法】！",
+      "hint2FirstStep": "设标价为 x：x × (1 - 30%) = 420 → 0.7x = 420。",
+      "solutionSteps": [
+        {
+          "id": "m5-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "设标价为 $x 并列出方程",
+          "beforeExpression": "标价 x，折扣 30%，售价 $420",
+          "operationBadge": "x × (1 - 30%) = 420",
+          "afterExpression": "0.7x = 420",
+          "plainExplanation": "减价 30% 后只付 70%（即 0.7 倍），等于 $420。",
+          "ultraBasicNote": "只要乖乖设 x 列方程，绝对不可能乘除搞反。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "两边除以 0.7",
+          "beforeExpression": "0.7x = 420",
+          "operationBadge": "420 ÷ 0.7",
+          "afterExpression": "x = $600",
+          "plainExplanation": "计算器按 420 ÷ 0.7 = 600。",
+          "ultraBasicNote": "验算：$600 减价 30%（减 $180）确实变成 $420！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "$600",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "反推用除法，考场稳拿分。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "$600",
+      "dseTakeaway": "反推原价用除法！且答案一定比折后售价大。"
+    },
+    {
+      "id": "m5-q4",
+      "kind": "dseDrill",
+      "prompt": "一个花瓶以 $450 售出，亏损了 10% (at a loss of 10%)。求这个花瓶的成本 (Cost)。",
+      "options": ["$405", "$495", "$500", "$460"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "你用成了 450 × 0.9 = 405，这不仅没用除法，而且亏钱卖出去成本怎么可能比卖价还低呢！",
+        "你用成了 450 × 1.1 = 495！反推原成本要用【除法】除以 0.9，不是乘以 1.1！",
+        "太稳了！亏了 10% 代表售价是成本的 90%（0.9倍），所以成本 = 450 ÷ 0.9 = $500！",
+        "不能直接拿 $450 加 10 块钱，10% 是成本的百分之十。"
+      ],
+      "hint1Idea": "亏了 10% 意思是：售价 = 成本 × (1 - 10%) = 0.9 × 成本。",
+      "hint2FirstStep": "设成本为 C：0.9C = 450 → C = 450 ÷ 0.9。",
+      "solutionSteps": [
+        {
+          "id": "m5-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "设成本为 $C，写出售价关系",
+          "beforeExpression": "亏损 10%，售价 = $450",
+          "operationBadge": "C × (1 - 10%) = 450",
+          "afterExpression": "0.9C = 450",
+          "plainExplanation": "赔了 10% 就是只收回了成本的 90%（0.9 倍）。",
+          "ultraBasicNote": "因为亏本了，原本的成本肯定比售价 $450 要贵！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "除以 0.9 求出成本",
+          "beforeExpression": "0.9C = 450",
+          "operationBadge": "450 ÷ 0.9",
+          "afterExpression": "C = $500",
+          "plainExplanation": "450 ÷ 0.9 = $500。验算：$500 亏 10%（亏 $50）正好卖 $450！",
+          "ultraBasicNote": "计算器一按就知道 500 块进货卖 450 块刚好赔 50 块，50 ÷ 500 = 10%！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 C",
+          "beforeExpression": "$500",
+          "operationBadge": "完成",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "$500",
+      "dseTakeaway": "亏损 10% 反推成本 = 售价 ÷ (1 - 10%)。"
+    },
+    {
+      "id": "m5-q5",
+      "kind": "dseDrill",
+      "prompt": "某店先把商品价格提高 20%，一个月后再按新价格提供 20% 折扣。最终售价比最初原价改变了多少？",
+      "options": ["没有改变 (0%)", "增加了 4%", "减少了 4%", "减少了 2%"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "这是最经典的直觉陷阱！加 20% 后基数变大了，再减 20% 减掉的是「变大后数字的 20%」，所以减得更多！",
+        "应该是减少不是增加！按 100 × 1.2 × 0.8 = 96 算一算。",
+        "太棒了！假设原价 $100 → 加 20% 变 $120 → 打八折变 120 × 0.8 = $96 → 比 $100 少了 $4，就是减少了 4%！",
+        "再乘一遍 1.2 × 0.8 = 0.96，比 1 少了 0.04，即 4%！"
+      ],
+      "hint1Idea": "Paper 2 遇到完全没给具体价钱的百分数变化题，绝招是直接假设原价 = $100！",
+      "hint2FirstStep": "设原价 = 100 → 涨 20% 后 = 100 × 1.2 = 120 → 减 20% 后 = 120 × 0.8 = ?",
+      "solutionSteps": [
+        {
+          "id": "m5-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "用神技「设原价 = $100」",
+          "beforeExpression": "设最初原价 = $100",
+          "operationBadge": "提高 20% (×1.2)",
+          "afterExpression": "新价格 = 100 × 1.2 = $120",
+          "plainExplanation": "涨价 20% 后变成 $120。",
+          "ultraBasicNote": "只要题目全用百分数没给真钱数，设成 100 永远是最省脑子的神技！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "对 $120 打八折（20% 折扣）",
+          "beforeExpression": "$120",
+          "operationBadge": "× (1 - 20%) = × 0.8",
+          "afterExpression": "最终售价 = 120 × 0.8 = $96",
+          "plainExplanation": "120 乘以 0.8 等于 $96。",
+          "ultraBasicNote": "这里减掉的是 120 的 20%（$24），比刚才涨的 $20 多！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m5-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "对比最初的 $100",
+          "beforeExpression": "96 vs 100",
+          "operationBadge": "96 - 100 = -4",
+          "afterExpression": "减少了 4%",
+          "plainExplanation": "从 100 变成 96，刚好少了 4%，选 C！",
+          "ultraBasicNote": "100 的好处就是最后差几块钱就直接等于百分之几！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "减少了 4%",
+      "dseTakeaway": "遇到没给真实金额的连续涨跌题，无脑设原价 = $100，一路用计算器乘倍率！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "用「100大法」和工具箱的【盈亏折扣计算器】秒验算！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "快速把折扣%和盈亏%换算成小数倍率",
+    "buttonSequence": ["4", "2", "0", "÷", "(", "1", "-", "0", ".", "3", ")", "="],
+    "readingGuide": "遇到「20% off / 盈利 15%」不要直接乘 0.2 或 0.15，永远在计算器里先算 (1 - 0.3) 或 (1 + 0.15)。也可以去本 App 第 4 个标签页【救命手册 → 万能分步算题助手】直接输入数字看慢动作步骤！",
+    "warningNote": "切记：中文「八折」代表 (1 - 20%) = 0.8，直接乘 0.8，不要变成 (1 - 0.8) = 0.2！"
+  },
+  "examCheatNotes": [
+    "售价是桥梁：成本 ↔ 售价（看盈亏%）；标价 ↔ 售价（看折扣%）。",
+    "顺向求售价用乘法；已知售价反推原标价或原成本，一律用除法！",
+    "盈利% / 亏损% 的分母永远是【成本 Cost】。",
+    "没有给具体金额的百分数变化题，直接设原价 = 100！"
+  ]
+}

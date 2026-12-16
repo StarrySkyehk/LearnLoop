@@ -1,0 +1,488 @@
+{
+  "id": "mod-04",
+  "order": 4,
+  "stage": "secureTwo",
+  "title": "一元一次不等式与复合不等式（Paper 1 必拿4分）",
+  "englishTitle": "Linear & Compound Inequalities",
+  "dsePaperTerms": ["解複合不等式 Solve the compound inequality", "及 and", "或 or", "最大整數 greatest integer"],
+  "dseWeight": "Paper 1 必考 4分 + Paper 2 必考 2分",
+  "targetMinutes": 25,
+  "iconName": "lessthan.circle",
+  "accentColorName": "teal",
+  "prerequisiteNote": "只要会解普通的一元一次方程（第0章），再记住「乘除负数要掉转开口」这唯一一条新规矩就够了！",
+  "introSummary": "不等式（>、<、≥、≤）其实和解方程 95% 一样，只有两件事要小心：① 乘或除以负数时，不等号开口必须掉头！② DSE 最爱考「及 (and)」或「或 (or)」两条合在一起，还会接着问「有多少个正整数满足？」，跟着数轴画图绝对不会错！",
+  "lessons": [
+    {
+      "id": "m4-l1",
+      "title": "第1课：唯一的大坑——乘除负数要掉转方向！",
+      "plainAnalogy": "你想想：5 比 2 大（5 > 2），但如果两边同时乘以 -1，变成 -5 和 -2，欠 5 块和欠 2 块谁钱多？当然是欠 2 块的更富有（-5 < -2）！所以乘以或除以负数时，大小关系反转，大嘴巴必须立刻掉头！",
+      "coreFormula": "若 -ax > b (a > 0)  ⇒  x < [[b|-a]] （加减移项不掉头，乘除负数才掉头！）",
+      "symbolExplanation": "> 大于（开口吃大数）；< 小于；≥ 大于或等于；≤ 小于或等于。",
+      "miniDemo": [
+        "普通移项（不掉头）：x - 5 > 2  →  x > 7（只是加减法过桥，开口不动！）",
+        "除以正数（不掉头）：3x ≤ 12  →  x ≤ 4（除以 +3 是正数，开口不动！）",
+        "除以负数（必须掉头！）：-2x ≥ 6  →  x ≤ -3（除以 -2，≥ 立刻翻成 ≤！）"
+      ],
+      "dumbMistakeWarning": "有人把 x + 5 > 2 移项变 x > 2 - 5 时，看到右边出现负数 -3 就跟着把 > 掉头！记住：只有「乘以或除以」一个负数时才掉头，单纯右边算成负数不掉头！"
+    },
+    {
+      "id": "m4-l2",
+      "title": "第2课：「及 (AND)」vs「或 (OR)」怎么合并？（数轴救命法）",
+      "plainAnalogy": "【及 (AND)】就像同时要满足妈妈和老师的要求：必须【两个都同时踩中】（重叠部分，双层屋顶）；【或 (OR)】就像有爸爸或妈妈同意就行：只要【踩中其中任何一个】就算通过（全部涂色的区域）！",
+      "coreFormula": "AND (及) = 找重叠部分（交集）；  OR (或) = 找所有覆盖部分（并集）",
+      "symbolExplanation": "千万别靠脑子空想！在草稿纸上画一条横线（数轴），左小右大标出两个数字，画两层箭头一看便知！",
+      "miniDemo": [
+        "例子1 (AND)：x > 2 及 x ≤ 5 → 重叠在 2 和 5 中间 → 2 < x ≤ 5",
+        "例子2 (AND 同向)：x > 2 及 x > 5 → 两个都满足的只能比 5 更大 → x > 5（大大取大）",
+        "例子3 (OR 同向)：x > 2 或 x > 5 → 只要中一个就行，比 2 大就够了 → x > 2（大大取小）",
+        "例子4 (OR 反向)：x < 1 或 x > 4 → 两边分开不重叠，直接照抄：x < 1 或 x > 4"
+      ],
+      "dumbMistakeWarning": "遇到「x > 2 及 x > 5」千万别乱写成 2 < x > 5！在数轴上画出两根往右的线，它们一起重叠的地方只有 5 的右边（x > 5）！"
+    },
+    {
+      "id": "m4-l3",
+      "title": "第3课：(b) 问必考「多少个整数 / 最大整数」",
+      "plainAnalogy": "DSE 几乎每年在算出范围后还会多送 1 分问你：「写下满足条件的最大整数 / 共有多少个正整数」。只要看清楚有没有「等号（≥ 或 ≤）」：有等号包边界那个整数，没等号就不能包边界！",
+      "coreFormula": "无等号 (> / <) = 空心圈（不算边界）；有等号 (≥ / ≤) = 实心点（算边界）",
+      "symbolExplanation": "注意看清题目问的是「整数 (integers)」（包含负数和0）还是「正整数 (positive integers)」（只能从 1, 2, 3... 开始数，不包括 0！）。",
+      "miniDemo": [
+        "若答案是 -1.5 < x ≤ 3：",
+        "① 所有整数：-1, 0, 1, 2, 3（一共 5 个，3 有等号所以算，-1.5 后面最接近的是 -1）",
+        "② 正整数：1, 2, 3（一共 3 个，0 不是正整数！）",
+        "③ 最大整数：3（如果改成 x < 3 没等号，最大整数就只能是 2！）"
+      ],
+      "dumbMistakeWarning": "0 不是正整数！正整数是从 1 开始数 (1, 2, 3...)；另外看到 x < 4 问最大整数时，千万别答 4，没有等号只能选 3！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m4-ex1",
+      "title": "例题1：单条带括号与负系数的不等式",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "解不等式（Solve）：5 - 2(x - 1) ≤ 11",
+      "questionDecoder": [
+        { "examTerm": "5 - 2(x - 1)", "plainMeaning": "先用 -2 乘进括号里，千万别先算 5 - 2！" },
+        { "examTerm": "≤", "plainMeaning": "小于或等于" }
+      ],
+      "strategyOverview": "拆括号 → 移项合并 → 最后除以 -2 时记得把 ≤ 掉转成 ≥！",
+      "steps": [
+        {
+          "id": "m4-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆括号：-2 乘进 (x - 1)",
+          "beforeExpression": "5 - 2(x - 1) ≤ 11",
+          "operationBadge": "(-2)×x=-2x；(-2)×(-1)=+2",
+          "afterExpression": "5 - 2x + 2 ≤ 11",
+          "plainExplanation": "-2 乘 x 得 -2x，-2 乘 -1 得 +2。",
+          "ultraBasicNote": "再次强调：5 和 2 不能先减！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "合并数字并移项到右边",
+          "beforeExpression": "7 - 2x ≤ 11",
+          "operationBadge": "+7 过桥变 -7",
+          "afterExpression": "-2x ≤ 4",
+          "plainExplanation": "5 + 2 = 7，把 +7 移去右边变成 11 - 7 = 4。注意现在只是加减移项，符号 ≤ 保持不动！",
+          "ultraBasicNote": "只要还没乘除负数，大嘴巴方向就不要动。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "两边除以 -2，大嘴巴立刻掉头！",
+          "beforeExpression": "-2x ≤ 4",
+          "operationBadge": "÷ (-2) → ≤ 翻成 ≥",
+          "afterExpression": "x ≥ -2",
+          "plainExplanation": "两边同时除以负数 -2，右边 4 ÷ (-2) = -2，不等号 ≤ 立刻反转成 ≥！",
+          "ultraBasicNote": "代入验证：试选 x = 0（满足 0 ≥ -2）：左边 = 5 - 2(0-1) = 7 ≤ 11，成立！再试 x = -3：5 - 2(-3-1) = 13，不 ≤ 11。验证完美！",
+          "pitfallAlert": "忘记把 ≤ 翻成 ≥ 是本题唯一且最致命的失分点！"
+        }
+      ],
+      "finalAnswer": "x ≥ -2",
+      "dseMarkingTip": "遇到 ≤ / ≥ 题目，做完随便代 x = 0 或 x = 1 进原式检查方向有没有翻对！"
+    },
+    {
+      "id": "m4-ex2",
+      "title": "例题2：DSE 真题标准（分数不等式 + AND 复合）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "(a) 解複合不等式 [[4x + 6|3]] > x - 1 及 2x - 5 ≤ 3。\n(b) 寫出所有能同時滿足 (a) 的不等式的正整數。",
+      "questionDecoder": [
+        { "examTerm": "及 (AND)", "plainMeaning": "把两条不等式分开解完，再画数轴找「两条同时重叠」的地方" },
+        { "examTerm": "正整數", "plainMeaning": "1, 2, 3, 4...（不包括 0 和负数！）" }
+      ],
+      "strategyOverview": "先分别解第一条（去分母乘 3）和第二条，再把两个范围画在同一条数轴上找重叠区域。",
+      "steps": [
+        {
+          "id": "m4-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "解第一条不等式（两边乘以正数 3 去分母）",
+          "beforeExpression": "[[4x + 6|3]] > x - 1",
+          "operationBadge": "两边 × 3（右边记得加括号！）",
+          "afterExpression": "4x + 6 > 3x - 3  →  x > -9",
+          "plainExplanation": "右边 (x - 1) × 3 = 3x - 3。把 3x 移左边变成 4x - 3x = x；把 +6 移右边变成 -3 - 6 = -9。",
+          "ultraBasicNote": "3 是正数，乘以 3 不需要掉转 > 符号。另外记得右边 3 要同时乘 x 和 -1！",
+          "pitfallAlert": "右边忘乘 -1 会写成 3x - 1！"
+        },
+        {
+          "id": "m4-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "解第二条不等式",
+          "beforeExpression": "2x - 5 ≤ 3",
+          "operationBadge": "-5 变 +5，再 ÷ 2",
+          "afterExpression": "2x ≤ 8  →  x ≤ 4",
+          "plainExplanation": "3 + 5 = 8，8 ÷ 2 = 4，得到 x ≤ 4。",
+          "ultraBasicNote": "这里除以正数 2，所以 ≤ 方向不变。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "用「及 (AND)」合并两个结果",
+          "beforeExpression": "x > -9  及  x ≤ 4",
+          "operationBadge": "数轴重叠：-9 的右边 与 4 的左边",
+          "afterExpression": "-9 < x ≤ 4",
+          "plainExplanation": "既要比 -9 大，又要小于等于 4，重叠区域就是夹在 -9 和 4 中间：-9 < x ≤ 4。",
+          "ultraBasicNote": "标准格式从小到大写：小数字在左，x 在中间，大数字在右。注意 -9 那边是 <（没有等号），4 那边是 ≤（有等号）！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-ex2-s4",
+          "stepNumber": 4,
+          "actionTitle": "做 (b) 问：写出所有满足 -9 < x ≤ 4 的正整数",
+          "beforeExpression": "-9 < x ≤ 4",
+          "operationBadge": "正整数从 1 开始数，4 有等号所以包 4",
+          "afterExpression": "1, 2, 3, 4",
+          "plainExplanation": "虽然 -8 到 0 都在范围内，但题目只问「正整数」，所以从 1 开始数到 4（因为 ≤ 4 含等号）。",
+          "ultraBasicNote": "如果题目问的是「有多少个整数」，就要数 -8, -7, ..., 0, 1, 2, 3, 4，一共 13 个！所以务必看清「整数」还是「正整数」！",
+          "pitfallAlert": "把 0 写进正整数里会被扣分！"
+        }
+      ],
+      "finalAnswer": "(a) -9 < x ≤ 4；  (b) 1, 2, 3, 4",
+      "dseMarkingTip": "Paper 1 这类 4 分题给分很慷慨：解对第1条 (M1) + 解对第2条 (M1) + 合并正确 (A1) + (b) 问写对 (A1)。"
+    },
+    {
+      "id": "m4-ex3",
+      "title": "例题3：「或 (OR)」复合不等式（最容易写错合并！）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "解複合不等式 3x + 4 > 19  或  7 - 2x ≤ 1。",
+      "questionDecoder": [
+        { "examTerm": "或 (OR)", "plainMeaning": "画数轴时，只要被「任何一条线」盖到的地方全部都要！" }
+      ],
+      "strategyOverview": "分别解出两条不等式，画数轴看是同向还是反向：如果是同向「或」，范围大的那条直接吞掉小的那条！",
+      "steps": [
+        {
+          "id": "m4-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "解第一条 3x + 4 > 19",
+          "beforeExpression": "3x + 4 > 19",
+          "operationBadge": "3x > 15",
+          "afterExpression": "x > 5",
+          "plainExplanation": "19 - 4 = 15，除以 3 得 x > 5。",
+          "ultraBasicNote": "正数 3 除过去不变号。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "解第二条 7 - 2x ≤ 1（小心 -2x！）",
+          "beforeExpression": "7 - 2x ≤ 1",
+          "operationBadge": "-2x ≤ -6 → 除以 -2 掉头",
+          "afterExpression": "x ≥ 3",
+          "plainExplanation": "1 - 7 = -6，所以 -2x ≤ -6；两边除以负数 -2，-6 ÷ (-2) = +3，且 ≤ 掉头成 ≥！",
+          "ultraBasicNote": "(-6) ÷ (-2)：负负得正等于 3。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "用「或 (OR)」合并：x > 5 或 x ≥ 3",
+          "beforeExpression": "x > 5  或  x ≥ 3",
+          "operationBadge": "同向 OR：谁地盘大就选谁",
+          "afterExpression": "x ≥ 3",
+          "plainExplanation": "比 3 大的数已经把比 5 大的数全部包进去了！因为是「或（只要满足其中一个即可）」，所以从 3 往右全部都是答案，直接化简成 x ≥ 3！",
+          "ultraBasicNote": "口诀背起来：同向「及 (AND)」选更严格的（大大取大 → x > 5）；同向「或 (OR)」选更宽松的（大大取小 → x ≥ 3）！",
+          "pitfallAlert": "如果只写「x > 5 或 x ≥ 3」而没有化简成 x ≥ 3，会丢最后 1 分！"
+        }
+      ],
+      "finalAnswer": "x ≥ 3",
+      "dseMarkingTip": "遇到「或 (OR)」且两个箭头朝同一个方向指，一定要合并化简成单个不等式，不要两句并排交卷！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m4-q1",
+      "kind": "guidedStep",
+      "prompt": "解 -5x > 20 时，最后一步两边同时除以 -5，正确答案是什么？",
+      "options": ["x > -4", "x < -4", "x > 4", "x < 4"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "数字 20 ÷ (-5) = -4 算对了，但除以负数时大嘴巴 > 忘记掉头变成 < ！",
+        "满分！正数 20 除以负数 -5 得 -4，同时因为除以负数，> 掉头成 < ！",
+        "既有正负号算错（20 ÷ (-5) = -4），又忘记掉转不等号方向。",
+        "20 ÷ (-5) 应该是负数 -4，不是 +4。"
+      ],
+      "hint1Idea": "记住两件事：20 ÷ (-5) 是正还是负？除以负数时不等号要干嘛？",
+      "hint2FirstStep": "把 > 翻成 <，再算 20 ÷ (-5) = -4。",
+      "solutionSteps": [
+        {
+          "id": "m4-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "准备两边除以 -5",
+          "beforeExpression": "-5x > 20",
+          "operationBadge": "除以负数要变向",
+          "afterExpression": "x < [[20|-5]]",
+          "plainExplanation": "开口从 > 掉转成 <。",
+          "ultraBasicNote": "乘除负数必须掉头。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "算出右边除法",
+          "beforeExpression": "x < [[20|-5]]",
+          "operationBadge": "异号得负",
+          "afterExpression": "x < -4",
+          "plainExplanation": "20 ÷ (-5) = -4，所以 x < -4。",
+          "ultraBasicNote": "试代 x = -10：(-5)×(-10) = 50 > 20，成立！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "x < -4",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "稳稳记住掉头法则。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x < -4",
+      "dseTakeaway": "乘除负数不掉头 = 直接送掉答案分，看到负系数就先圈起来提醒自己！"
+    },
+    {
+      "id": "m4-q2",
+      "kind": "guidedStep",
+      "prompt": "如果算出「x > 3 及 (AND) x > 7」，合并后的最终范围是什么？",
+      "options": ["x > 3", "x > 7", "3 < x < 7", "无解"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "如果是 x = 4，它满足 x > 3 但不满足 x > 7！题目写的是「及 (AND)」，必须两个都满足才行。",
+        "答对了！「及」必须同时满足两个条件，比 7 大肯定也比 3 大，重叠部分就是 x > 7。",
+        "5 在 3 和 7 中间，但它并不大于 7！两个箭头都向右指，它们在 3 到 7 之间只有一条线，没有重叠！",
+        "两条线在 7 的右边有重叠（比如 8, 9, 10 都同时大于 3 和 7），所以不是无解。"
+      ],
+      "hint1Idea": "用数轴画两条向右的箭头：一条从 3 出发向右，一条从 7 出发向右，看看哪里是「双层覆盖」！",
+      "hint2FirstStep": "找个数字试一试：4 满足两条吗？8 满足两条吗？",
+      "solutionSteps": [
+        {
+          "id": "m4-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "在数轴上画两条线",
+          "beforeExpression": "x > 3 且 x > 7",
+          "operationBadge": "都往右画",
+          "afterExpression": "7 的右边有两条线重叠",
+          "plainExplanation": "3 到 7 之间只有一条线，7 往右才有两条线。",
+          "ultraBasicNote": "「及 (AND)」要找的是两层重叠的部分。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "应用口诀：大大取大",
+          "beforeExpression": "x > 3 及 x > 7",
+          "operationBadge": "AND 取严格边界",
+          "afterExpression": "x > 7",
+          "plainExplanation": "选 B (x > 7)。",
+          "ultraBasicNote": "如果把「及」换成「或 (OR)」，答案才会变成 x > 3。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "试数确认",
+          "beforeExpression": "代 x = 8",
+          "operationBadge": "8>3 且 8>7",
+          "afterExpression": "成立",
+          "plainExplanation": "完全正确。",
+          "ultraBasicNote": "试数字是最不容易搞混的办法！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x > 7",
+      "dseTakeaway": "AND 取两层重叠（都满足），OR 取一层就够（任一满足）。"
+    },
+    {
+      "id": "m4-q3",
+      "kind": "dseDrill",
+      "prompt": "解複合不等式：x - 3 < 2  及  3x + 1 ≥ -5",
+      "options": ["-2 ≤ x < 5", "-2 < x ≤ 5", "x ≥ -2", "x < 5"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "满分！第一条得 x < 5，第二条 3x ≥ -6 得 x ≥ -2，合并就是 -2 ≤ x < 5！",
+        "你把等号放在错的一边啦！第一条是 <（没等号），第二条是 ≥（有等号），所以等号应该在 -2 那边！",
+        "题目是「及 (AND)」，两条要取重叠中间那一段，不能只写一边。",
+        "题目是「及 (AND)」，还要被 x ≥ -2 挡住左边，不能无限往左跑。"
+      ],
+      "hint1Idea": "分开解出每条不等式，注意看哪一边带着等号，然后夹在中间写。",
+      "hint2FirstStep": "第一条：x < 2 + 3 = 5；第二条：3x ≥ -5 - 1 = -6。",
+      "solutionSteps": [
+        {
+          "id": "m4-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "解第一条 x - 3 < 2",
+          "beforeExpression": "x - 3 < 2",
+          "operationBadge": "-3 过桥变 +3",
+          "afterExpression": "x < 5",
+          "plainExplanation": "2 + 3 = 5，没有等号。",
+          "ultraBasicNote": "记住 x < 5 往左走。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "解第二条 3x + 1 ≥ -5",
+          "beforeExpression": "3x + 1 ≥ -5",
+          "operationBadge": "+1 过桥变 -1；再 ÷ 3",
+          "afterExpression": "3x ≥ -6  →  x ≥ -2",
+          "plainExplanation": "-5 - 1 = -6，除以正数 3 不掉头，得 x ≥ -2。",
+          "ultraBasicNote": "欠 5 块又欠 1 块 = 欠 6 块 (-6)。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "合并重叠范围",
+          "beforeExpression": "x ≥ -2 及 x < 5",
+          "operationBadge": "夹在 -2 和 5 之间",
+          "afterExpression": "-2 ≤ x < 5",
+          "plainExplanation": "从小到大写成 -2 ≤ x < 5，选 A。",
+          "ultraBasicNote": "检查等号：-2 是实心点(≤)，5 是空心圈(<)。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "-2 ≤ x < 5",
+      "dseTakeaway": "合并写 -2 ≤ x < 5 时，务必核对哪一端有等号、哪一端没等号！"
+    },
+    {
+      "id": "m4-q4",
+      "kind": "dseDrill",
+      "prompt": "满足不等式 -3 < x ≤ 2 的整数（integers）共有多少个？",
+      "options": ["4 个", "5 个", "6 个", "2 个"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你是不是漏数了 0，或者漏了边界的 2？写出来数：-2, -1, 0, 1, 2，一共 5 个！",
+        "太稳了！-2, -1, 0, 1, 2，全部列出来数一数刚刚好 5 个！",
+        "左边 -3 下面没有等号（是 < 而不是 ≤），所以 -3 不能算进去！",
+        "题目问的是「整数 (integers)」不是「正整数 (positive integers)」，所以 0 和负整数也要一起数！"
+      ],
+      "hint1Idea": "不要用心算相减，直接把所有在 -3 和 2 之间的整数一个一个写出来数，只需 3 秒！",
+      "hint2FirstStep": "从比 -3 大的最小整数 -2 开始写：-2, -1, 0, ...",
+      "solutionSteps": [
+        {
+          "id": "m4-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "检查两端能不能取",
+          "beforeExpression": "-3 < x ≤ 2",
+          "operationBadge": "-3 不含等号；2 含等号",
+          "afterExpression": "最小整数是 -2，最大整数是 2",
+          "plainExplanation": "不包含 -3，包含 2。",
+          "ultraBasicNote": "注意负数大小：比 -3 大 1 的整数是 -2（不是 -4！-4 比 -3 更小）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "全部列出来逐个数",
+          "beforeExpression": "-2, -1, 0, 1, 2",
+          "operationBadge": "数一数",
+          "afterExpression": "共 5 个",
+          "plainExplanation": "注意题目没写「正」，所以 0 和负整数全都要算进去，共 5 个。",
+          "ultraBasicNote": "写出来点手指头数，绝对 0 失误。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "核对选项",
+          "beforeExpression": "5 个",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "又稳稳多赚一分。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "5 个",
+      "dseTakeaway": "数整数个数别偷懒直接减，列出来数最不会算少 0 或算错负数边界！"
+    },
+    {
+      "id": "m4-q5",
+      "kind": "dseDrill",
+      "prompt": "解複合不等式：[[x + 1|2]] ≥ 2  或  3 - x ≤ 4",
+      "options": ["-1 ≤ x ≤ 3", "x ≥ 3", "x ≥ -1", "x ≤ -1"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "看清楚连接词是「或 (OR)」不是「及 (AND)」！这里两条不等式甚至都是朝右画，不能随便夹在中间。",
+        "如果连接词是「及 (AND)」，两条朝右的重叠部分才是 x ≥ 3！但这里是「或 (OR)」，只要满足其中一个就行，地盘更大的是 x ≥ -1！",
+        "满分！第一条得 x ≥ 3，第二条 -x ≤ 1 掉头得 x ≥ -1；因为是「或 (OR)」且同向右指，取地盘更大的 x ≥ -1！",
+        "第二条 3 - x ≤ 4 → -x ≤ 1，除以 -1 时忘记掉转开口啦！≤ 要掉头变成 ≥！"
+      ],
+      "hint1Idea": "先把两条分别解出来（注意第二条除以 -1 要掉头），再看它们箭头朝哪个方向、连接词是「或 (OR)」！",
+      "hint2FirstStep": "第一条：x + 1 ≥ 4 → x ≥ 3；第二条：-x ≤ 1 → x ≥ -1。",
+      "solutionSteps": [
+        {
+          "id": "m4-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "解第一条 [[x + 1|2]] ≥ 2",
+          "beforeExpression": "[[x + 1|2]] ≥ 2",
+          "operationBadge": "两边 ×2，再 -1",
+          "afterExpression": "x ≥ 3",
+          "plainExplanation": "x + 1 ≥ 4，移项得 x ≥ 3。",
+          "ultraBasicNote": "乘以正数 2 不变号。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m4-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "解第二条 3 - x ≤ 4（小心 -x 掉头！）",
+          "beforeExpression": "3 - x ≤ 4",
+          "operationBadge": "-x ≤ 1 → ÷(-1) 翻向",
+          "afterExpression": "x ≥ -1",
+          "plainExplanation": "把 3 移右边得 -x ≤ 1，两边除以 -1，≤ 翻成 ≥，得到 x ≥ -1。",
+          "ultraBasicNote": "-x 就是 -1 × x，所以要除以 -1，不等号必须掉头。",
+          "pitfallAlert": "最容易忘记把 ≤ 掉头！"
+        },
+        {
+          "id": "m4-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "用「或 (OR)」合并两个同向不等式",
+          "beforeExpression": "x ≥ 3  或  x ≥ -1",
+          "operationBadge": "同向 OR 取覆盖更广的那个",
+          "afterExpression": "x ≥ -1",
+          "plainExplanation": "所有 ≥ 3 的数都已经包含在 ≥ -1 里面了！用「或」连起来，答案就是地盘最大的 x ≥ -1，选 C！",
+          "ultraBasicNote": "试代 x = 0：虽然 0 不满足第一条，但 0 满足第二条 (3-0=3 ≤ 4)，因为是「或」，只要一条成立就算对！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x ≥ -1",
+      "dseTakeaway": "做复合不等式第一件事：拿笔把题目里的「及 (AND)」或「或 (OR)」重重圈起来！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "用计算器随便代 1 个数字，检验不等号有没有掉转错！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "做完不等式，怀疑自己忘掉转方向了？",
+    "buttonSequence": ["7", "-", "2", "×", "0", "="],
+    "readingGuide": "假设你算出来的答案是 x ≤ 3。挑一个落在你答案里的简单数字（比如 x = 0），代回原题左手边按一遍，看看它是不是真的 ≤ 右手边！然后再挑一个不在答案里的数（比如 x = 10），代进去看看是不是真的不成立。两个都对就 100% 拿满分！",
+    "warningNote": "不要刚好代边界那个数字（例如刚好代 3），要代区间内部的数字（例如 0）才看得出方向对不对！"
+  },
+  "examCheatNotes": [
+    "加减移项永远不掉头！只有乘或除以【负数】才掉转不等号！",
+    "「及 (AND)」取重叠部分；「或 (OR)」取所有覆盖部分。",
+    "数整数时先写出来数：没有等号不包边界，问「正整数」千万别把 0 算进去！"
+  ]
+}

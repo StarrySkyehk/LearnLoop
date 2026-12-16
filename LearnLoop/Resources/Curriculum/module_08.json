@@ -1,0 +1,455 @@
+{
+  "id": "mod-08",
+  "order": 8,
+  "stage": "pushThree",
+  "title": "坐标变换与直角坐标基础（冲 3 必拿题）",
+  "englishTitle": "Rectangular Coordinates & Transformations",
+  "dsePaperTerms": ["旋轉 Rotate", "反射 Reflect", "平移 Translate", "距離 Distance", "斜率 Slope"],
+  "dseWeight": "Paper 1 必考 4分 + Paper 2 必考 2–4分",
+  "targetMinutes": 25,
+  "iconName": "point.topleft.down.curvedto.point.bottomright.up",
+  "accentColorName": "emerald",
+  "prerequisiteNote": "只要认得十字坐标轴（横着是 x，竖着是 y）和会画一个 L 形小直角，旋转、反射和两点距离全是送分题！",
+  "introSummary": "这一章是从 Level 2 冲上 Level 3 的第一块金矿！Paper 1 和 Paper 2 每年必考一道「坐标旋转/反射/平移」（只要用笔在草稿纸画个迷你坐标轴一转就出来，根本不用死背公式！），还会顺便考斜率、中点和两点距离。",
+  "lessons": [
+    {
+      "id": "m8-l1",
+      "title": "第1课：平移 & 反射（完全不用背，直接想象照镜子！）",
+      "plainAnalogy": "坐标 (x, y) 就是「先横走 x，再竖走 y」。\n• 【平移 (Translate)】：左右走改 x（右加左减），上下走改 y（上加下减）！\n• 【反射 (Reflect)】：拿 x 轴当镜子照，左右不变，上下翻面（y 变负号）；拿 y 轴当镜子照，上下不变，左右翻面（x 变负号）！",
+      "coreFormula": "沿 x 轴反射：(x, y) → (x, -y)；   沿 y 轴反射：(x, y) → (-x, y)",
+      "symbolExplanation": "如果遇到「沿直线 x = k 反射」（竖直镜子），只要保证镜子到原点的距离 = 镜子到像点的距离（即新旧 x 的平均值等于 k）！",
+      "miniDemo": [
+        "点 A(3, 5) 向左平移 4 单位、向上平移 2 单位 → (3 - 4, 5 + 2) = (-1, 7)",
+        "点 A(3, 5) 沿 x 轴反射 → x 不动，y 变号 → (3, -5)",
+        "点 A(3, 5) 沿 y 轴反射 → y 不动，x 变号 → (-3, 5)"
+      ],
+      "dumbMistakeWarning": "反射口诀记住：「沿谁反射，谁就不变，另一个变号！」（沿 x 轴反射 → x 不变，y 变号！）很多同学刚好记反！"
+    },
+    {
+      "id": "m8-l2",
+      "title": "第2课：旋转 90°/180°（别死背！用草稿纸“转纸法”100%做对）",
+      "plainAnalogy": "旋转 90° 顺时针还是逆时针最容易背混！教你一个考场作弊级物理大招：在草稿纸随便画个十字坐标轴，把点 A(3, 2) 画在第一象限（x 长 3、y 短 2），然后【真的把你的草稿纸按题目要求旋转 90°】，看那个点现在跑到了第几象限（决定正负号），长边和短边谁变成横谁变成竖（决定 3 和 2 谁在前）！",
+      "coreFormula": "绕原点旋转 180°：(x, y) → (-x, -y)\n逆时针 90°：(x, y) → (-y, x)；   顺时针 90°：(x, y) → (y, -x)",
+      "symbolExplanation": "四个象限正负号：右上 I (+, +)，左上 II (-, +)，左下 III (-, -)，右下 IV (+, -)。逆时针 (anticlockwise) 是往左转；顺时针 (clockwise) 是往右转！",
+      "miniDemo": [
+        "点 P(4, 1) 绕原点顺时针旋转 90°：",
+        "① 画在右上第一象限（横4，竖1）；② 纸向右转 90° → 点掉去右下第四象限 (+, -)；",
+        "③ 长边4变成竖的，短边1变成横的 → 新坐标 = (1, -4)！",
+        "绕原点转 180° 最简单：x 和 y 两个一起变负号 → (-4, -1)！"
+      ],
+      "dumbMistakeWarning": "千万别分不清顺时针 (clockwise) 和逆时针 (anticlockwise)！看考场手表/墙上时钟的秒针走的方向就是顺时针（从 12 点走向 3 点）！"
+    },
+    {
+      "id": "m8-l3",
+      "title": "第3课：极坐标 (r, θ) & 两点距离/中点/斜率三大公式",
+      "plainAnalogy": "DSE 有时候会把旋转跟「极坐标 (r, θ)」混在一起考！极坐标 (r, θ) 就是「从原点出发走 r 米，角度是逆时针转 θ 度」。逆时针旋转 90° 只要直接把角度 θ 加 90° 就出答案！至于两点之间的计算，背下下面三个小公式即可：",
+      "coreFormula": "中点 = ([[x₁+x₂|2]], [[y₁+y₂|2]])；  斜率 m = [[y₂ - y₁|x₂ - x₁]]；  距离 = √[(x₂-x₁)² + (y₂-y₁)²]",
+      "symbolExplanation": "斜率 m 就是「爬山有多陡」：上下高度差 (y₂ - y₁) 除以 左右水平差 (x₂ - x₁)。两条直线平行 → m₁ = m₂；两条直线垂直 → m₁ × m₂ = -1！",
+      "miniDemo": [
+        "A(1, 2) 和 B(5, 8)：",
+        "• 中点 = ([[1+5|2]], [[2+8|2]]) = (3, 5)",
+        "• 斜率 m = [[8-2|5-1]] = [[6|4]] = [[3|2]]",
+        "• 距离 AB = √[(5-1)² + (8-2)²] = √[16 + 36] = √52"
+      ],
+      "dumbMistakeWarning": "算斜率时千万别把 x 放在上面！记住「y 在天上（分子），x 在地下（分母）」；而且上下减的顺序必须一致（都是第2点减第1点）！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m8-ex1",
+      "title": "例题1：DSE Paper 1 必考坐标两步变换",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "點 P 的坐標為 (-3, 4)。若 P 繞原點順時針方向旋轉 90° 至 Q，再將 Q 向左平移 2 單位至 R，求 Q 和 R 的坐標。",
+      "questionDecoder": [
+        { "examTerm": "繞原點順時針旋轉 90°", "plainMeaning": "用转纸法或公式 (x, y) → (y, -x)" },
+        { "examTerm": "向左平移 2 單位", "plainMeaning": "x 坐标减 2，y 坐标不变" }
+      ],
+      "strategyOverview": "先一步做完旋转得出 Q，再从 Q 出发向左平移 2 得到 R，千万别跳步！",
+      "steps": [
+        {
+          "id": "m8-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "第1步：P(-3, 4) 绕原点顺时针旋转 90° 到 Q",
+          "beforeExpression": "P(-3, 4)",
+          "operationBadge": "公式 (x, y) → (y, -x)（或转纸法）",
+          "afterExpression": "Q(4, 3)",
+          "plainExplanation": "把原本的 y=4 放到前面，把原本的 x=-3 变号成 -(-3)=+3 放到后面，得 Q(4, 3)！",
+          "ultraBasicNote": "用转纸法检查：P(-3, 4) 在左上第二象限，顺时针（向右）转 90° 后掉进右上第一象限 (+, +)，两个数字对调，刚好是 (4, 3)！完全不用怕背错符号！",
+          "pitfallAlert": "常见错误：忘记负负得正把 -(-3) 写成了 -3！"
+        },
+        {
+          "id": "m8-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "第2步：把 Q(4, 3) 向左平移 2 个单位到 R",
+          "beforeExpression": "Q(4, 3)",
+          "operationBadge": "向左 → x 减去 2；y 不变",
+          "afterExpression": "R(4 - 2, 3) = R(2, 3)",
+          "plainExplanation": "在坐标轴上向左走，x 变小 2，所以 4 - 2 = 2；上下没动，y 还是 3。",
+          "ultraBasicNote": "记住：左右移动只改 x（左减右加）；上下移动只改 y（下减上加）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "核对两个坐标",
+          "beforeExpression": "Q(4, 3), R(2, 3)",
+          "operationBadge": "确认",
+          "afterExpression": "Q = (4, 3)，R = (2, 3)",
+          "plainExplanation": "两问都清楚写出括号坐标，轻松拿分！",
+          "ultraBasicNote": "DSE 写坐标一定记得外面加圆括号和中间写逗号。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "Q(4, 3)，R(2, 3)",
+      "dseMarkingTip": "Paper 1 第 6–8 题常考这类坐标变换，在试卷空白处画出简单象限位置立刻秒杀！"
+    },
+    {
+      "id": "m8-ex2",
+      "title": "例题2：算两点距离、中点与垂直斜率",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "已知點 A(-1, 3) 與點 B(5, -5)。\n(a) 求 AB 的斜率。\n(b) 求線段 AB 的長度（距離）。",
+      "questionDecoder": [
+        { "examTerm": "斜率 Slope", "plainMeaning": "用公式 m = (y₂ - y₁) / (x₂ - x₁)" },
+        { "examTerm": "長度 / 距離", "plainMeaning": "用毕氏定理（勾股定理）距离公式 √[(x₂-x₁)² + (y₂-y₁)²]" }
+      ],
+      "strategyOverview": "先标清楚 x₁=-1, y₁=3, x₂=5, y₂=-5，然后老老实实带括号代入公式！",
+      "steps": [
+        {
+          "id": "m8-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：套斜率公式（注意双减号！）",
+          "beforeExpression": "A(-1, 3), B(5, -5)",
+          "operationBadge": "m = [[y₂ - y₁|x₂ - x₁]]",
+          "afterExpression": "m = [[-5 - 3|5 - (-1)]] = [[-8|6]] = -[[4|3]]",
+          "plainExplanation": "分子：-5 - 3 = -8；分母：5 - (-1) = 5 + 1 = 6。上下约除以 2 得 -[[4|3]]。",
+          "ultraBasicNote": "代入负数时一定给它套上小括号 (-1)，这样就不会漏掉双负号变成 5 - 1 = 4！",
+          "pitfallAlert": "90% 错误来自 5 - (-1) 错算成 4，以及把 x 放上面 y 放下面！"
+        },
+        {
+          "id": "m8-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问：套两点距离公式",
+          "beforeExpression": "AB = √[(x₂ - x₁)² + (y₂ - y₁)²]",
+          "operationBadge": "代入刚才算好的差值 6 和 -8",
+          "afterExpression": "AB = √[6² + (-8)²] = √[36 + 64] = √100 = 10",
+          "plainExplanation": "水平差是 6（平方 36），垂直差是 -8（平方 +64），相加得 100，开根号等于 10！",
+          "ultraBasicNote": "记住 (-8)² = +64，绝对不是 -64！算距离时根号里面永远是两个正数相加！",
+          "pitfallAlert": "计算器按 (-8)² 时千万记得给 -8 加括号！"
+        }
+      ],
+      "finalAnswer": "(a) -[[4|3]]；  (b) 10",
+      "dseMarkingTip": "Casio 计算器还可以按 Pol(x₂-x₁, y₂-y₁) 一键直接算出两点距离 10（见下方计算器攻略）！"
+    },
+    {
+      "id": "m8-ex3",
+      "title": "例题3：极坐标与三角形面积（Paper 2 / Paper 1 冲 3 题）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "在極坐標系中，點 A 和點 B 的極坐標分別為 (6, 40°) 及 (8, 130°)。O 為極點。\n(a) 求 ∠AOB。\n(b) 求 △OAB 的面積。",
+      "questionDecoder": [
+        { "examTerm": "極坐標 (r, θ)", "plainMeaning": "r 是到中心 O 的距离长度；θ 是从正东方向(0°)逆时针转过去的角度" }
+      ],
+      "strategyOverview": "两根射线从 O 点出发，夹角就是两个角度相减 (130° - 40° = 90°)！刚好是直角三角形，面积直接 ½ × 底 × 高！",
+      "steps": [
+        {
+          "id": "m8-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "算夹角 ∠AOB（大角度减小角度）",
+          "beforeExpression": "A 在 40° 方向，B 在 130° 方向",
+          "operationBadge": "130° - 40°",
+          "afterExpression": "∠AOB = 90°",
+          "plainExplanation": "两根指针一根指向 40°，一根指向 130°，中间夹角刚好是 90°（垂直直角！）。",
+          "ultraBasicNote": "DSE 极坐标送分套路：两个角度相减几乎总是刚好等于 90° 或 180°！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "利用直角三角形面积公式 ½ × OA × OB",
+          "beforeExpression": "OA = 6, OB = 8, ∠AOB = 90°",
+          "operationBadge": "[[1|2]] × 6 × 8",
+          "afterExpression": "面积 = 24",
+          "plainExplanation": "因为 ∠AOB = 90°，OA 和 OB 就是直角三角形的底和高！面积 = ½ × 6 × 8 = 24。",
+          "ultraBasicNote": "如果不是 90°（比如 60°），也可以用三角面积公式 ½ × a × b × sinC = ½ × 6 × 8 × sin60°。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) 90°；  (b) 24",
+      "dseMarkingTip": "看到极坐标不要怕，先把两个点的角度相减看看是不是 90°！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m8-q1",
+      "kind": "guidedStep",
+      "prompt": "点 A(5, -2) 沿【x 轴】反射后，新坐标是多少？",
+      "options": ["(-5, -2)", "(5, 2)", "(-5, 2)", "(-2, 5)"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "记反啦！沿【x 轴】反射就像拿 x 轴当镜子，左右 x 不变，上下 y 才变号！你做成了沿 y 轴反射。",
+        "太对了！沿 x 轴反射 → x=5 保持不变，y=-2 变号成 +2，答案 (5, 2)！",
+        "你把 x 和 y 两个都变号了，那是绕原点旋转 180°，不是沿 x 轴反射！",
+        "反射不会把 x 和 y 的位置对调，只有旋转 90° 才会对调位置。"
+      ],
+      "hint1Idea": "口诀：沿哪个轴反射，那个轴的数字就【不动】，另一个变正负号！",
+      "hint2FirstStep": "沿 x 轴 → x=5 不动；y=-2 变正负号。",
+      "solutionSteps": [
+        {
+          "id": "m8-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "确认镜子是 x 轴（横线）",
+          "beforeExpression": "A(5, -2)",
+          "operationBadge": "沿 x 轴反射 → x 不变，y 变号",
+          "afterExpression": "(5, -(-2)) = (5, 2)",
+          "plainExplanation": "点原本在右下第四象限，跨过横线 x 轴照镜子就翻到了右上第一象限 (5, 2)。",
+          "ultraBasicNote": "画个十字架点一下位置，一眼就能看出 x 还是 5，只是从下面跑到上面变成 +2。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "排除其他选项",
+          "beforeExpression": "(5, 2)",
+          "operationBadge": "核对",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "稳稳拿分！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "口诀复习",
+          "beforeExpression": "沿 x 轴 y 变号；沿 y 轴 x 变号",
+          "operationBadge": "记住",
+          "afterExpression": "100% 正确",
+          "plainExplanation": "完结。",
+          "ultraBasicNote": "画图验证只需 2 秒。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(5, 2)",
+      "dseTakeaway": "反射口诀：沿谁反射谁不动，另一个坐标正负反转。"
+    },
+    {
+      "id": "m8-q2",
+      "kind": "guidedStep",
+      "prompt": "点 P(2, 5) 绕原点【逆时针】旋转 90° 后，新坐标是什么？（提示：用转纸法看它转去第几象限！）",
+      "options": ["(5, -2)", "(-5, 2)", "(-2, -5)", "(5, 2)"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "(5, -2) 在右下第四象限，那是【顺时针】（向右转）的结果！题目是【逆时针】（向左转）！",
+        "满分！P(2, 5) 在第一象限，逆时针向左转 90° 跑到左上第二象限 (-, +)，数字对调成 (-5, 2)！",
+        "(-2, -5) 是旋转 180°（掉进第三象限）的结果。",
+        "第一象限旋转 90° 后不可能还留在第一象限！"
+      ],
+      "hint1Idea": "P(2, 5) 在右上角（第一象限）。逆时针就是往【左】转 90°，它会转进左上角（第二象限：x 是负的，y 是正的）！",
+      "hint2FirstStep": "先定象限正负：第二象限是 (- , +)；再把 2 和 5 对调。",
+      "solutionSteps": [
+        {
+          "id": "m8-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "判断象限（逆时针 = 向左转一格）",
+          "beforeExpression": "P(2, 5) 在右上第一象限",
+          "operationBadge": "向左转 90° → 左上第二象限",
+          "afterExpression": "符号必为 (- , +)",
+          "plainExplanation": "第二象限的坐标一定是左边负数、右边正数！只看选项就知道只有 B (-5, 2) 符合 (- , +)！",
+          "ultraBasicNote": "天哪！甚至不用对调数字，光是判断象限正负号 (-, +) 就已经直接锁定唯一答案 B 了！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "套公式验证：逆时针 90° (x, y) → (-y, x)",
+          "beforeExpression": "(2, 5)",
+          "operationBadge": "(-y, x)",
+          "afterExpression": "(-5, 2)",
+          "plainExplanation": "把 y=5 放前面加负号变 -5，x=2 放后面，得 (-5, 2)，选 B！",
+          "ultraBasicNote": "先看象限符号常常能 3 秒秒杀 Paper 2 选择题！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "(-5, 2)",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "超神技巧！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(-5, 2)",
+      "dseTakeaway": "旋转 90° 先判断转到哪个象限定出 (+ / -)，经常能直接排除掉三个错误选项！"
+    },
+    {
+      "id": "m8-q3",
+      "kind": "dseDrill",
+      "prompt": "已知点 A(-3, 2) 和点 B(1, 10)，求直线 AB 的斜率 (Slope)。",
+      "options": ["[[1|2]]", "2", "-2", "-4"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你把 x 和 y 放反啦！斜率是 (y 的差) ÷ (x 的差) = 8 ÷ 4 = 2，不是 4 ÷ 8 = [[1|2]]！",
+        "满分！m = [[10 - 2|1 - (-3)]] = [[8|4]] = 2！",
+        "分母 1 - (-3) 是 1 + 3 = 4（正数），不是 1 - 3 = -2！",
+        "再检查分母 1 - (-3) = 4，分子 10 - 2 = 8。"
+      ],
+      "hint1Idea": "用斜率公式 m = (y₂ - y₁) / (x₂ - x₁)，注意 y 放分子，x 放分母！",
+      "hint2FirstStep": "分子 = 10 - 2 = 8；分母 = 1 - (-3) = 1 + 3 = 4。",
+      "solutionSteps": [
+        {
+          "id": "m8-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "列出斜率公式并加括号代入",
+          "beforeExpression": "A(-3, 2), B(1, 10)",
+          "operationBadge": "[[y₂ - y₁|x₂ - x₁]]",
+          "afterExpression": "[[10 - 2|1 - (-3)]]",
+          "plainExplanation": "分母是 1 减去 -3，记住给 -3 加括号。",
+          "ultraBasicNote": "1 - (-3) = 1 + 3 = 4。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "化简分数",
+          "beforeExpression": "[[8|4]]",
+          "operationBadge": "8 ÷ 4",
+          "afterExpression": "2",
+          "plainExplanation": "斜率是 2，选 B。",
+          "ultraBasicNote": "从 x=-3 到 x=1 往右走了4格，y 从 2 爬升到 10 往上爬了8格，很陡，斜率是正数 2！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "2",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "2",
+      "dseTakeaway": "斜率公式记住「y 在天上（分子），x 在地下（分母）」，负数代入必加括号！"
+    },
+    {
+      "id": "m8-q4",
+      "kind": "dseDrill",
+      "prompt": "若直线 L₁ 的斜率为 -[[2|3]]，且直线 L₂ 垂直于 L₁ (perpendicular to L₁)，求 L₂ 的斜率。",
+      "options": ["-[[2|3]]", "[[2|3]]", "[[3|2]]", "-[[3|2]]"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "斜率相等是【平行 (parallel)】，题目写的是【垂直 (perpendicular)】！",
+        "垂直时不仅要变正负号，分数还要【上下颠倒】！",
+        "满分！垂直口诀：「上下倒转 + 符号反转」！-[[2|3]] 倒转变 -[[3|2]]，再把负变正成 +[[3|2]]！",
+        "你把分数上下倒转了，但忘记把负号反转成正号！（相乘检查：(-[[2|3]]) × (-[[3|2]]) = +1 ≠ -1！）"
+      ],
+      "hint1Idea": "两条线垂直时：m₁ × m₂ = -1，超快口诀是「倒转 + 变号」！",
+      "hint2FirstStep": "把 -[[2|3]] 的分子分母倒转，再把负号改成正号。",
+      "solutionSteps": [
+        {
+          "id": "m8-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "记住垂直斜率秒杀口诀：倒转 + 变号",
+          "beforeExpression": "m₁ = -[[2|3]]",
+          "operationBadge": "2/3 倒转变 3/2；负号变正号",
+          "afterExpression": "m₂ = [[3|2]]",
+          "plainExplanation": "倒转并反转正负号，直接得出 [[3|2]]。",
+          "ultraBasicNote": "用公式验证：(-[[2|3]]) × ([[3|2]]) = -1，完全符合 m₁ × m₂ = -1！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "对比平行 vs 垂直",
+          "beforeExpression": "平行 m₁ = m₂；垂直 m₁ × m₂ = -1",
+          "operationBadge": "选 C",
+          "afterExpression": "[[3|2]]",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "如果原来的斜率是整数比如 4，先写成 [[4|1]]，倒转变号就是 -[[1|4]]！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "完成",
+          "beforeExpression": "[[3|2]]",
+          "operationBadge": "确认",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "秒杀成功！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[3|2]]",
+      "dseTakeaway": "垂直斜率两步走：① 分子分母上下倒转；② 正负号反转！"
+    },
+    {
+      "id": "m8-q5",
+      "kind": "dseDrill",
+      "prompt": "已知 M(3, -1) 是线段 AB 的中点 (mid-point)。若 A 的坐标为 (-1, 5)，求 B 的坐标。",
+      "options": ["(1, 2)", "(7, -7)", "(-5, 11)", "(5, -5)"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你把 M 和 A 当成两个端点去算中点啦！看清题目：M(3, -1) 已经是【中点】了，要求的是另一头的 B！",
+        "太厉害了！设 B(x, y)：[[-1 + x|2]] = 3 → x = 7；[[5 + y|2]] = -1 → y = -7！",
+        "你把箭头方向搞反了：是从 A(-1, 5) 走到 M(3, -1)，x 增加了 4（所以再加 4 得 7），不是减 4！",
+        "用跳跃步法再算一次：x 从 -1 到 3 走了 +4，再走 +4 应该是 3 + 4 = 7！"
+      ],
+      "hint1Idea": "M 在 A 和 B 正中间！可以用「跳跃步法」：从 A 到 M 走了几格，从 M 再走一模一样的步数就到 B 了！",
+      "hint2FirstStep": "x：从 -1 到 3 增加了 4，所以 3 + 4 = 7；y：从 5 到 -1 减少了 6，所以 -1 - 6 = ?",
+      "solutionSteps": [
+        {
+          "id": "m8-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "方法一：设 B(x, y) 套中点公式",
+          "beforeExpression": "A(-1, 5), M(3, -1), B(x, y)",
+          "operationBadge": "[[x₁ + x₂|2]] = 3；[[y₁ + y₂|2]] = -1",
+          "afterExpression": "-1 + x = 6  →  x = 7；  5 + y = -2  →  y = -7",
+          "plainExplanation": "中点公式两边乘 2：-1 + x = 6 解得 x = 7；5 + y = -2 解得 y = -7。",
+          "ultraBasicNote": "也可用跳跃法：x 从 -1 到 3 加了 4，再加 4 就是 3 + 4 = 7；y 从 5 到 -1 减了 6，再减 6 就是 -1 - 6 = -7！",
+          "pitfallAlert": "别把 M 当端点直接拿 (-1+3)/2！"
+        },
+        {
+          "id": "m8-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "验算中点",
+          "beforeExpression": "A(-1, 5) 和 B(7, -7)",
+          "operationBadge": "求平均值",
+          "afterExpression": "([[-1+7|2]], [[5-7|2]]) = (3, -1)",
+          "plainExplanation": "刚好等于题目给的中点 M(3, -1)，100% 正确！",
+          "ultraBasicNote": "只要记住 M 在正中间，用步数跳一跳非常直观。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m8-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "B(7, -7)",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "很稳！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(7, -7)",
+      "dseTakeaway": "已知中点求另一头，用「步数跳跃法」（A→M 走多少，M→B 再走多少）最不易错！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "Casio Pol( ) 功能一秒算两点距离 + 极坐标转换！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "算直角三角形斜边 / 两点距离 √(a² + b²)，或把 (x, y) 变成极坐标 (r, θ)",
+    "buttonSequence": ["SHIFT", "+", "4", "SHIFT", ",", "3", ")", "="],
+    "readingGuide": "按 Pol(4, 3) =，屏幕立刻显示 r = 5（就是 √(4²+3²) = 5！），按 RCL F 就能看到角度 θ = 36.87°！算两点距离只要输入 Pol(x₂-x₁, y₂-y₁) 就出距离，再也不用手动平方再开根号了！",
+    "warningNote": "括号里中间的逗号必须按 [SHIFT] + [)]（即 [,]），不是小数点！"
+  },
+  "examCheatNotes": [
+    "反射口诀：沿 x 轴 x 不动 y 变号；沿 y 轴 y 不动 x 变号。",
+    "旋转 90° 直接在草稿纸画个象限草图「转纸」，先定 (+ / -) 再对调数字！",
+    "斜率公式 y 在分子、x 在分母；垂直斜率「倒转 + 变号」。"
+  ]
+}

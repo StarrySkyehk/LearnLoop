@@ -1,0 +1,491 @@
+{
+  "id": "mod-06",
+  "order": 6,
+  "stage": "secureTwo",
+  "title": "联立二元一次方程与应用题（Paper 1 必拿4分）",
+  "englishTitle": "Simultaneous Linear Equations",
+  "dsePaperTerms": ["聯立方程 Simultaneous equations", "設未知數 Let x and y be..."],
+  "dseWeight": "Paper 1 必考 4分 + Paper 2 必考 2分",
+  "targetMinutes": 25,
+  "iconName": "equal.circle",
+  "accentColorName": "orange",
+  "prerequisiteNote": "哪怕你完全不会自己解方程，Casio 计算器按几下就能直接告诉你 x 和 y 的准确答案！再跟着教程学怎么补写过程拿满分。",
+  "introSummary": "DSE 考场上的联立方程，90% 伪装成「买苹果和橙子 / 成人票和儿童票 / 鸡兔同笼」的应用题！你只需要学会从中文句子里翻译出两条加法式子，剩下的交给消元法（再用计算器 5 秒核对），这 4 分简直像白捡的一样！",
+  "lessons": [
+    {
+      "id": "m6-l1",
+      "title": "第1课：把应用题中文翻译成两条方程",
+      "plainAnalogy": "买票或买水果永远有两条线索：线索①讲【个数总数】（比如一共买了 10 张票：x + y = 10）；线索②讲【总钱数】（比如每张成人 $50、儿童 $30，一共付了 $420：50x + 30y = 420）！",
+      "coreFormula": "设两个东西分别为 x 和 y  →  凑出两条等式：(1) 数量和  (2) 金额和/差",
+      "symbolExplanation": "在 Paper 1 千万记得第一行写清楚：設……為 x，設……為 y（英文卷写 Let $x and $y be...），这样才能让阅卷老师看懂！",
+      "miniDemo": [
+        "句子：「3 杯奶茶加 2 块蛋糕共 $85」 →  3x + 2y = 85",
+        "句子：「男同学比女同学多 4 人」 →  x - y = 4（或 x = y + 4）",
+        "句子：「门票共售出 120 张」 →  x + y = 120"
+      ],
+      "dumbMistakeWarning": "看到「A 比 B 多 4」，千万别写成 A + 4 = B！A 比较大、B 比较小，应该是 A - B = 4 或 A = B + 4！"
+    },
+    {
+      "id": "m6-l2",
+      "title": "第2课：加减消元法（把其中一兄弟变一样大再消掉！）",
+      "plainAnalogy": "两条方程里有 x 又有 y，算不出来怎么办？先把某一条整条放大几倍，让两条式子里的 y 变得一样多！然后「符号相同就相减，一正一负就相加」，瞬间消灭 y，只剩下一个超简单的一元一次方程！",
+      "coreFormula": "同号相减（+2y 和 +2y → 相减消掉）；  异号相加（+2y 和 -2y → 相加消掉）",
+      "symbolExplanation": "把方程整条放大 N 倍时，左边每一项 AND 等号右边的数字，全部都要乘以 N！",
+      "miniDemo": [
+        "(1) x + y = 10   与   (2) 2x - y = 5",
+        "发现 y 刚好是 +y 和 -y（一正一负）！直接 (1) + (2)：",
+        "左边：(x + 2x) + (y - y) = 3x；右边：10 + 5 = 15",
+        "3x = 15  →  x = 5；代回 x + y = 10  →  5 + y = 10  →  y = 5！"
+      ],
+      "dumbMistakeWarning": "整条方程放大 2 倍时，90% 初学者会忘记把等号右边的数字也乘 2！比如 2x + y = 7 乘 2 变成 4x + 2y = 14，不能还是 = 7！"
+    },
+    {
+      "id": "m6-l3",
+      "title": "第3课：Casio 计算器先偷看答案，再补写步骤！",
+      "plainAnalogy": "在考场遇到联立方程，你可以先花 5 秒用计算器按出答案 (x = ?, y = ?) 写在草稿纸角落。写手算步骤时如果算出来跟计算器不一样，立刻就能抓出自己哪一行正负号算错，100% 不丢冤枉分！",
+      "coreFormula": "MODE → EQN → Unknowns 2 → 依序输入 a₁, b₁, c₁, a₂, b₂, c₂",
+      "symbolExplanation": "输入计算器之前，必须先把两条方程整理成「ax + by = c」的标准排队顺序（x 在前、y 在中、纯数字在等号右边）！",
+      "miniDemo": [
+        "标准格式：2x + 3y = 13  →  输入 a₁=2, b₁=3, c₁=13",
+        "注意非标准格式：y = 2x - 1  →  必须先移项排好队成 -2x + y = -1（或 2x - y = 1），再输入！",
+        "Paper 1 必须手写消元过程才拿步骤分 (M1)，绝对不能只写一个答案！"
+      ],
+      "dumbMistakeWarning": "直接把 y = 2x - 1 的系数乱输进计算器必定算错！常数 c 必须在等号右边，x 和 y 在等号左边！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m6-ex1",
+      "title": "例题1：一正一负直接相加消元",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "解聯立方程：{ x + y = 12 ; 3x - y = 8 }",
+      "questionDecoder": [
+        { "examTerm": "解聯立方程", "plainMeaning": "同时求出 x 和 y 等于几" }
+      ],
+      "strategyOverview": "观察到 (1) 是 +y，(2) 是 -y，一正一负刚好数量都是 1，直接两条相加就把 y 消掉了！",
+      "steps": [
+        {
+          "id": "m6-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "给两条方程编号：(1) 和 (2)",
+          "beforeExpression": "(1) x + y = 12\n(2) 3x - y = 8",
+          "operationBadge": "发现 +y 与 -y 互为相反数",
+          "afterExpression": "决定做 (1) + (2)",
+          "plainExplanation": "两个 y 的数字都是 1，而且一正一负，相加就会变成 +y + (-y) = 0！",
+          "ultraBasicNote": "只要看到两个一样的字母一正一负，永远直接把两条方程上下对齐相加！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "左右两边各自上下相加，解出 x",
+          "beforeExpression": "(x + y) + (3x - y) = 12 + 8",
+          "operationBadge": "1x+3x=4x；12+8=20",
+          "afterExpression": "4x = 20  →  x = 5",
+          "plainExplanation": "x + 3x = 4x，y 消掉了，右边 12 + 8 = 20。两边除以 4 得 x = 5。",
+          "ultraBasicNote": "x 就是 1x，1x + 3x = 4x。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "把 x = 5 代回最简单的方程 (1)，解出 y",
+          "beforeExpression": "x + y = 12",
+          "operationBadge": "把 x 换成 5",
+          "afterExpression": "5 + y = 12  →  y = 12 - 5 = 7",
+          "plainExplanation": "挑最简单的式子代进去，5 + y = 12，移项得 y = 7！",
+          "ultraBasicNote": "代入另一条方程 (2) 心算验证：3(5) - 7 = 15 - 7 = 8，完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = 5, y = 7",
+      "dseMarkingTip": "Paper 1 解联立方程先标上 (1) 和 (2)，然后写出「(1) + (2): 4x = 20」让改卷老师一眼看懂就给分！"
+    },
+    {
+      "id": "m6-ex2",
+      "title": "例题2：DSE 真题标准（买票应用题，先放大再相减）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "某博物館售出成人票和兒童票共 100 張，總收入為 $3800。已知成人票每張 $50，兒童票每張 $20。求售出的成人票數目。",
+      "questionDecoder": [
+        { "examTerm": "成人票和兒童票共 100 張", "plainMeaning": "第一条式子：x + y = 100" },
+        { "examTerm": "總收入為 $3800", "plainMeaning": "第二条式子：50x + 20y = 3800" }
+      ],
+      "strategyOverview": "设成人票 x 张、儿童票 y 张。因为题目问成人票 (x)，我们可以把第一条乘 20 消掉 y，直接一步算出 x！",
+      "steps": [
+        {
+          "id": "m6-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "设未知数并列出两条方程",
+          "beforeExpression": "設售出成人票 x 張，兒童票 y 張",
+          "operationBadge": "1.数量和  2.总金额",
+          "afterExpression": "(1) x + y = 100\n(2) 50x + 20y = 3800",
+          "plainExplanation": "总张数 x + y = 100；成人每张 $50 共 50x 元，儿童每张 $20 共 20y 元，加起来 $3800。",
+          "ultraBasicNote": "只列出这两条方程，在 DSE 已经直接先拿到 2 分了！",
+          "pitfallAlert": "一定要写「設……為 x 和 y」，不写定义会被扣表达分！"
+        },
+        {
+          "id": "m6-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "把方程 (1) 整条乘以 20，准备消掉 y",
+          "beforeExpression": "(1) x + y = 100",
+          "operationBadge": "每一项 × 20",
+          "afterExpression": "(3) 20x + 20y = 2000",
+          "plainExplanation": "x 乘 20 得 20x，y 乘 20 得 20y，100 乘 20 得 2000。",
+          "ultraBasicNote": "为什么乘 20？因为这样就跟方程 (2) 里的 20y 一模一样，等一下相减就能消灭 y，直接留下我们想要的 x！",
+          "pitfallAlert": "右边 100 一定要记得乘 20 变成 2000！"
+        },
+        {
+          "id": "m6-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "用 (2) 减去 (3)，消掉 20y 求出 x",
+          "beforeExpression": "(2) 50x + 20y = 3800\n(3) 20x + 20y = 2000",
+          "operationBadge": "(2) - (3)",
+          "afterExpression": "30x = 1800  →  x = [[1800|30]] = 60",
+          "plainExplanation": "50x - 20x = 30x；20y - 20y = 0（消光）；3800 - 2000 = 1800。所以 x = 60。",
+          "ultraBasicNote": "用大的 (2) 减小的 (3)，这样不会出现负数，最不容易算错！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-ex2-s4",
+          "stepNumber": 4,
+          "actionTitle": "回答题目问题并验算",
+          "beforeExpression": "成人票 x = 60 張（兒童票 y = 40 張）",
+          "operationBadge": "60×50 + 40×20 = 3000 + 800",
+          "afterExpression": "售出成人票 60 張",
+          "plainExplanation": "总收入 $3800，总张数 60+40=100 张，完全吻合！记得写清楚答句是 60 张。",
+          "ultraBasicNote": "如果题目只问成人票，就只答 60 张，别答成 40 张！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "60 张",
+      "dseMarkingTip": "应用题 4 分分配：列对第1式 (M1) + 列对第2式 (M1) + 消元求解过程 (M1) + 写对题目问的那个数 (A1)。"
+    },
+    {
+      "id": "m6-ex3",
+      "title": "例题3：两边系数都要放大的消元题",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "解聯立方程：{ 2x + 3y = 13 ; 3x - 2y = 0 }",
+      "questionDecoder": [
+        { "examTerm": "2x + 3y = 13 与 3x - 2y = 0", "plainMeaning": "3y 和 -2y 都不一样大，要让它们都变成 6y（3和2的公倍数）" }
+      ],
+      "strategyOverview": "(1) 乘以 2 让 +3y 变 +6y；(2) 乘以 3 让 -2y 变 -6y；然后一正一负直接相加消掉 6y！",
+      "steps": [
+        {
+          "id": "m6-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "分别放大两条式子，把 y 都凑成 6y",
+          "beforeExpression": "(1) 2x + 3y = 13\n(2) 3x - 2y = 0",
+          "operationBadge": "(1)×2；(2)×3",
+          "afterExpression": "(3) 4x + 6y = 26\n(4) 9x - 6y = 0",
+          "plainExplanation": "(1) 全乘 2 得到 4x + 6y = 26；(2) 全乘 3 得到 9x - 6y = 0（0 乘 3 还是 0）。",
+          "ultraBasicNote": "为什么把 y 凑成 6？因为 3 × 2 = 6，两条式子交叉乘对方的 y 系数即可！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 (3) 和 (4) 相加消掉 y",
+          "beforeExpression": "(3) 4x + 6y = 26\n(4) 9x - 6y = 0",
+          "operationBadge": "(3) + (4)",
+          "afterExpression": "13x = 26  →  x = 2",
+          "plainExplanation": "4x + 9x = 13x，+6y 和 -6y 抵消，26 + 0 = 26，所以 x = 26 ÷ 13 = 2。",
+          "ultraBasicNote": "一正一负用加法最爽，不容易减错负号！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "把 x = 2 代回方程 (1) 求 y",
+          "beforeExpression": "2(2) + 3y = 13",
+          "operationBadge": "4 + 3y = 13",
+          "afterExpression": "3y = 9  →  y = 3",
+          "plainExplanation": "13 - 4 = 9，y = 9 ÷ 3 = 3。代入 (2) 验算：3(2) - 2(3) = 6 - 6 = 0，完全正确！",
+          "ultraBasicNote": "也可以去第 4 个标签页【万能分步算题助手 → 联立方程】自己输入数字生成完整步骤练习！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = 2, y = 3",
+      "dseMarkingTip": "遇到两条式子都要乘的时候，把新的两条式子标成 (3) 和 (4)，步骤清晰不混乱。"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m6-q1",
+      "kind": "guidedStep",
+      "prompt": "把方程 2x - 3y = 7 整条乘以 4 后，下面哪一条是正确的？",
+      "options": ["8x - 12y = 7", "8x - 3y = 28", "8x - 12y = 28", "6x - 7y = 11"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "等号右边的 7 忘记乘以 4 啦！天平两边必须全部一起乘 4，7 × 4 = 28。",
+        "中间的 -3y 忘记乘以 4 啦！(-3) × 4 = -12。",
+        "完全正确！每一项都乖乖乘了 4：2×4=8, -3×4=-12, 7×4=28！",
+        "放大方程用的是【乘法】不是每项加 4！"
+      ],
+      "hint1Idea": "方程左边两项 AND 右边一项，总共 3 个数字都要乘以 4！",
+      "hint2FirstStep": "依次算：2×4 = ?，-3×4 = ?，7×4 = ?。",
+      "solutionSteps": [
+        {
+          "id": "m6-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "左边两项乘 4",
+          "beforeExpression": "2x - 3y",
+          "operationBadge": "× 4",
+          "afterExpression": "8x - 12y",
+          "plainExplanation": "2x × 4 = 8x，(-3y) × 4 = -12y。",
+          "ultraBasicNote": "负号照留，数字乘 4。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "右边常数 7 也要乘 4",
+          "beforeExpression": "= 7",
+          "operationBadge": "7 × 4 = 28",
+          "afterExpression": "8x - 12y = 28",
+          "plainExplanation": "合起来就是 8x - 12y = 28。",
+          "ultraBasicNote": "天平两边同乘 4 才保持相等。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 C",
+          "beforeExpression": "8x - 12y = 28",
+          "operationBadge": "确认",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "基础牢靠！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "8x - 12y = 28",
+      "dseTakeaway": "方程放大倍数时，等号右边的数字绝对不能漏乘！"
+    },
+    {
+      "id": "m6-q2",
+      "kind": "guidedStep",
+      "prompt": "把句子翻译成方程：「3 支铅笔 (x) 和 5 本练习簿 (y) 共需 $41，且每本练习簿比每支铅笔贵 $3。」",
+      "options": [
+        "3x + 5y = 41 且 x - y = 3",
+        "3x + 5y = 41 且 y - x = 3",
+        "5x + 3y = 41 且 y - x = 3",
+        "3x + 5y = 41 且 y + 3 = x"
+      ],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "看清楚谁比较贵！「练习簿 (y) 比铅笔 (x) 贵 $3」，所以大的减去小的应该是 y - x = 3，不是 x - y = 3！",
+        "满分！铅笔 x 乘 3 加练习簿 y 乘 5 等于 41；练习簿贵所以 y - x = 3！",
+        "铅笔是 x（3支），练习簿是 y（5本），你把 3 和 5 配反了。",
+        "如果 y 比 x 贵 3，应该是 y = x + 3，而不是 y + 3 = x！"
+      ],
+      "hint1Idea": "先看谁配 3 谁配 5；再判断练习簿 (y) 和铅笔 (x) 到底哪一个更贵（更大）。",
+      "hint2FirstStep": "贵的那一方放前面减便宜的那一方：练习簿 - 铅笔 = 3。",
+      "solutionSteps": [
+        {
+          "id": "m6-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "翻译总价钱：3x + 5y = 41",
+          "beforeExpression": "3 支铅笔 (x) + 5 本练习簿 (y) = $41",
+          "operationBadge": "单价×数量相加",
+          "afterExpression": "3x + 5y = 41",
+          "plainExplanation": "第一条方程是 3x + 5y = 41。",
+          "ultraBasicNote": "一一对应写清楚。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "翻译差价：y 比 x 贵 3",
+          "beforeExpression": "练习簿 (y) > 铅笔 (x)",
+          "operationBadge": "大数 - 小数 = 3",
+          "afterExpression": "y - x = 3",
+          "plainExplanation": "贵的减去便宜的等于 $3，即 y - x = 3。",
+          "ultraBasicNote": "可以想象铅笔 $4，练习簿 $7（贵 $3），7 - 4 = 3，即 y - x = 3！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "3x + 5y = 41 且 y - x = 3",
+          "operationBadge": "核对",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "试两个具体小数字来检查大小方向是最稳的方法！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "3x + 5y = 41 且 y - x = 3",
+      "dseTakeaway": "翻译「A 比 B 贵/多 k」时，立刻代两个生活数字（例如 7 和 4）防止减反！"
+    },
+    {
+      "id": "m6-q3",
+      "kind": "dseDrill",
+      "prompt": "解聯立方程：{ 2x + y = 11 ; x - y = 1 }，求 x 与 y 的值。",
+      "options": ["x = 4, y = 3", "x = 3, y = 4", "x = 4, y = -3", "x = 5, y = 1"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "完全正确！两条直接相加：3x = 12 → x = 4；代回 4 - y = 1 → y = 3！",
+        "把 x 和 y 顺序看反了，或者把 4 + 1 算错了。",
+        "把 4 + y = 11 算错正负号了！11 - 2(4) = 11 - 8 = +3，不是 -3。",
+        "代进第二条检查一下：5 - 1 = 4 ≠ 1！两位数必须同时满足两条式子！"
+      ],
+      "hint1Idea": "两条式子刚好是 +y 和 -y，直接相加立刻消掉 y！",
+      "hint2FirstStep": "(2x + y) + (x - y) = 11 + 1 → 3x = 12。",
+      "solutionSteps": [
+        {
+          "id": "m6-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "两式直接相加消掉 y",
+          "beforeExpression": "(1) 2x + y = 11\n(2) x - y = 1",
+          "operationBadge": "(1) + (2)",
+          "afterExpression": "3x = 12  →  x = 4",
+          "plainExplanation": "2x + x = 3x，+y 和 -y 消掉，11 + 1 = 12，得出 x = 4。",
+          "ultraBasicNote": "12 ÷ 3 = 4。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 x = 4 代回 (1) 求 y",
+          "beforeExpression": "2(4) + y = 11",
+          "operationBadge": "8 + y = 11",
+          "afterExpression": "y = 11 - 8 = 3",
+          "plainExplanation": "算出 y = 3。",
+          "ultraBasicNote": "再代回 (2) 验算：4 - 3 = 1，完全一致！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 A",
+          "beforeExpression": "x = 4, y = 3",
+          "operationBadge": "确认",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "Paper 2 遇到选择题甚至可以直接把四个选项代入原式验算，5 秒锁定正确答案！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = 4, y = 3",
+      "dseTakeaway": "MC 题解联立方程，除了用计算器按 EQN，把选项代进去验证也只要 5 秒！"
+    },
+    {
+      "id": "m6-q4",
+      "kind": "dseDrill",
+      "prompt": "【DSE 常见变体】若 2x + 3y = 19 且 x + 2y = 12，求 x + y 的值？（提示：求出 x 和 y 再加起来，或直接相减！）",
+      "options": ["6", "7", "8", "5"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "6 是 y 的值（x=2, y=5 时 2+5=7；等等先算出具体解看看：2x+3y=19 与 2x+4y=24 相减得 y=5, x=2）！",
+        "太聪明了！既可以算出 x=2, y=5 再相加 = 7，也可以直接用「第一条减去第二条」：(2x+3y) - (x+2y) = 19 - 12 → 刚好就是 x + y = 7！",
+        "再算一遍 (2x + 3y) - (x + 2y) = x + y = 19 - 12 = ?",
+        "5 是 y 的值！题目问的是 x + y（2 + 5 = 7），不是只求 y！"
+      ],
+      "hint1Idea": "你可以老老实实解出 x 和 y 再相加；也可以偷偷把两条方程直接相减，看看左边剩什么！",
+      "hint2FirstStep": "方法一：(2x + 3y) - (x + 2y) = 19 - 12；方法二：第二式乘2得 2x + 4y = 24。",
+      "solutionSteps": [
+        {
+          "id": "m6-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "常规解法：第二条乘 2 消掉 x",
+          "beforeExpression": "(1) 2x + 3y = 19\n(2) x + 2y = 12",
+          "operationBadge": "(2)×2 → 2x + 4y = 24",
+          "afterExpression": "y = 24 - 19 = 5",
+          "plainExplanation": "(2x + 4y) - (2x + 3y) = 24 - 19 → y = 5。",
+          "ultraBasicNote": "不用怕算得慢，稳稳算出 y = 5。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "代回求 x，再算 x + y",
+          "beforeExpression": "x + 2(5) = 12",
+          "operationBadge": "x = 2；x + y = 2 + 5",
+          "afterExpression": "x + y = 7",
+          "plainExplanation": "x = 2，y = 5，所以 x + y = 2 + 5 = 7。",
+          "ultraBasicNote": "神奇捷径：直接拿式 (1) 减式 (2)：(2x - x) + (3y - 2y) = 19 - 12 → 直接一步出 x + y = 7！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "7",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "看到题目问 x + y 时，记住看清最后算完要把两个加起来。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "7",
+      "dseTakeaway": "题目求 x + y 时，做完千万别只看 y = 5 就交卷，一定读完最后几个字！"
+    },
+    {
+      "id": "m6-q5",
+      "kind": "dseDrill",
+      "prompt": "【应用题实战】农场里有鸡和兔共 35 只（每只鸡 2 条腿，每只兔 4 条腿），总共有 94 条腿。农场里有多少只兔子？",
+      "options": ["12 只", "23 只", "14 只", "10 只"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "满分！设鸡 x 只、兔 y 只：x + y = 35；2x + 4y = 94。第一式乘 2 相减得 2y = 24 → y = 12 只兔子！",
+        "23 是【鸡】的数目！题目问的是有多少只【兔子】！千万别答错对象！",
+        "算算检验：14 只兔(56条腿) + 21 只鸡(42条腿) = 98 条腿 ≠ 94！",
+        "再列方程 2x + 4y = 94 与 2x + 2y = 70 相减试试！"
+      ],
+      "hint1Idea": "设鸡有 x 只，兔有 y 只，列出「头总数 = 35」和「腿总数 = 94」两条方程。",
+      "hint2FirstStep": "(1) x + y = 35；(2) 2x + 4y = 94。把 (1) 乘以 2 消掉 x！",
+      "solutionSteps": [
+        {
+          "id": "m6-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "列出两条方程",
+          "beforeExpression": "设鸡 x 只，兔 y 只",
+          "operationBadge": "总只数 35；总腿数 94",
+          "afterExpression": "(1) x + y = 35\n(2) 2x + 4y = 94",
+          "plainExplanation": "鸡有 2 条腿，兔有 4 条腿，共 94 条腿。",
+          "ultraBasicNote": "这就是小学经典鸡兔同笼，用联立方程直接无脑秒杀！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m6-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "方程 (1) 乘 2 消掉鸡 (x)",
+          "beforeExpression": "(3) 2x + 2y = 70",
+          "operationBadge": "(2) - (3)",
+          "afterExpression": "2y = 94 - 70 = 24  →  y = 12",
+          "plainExplanation": "4y - 2y = 2y，94 - 70 = 24，所以兔 y = 12 只（鸡 x = 23 只）。",
+          "ultraBasicNote": "验算：12×4 + 23×2 = 48 + 46 = 94 条腿，100% 正确！",
+          "pitfallAlert": "看清题目问的是兔子 y = 12，不要选成鸡 23！"
+        },
+        {
+          "id": "m6-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 A",
+          "beforeExpression": "12 只",
+          "operationBadge": "完成",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "12 只",
+      "dseTakeaway": "应用题解出 x 和 y 后，停 2 秒钟再看一次题目到底问哪一个！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "Casio 计算器联立方程 Mode 一键秒出 x, y！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "考试做完应用题或写联立方程想 100% 确认答案",
+    "buttonSequence": ["MODE", "MODE", "MODE", "1", "2", "a₁", "=", "b₁", "=", "c₁", "="],
+    "readingGuide": "进入 EQN 模式选 Unknowns = 2（若机器已存了内建或自写程序也可按 Prog），先整理成 a₁x + b₁y = c₁，依序输入 a₁, b₁, c₁, a₂, b₂, c₂。按 = 就会直接显示 x 和 y！用完记得按 MODE → 1 退回正常 COMP 计算模式！",
+    "warningNote": "考完联立方程如果不退回 COMP 模式，后面做普通加减法会卡住，记得按 MODE → 1 退出！"
+  },
+  "examCheatNotes": [
+    "应用题开头一定写清「設……為 x，設……為 y」。",
+    "整条方程放大倍数时，等号右边常数项一定要一起乘！",
+    "写完答案用 Casio EQN 模式验算，5 秒确保 4 分全拿。"
+  ]
+}
