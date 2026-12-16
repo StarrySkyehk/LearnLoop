@@ -1,0 +1,477 @@
+{
+  "id": "mod-03",
+  "order": 3,
+  "stage": "secureTwo",
+  "title": "因式分解（Paper 1 第3题 必拿3-4分）",
+  "englishTitle": "Factorization",
+  "dsePaperTerms": ["因式分解 Factorize"],
+  "dseWeight": "Paper 1 第3题必考 3–4分",
+  "targetMinutes": 25,
+  "iconName": "square.grid.2x2",
+  "accentColorName": "purple",
+  "prerequisiteNote": "只要会找两个数的最大公因数（乘法口诀），再加上记住两个平方公式，这 3–4 分稳如泰山！",
+  "introSummary": "因式分解（Factorize）就是「拆括号的逆向倒带」——把一长串加减号变成「几个括号相乘」。DSE Paper 1 第 3 题几乎每年都考「先抽公因子，再用平方差/十字相乘/分组分解」的双层结构（(a) 问做一半，(b) 问接着用 (a) 问的答案继续分解）！",
+  "lessons": [
+    {
+      "id": "m3-l1",
+      "title": "第1课：永远第一步先看「抽公因子」",
+      "plainAnalogy": "就像几个人出门都带了雨伞，把每个人手里的雨伞（公因子）全部收起来放到大门外，剩下的各自坐进同一个括号里。记住：有东西能抽，一定要先抽！",
+      "coreFormula": "ma + mb = m(a + b)",
+      "symbolExplanation": "先看数字的最大公因数（例如 6 和 9 都能除以 3），再看每项是不是都含有同一个字母（例如 x² 和 x 都含有 x），取次数较小的那个。",
+      "miniDemo": [
+        "数字公因子：6x + 9 = 3(2x + 3)（都能除以 3）",
+        "字母公因子：x² - 5x = x(x - 5)（都有 x）",
+        "数字+字母都有：4a²b + 6ab² = 2ab(2a + 3b)",
+        "整项抽走记得留 1：3x² + 3x = 3x(x + 1)（不能写成 3x(x + 0)！）"
+      ],
+      "dumbMistakeWarning": "把 3x² + 3x 抽出 3x 时，第二项抽光了自己之后一定要留一个「+ 1」占位！检验方法：乘回去 3x × 1 = 3x！"
+    },
+    {
+      "id": "m3-l2",
+      "title": "第2课：保命神公式「平方差」& 十字相乘法",
+      "plainAnalogy": "【平方差】看到「(某东西)² 减 (某东西)²」中间是减号，直接拆成【(前 + 后)(前 - 后)】！【十字相乘】看到 x² + bx + c，只要找两个数「乘起来等于 c，加起来等于 b」就行！",
+      "coreFormula": "a² - b² = (a + b)(a - b)；   x² + (p+q)x + pq = (x + p)(x + q)",
+      "symbolExplanation": "平方差必须中间是【减号】！如果是 a² + b² 是绝对不能拆的！",
+      "miniDemo": [
+        "平方差：x² - 9 = x² - 3² = (x + 3)(x - 3)",
+        "平方差带系数：4x² - 25y² = (2x)² - (5y)² = (2x + 5y)(2x - 5y)",
+        "十字相乘：x² + 5x + 6 → 找两数乘=6、加=5 → +2 和 +3 → (x + 2)(x + 3)",
+        "带负号十字相乘：x² - x - 6 → 找两数乘=-6、加=-1 → -3 和 +2 → (x - 3)(x + 2)"
+      ],
+      "dumbMistakeWarning": "数字前面的平方千万别忘记开根号！4x² - 9 是 (2x)² - 3² = (2x + 3)(2x - 3)，不是 (4x + 3)(4x - 3)！"
+    },
+    {
+      "id": "m3-l3",
+      "title": "第3课：DSE (a)(b) 两连击秘诀（四项分组 & 借用 (a) 问）",
+      "plainAnalogy": "遇到 4 项在一起（比如 ax + ay + bx + by），二二分组，前两个一起抽、后两个一起抽，就会神奇地发现两个括号长得一模一样！至于 (b) 问，99% 是让你直接把 (a) 问的结果塞进去再抽公因子！",
+      "coreFormula": "ax + ay + bx + by = a(x + y) + b(x + y) = (x + y)(a + b)",
+      "symbolExplanation": "注意：分组后如果两只括号里的正负号刚好完全相反，例如 (x - y) 和 (y - x)，只需要把第二个括号外面改成减号，就能反过来变成一样的 (x - y)！",
+      "miniDemo": [
+        "例子：x² - 9 + 2x - 6",
+        "(a) 先看前两项或做第(a)问：x² - 9 = (x + 3)(x - 3)",
+        "(b) 后两项抽 2：2x - 6 = 2(x - 3)",
+        "合并：发现两边都有 (x - 3)！抽出来 = (x - 3)(x + 3 + 2) = (x - 3)(x + 5)"
+      ],
+      "dumbMistakeWarning": "做完 (b) 问时如果括号里面还有可以加减的数字（例如上面那个 x + 3 + 2），一定要加起来写成 (x + 5)，否则会扣最后 1 分！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m3-ex1",
+      "title": "例题1：先抽公因子，再用平方差",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "因式分解（Factorize）：2x² - 18",
+      "questionDecoder": [
+        { "examTerm": "因式分解 Factorize", "plainMeaning": "把 2x² - 18 拆成几个东西相乘，拆到不能再拆为止" }
+      ],
+      "strategyOverview": "看到 2 和 18 都是偶数，第一步先抽公因子 2，抽完立刻发现括号里变成了平方差！",
+      "steps": [
+        {
+          "id": "m3-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "先抽公因子 2",
+          "beforeExpression": "2x² - 18",
+          "operationBadge": "2 和 18 都除以 2",
+          "afterExpression": "2(x² - 9)",
+          "plainExplanation": "把共同的因数 2 抽到括号外面，里面剩下 x² - 9。",
+          "ultraBasicNote": "2x² ÷ 2 = x²，18 ÷ 2 = 9。",
+          "pitfallAlert": "很多同学做到 2(x² - 9) 就停下来交卷了，会丢掉一半分数！一定要看括号里还能不能继续拆！"
+        },
+        {
+          "id": "m3-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 9 看成 3²，套用平方差公式",
+          "beforeExpression": "2(x² - 9)",
+          "operationBadge": "x² - 3² = (x + 3)(x - 3)",
+          "afterExpression": "2(x + 3)(x - 3)",
+          "plainExplanation": "因为 9 = 3²，所以 x² - 3² 可以拆成 (x + 3)(x - 3)，外面的 2 照抄站在最前面。",
+          "ultraBasicNote": "背熟常用平方数：4=2², 9=3², 16=4², 25=5², 36=6², 49=7², 64=8², 81=9², 100=10²！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "检查能不能再分解",
+          "beforeExpression": "2(x + 3)(x - 3)",
+          "operationBadge": "x 都变成 1 次方了",
+          "afterExpression": "2(x + 3)(x - 3)",
+          "plainExplanation": "每个括号里 x 都只剩 1 次方且没有公因子，全部分解完成！",
+          "ultraBasicNote": "别忘了最前面那个 2！丢了 2 只写 (x+3)(x-3) 会直接扣光答案分。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "2(x + 3)(x - 3)",
+      "dseMarkingTip": "因式分解铁律：一抽（抽公因子）→ 二看（平方差/十字相乘），千万别漏了继续拆第二层！"
+    },
+    {
+      "id": "m3-ex2",
+      "title": "例题2：DSE 经典 (a)(b) 两连击",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "因式分解：(a) 9x² - 4y²；  (b) 9x² - 4y² - 6x + 4y。",
+      "questionDecoder": [
+        { "examTerm": "(a) 和 (b) 问", "plainMeaning": "(b) 问前面一模一样抄了 (a) 问的式子！就是叫你直接把 (a) 的答案抄过来接着用！" }
+      ],
+      "strategyOverview": "(a) 用平方差；(b) 把前两项替换成 (a) 的答案，后两项抽公因子 -2，再抽出相同的括号！",
+      "steps": [
+        {
+          "id": "m3-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：认出平方差 9=3², 4=2²",
+          "beforeExpression": "9x² - 4y²",
+          "operationBadge": "(3x)² - (2y)²",
+          "afterExpression": "(3x + 2y)(3x - 2y)",
+          "plainExplanation": "9x² 是 (3x) 的平方，4y² 是 (2y) 的平方，直接写 (前 + 后)(前 - 后)。",
+          "ultraBasicNote": "3x 自己乘自己 = 3×3×x×x = 9x²；2y 自己乘自己 = 4y²。",
+          "pitfallAlert": "不要写成 (9x + 4y)(9x - 4y)！"
+        },
+        {
+          "id": "m3-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问：前两项换成 (a) 答案，后两项抽 -2",
+          "beforeExpression": "9x² - 4y² - 6x + 4y",
+          "operationBadge": "前用 (a)；后抽 -2（注意变号！）",
+          "afterExpression": "(3x + 2y)(3x - 2y) - 2(3x - 2y)",
+          "plainExplanation": "后两项是 -6x + 4y，抽出 -2：(-6x)÷(-2) = +3x，(+4y)÷(-2) = -2y，神奇地刚好凑出了一模一样的 (3x - 2y)！",
+          "ultraBasicNote": "为什么抽 -2 而不是抽 +2？因为 (a) 问里的括号是 (3x - 2y)，3x 前面是正号、2y 前面是负号；而原题后两项是 -6x + 4y（正负刚好相反），抽出负号 -2 就会把正负反转过来配成一样！",
+          "pitfallAlert": "抽 -2 时 +4y 除以 -2 是 -2y，千万别写成 +2y！"
+        },
+        {
+          "id": "m3-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "抽出共同的大括号 (3x - 2y)",
+          "beforeExpression": "(3x + 2y)(3x - 2y) - 2(3x - 2y)",
+          "operationBadge": "两边都抽走 (3x - 2y)",
+          "afterExpression": "(3x - 2y)(3x + 2y - 2)",
+          "plainExplanation": "前面抽走 (3x - 2y) 剩下 (3x + 2y)，后面抽走 (3x - 2y) 剩下 -2，把剩下来的装进第二个括号。",
+          "ultraBasicNote": "把 (3x - 2y) 想成一个大苹果 A，式子就是 (3x + 2y)A - 2A = A(3x + 2y - 2)。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) (3x + 2y)(3x - 2y)；  (b) (3x - 2y)(3x + 2y - 2)",
+      "dseMarkingTip": "记住：DSE 第 3 题如果分成 (a) 和 (b)，就算你不会做 (b)，也要先把 (a) 稳稳拿 1–2 分；而做 (b) 时 100% 要利用 (a) 的结果！"
+    },
+    {
+      "id": "m3-ex3",
+      "title": "例题3：带系数的十字相乘（2x² + 5x - 3）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "因式分解：2x² + 5x - 3",
+      "questionDecoder": [
+        { "examTerm": "2x² + 5x - 3", "plainMeaning": "x² 前面多了一个 2！不能直接找两个数相加等于 5 了，要交叉相乘凑 5" }
+      ],
+      "strategyOverview": "把头 2x² 拆成 2x 和 x；把尾 -3 拆成两个数相乘，交叉相乘后再加起来看是不是 +5x！同时记住也能用 Casio 二次方程反推！",
+      "steps": [
+        {
+          "id": "m3-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆头 2x² 和拆尾 -3",
+          "beforeExpression": "2x² + 5x - 3",
+          "operationBadge": "头拆 2x 与 x；尾试 -1 与 +3",
+          "afterExpression": "2x  ×  (-1)  与  x  ×  (+3)",
+          "plainExplanation": "左边一列写 2x 和 x（相乘等于 2x²）；右边一列试填 -1 和 +3（相乘等于 -3）。",
+          "ultraBasicNote": "怎么知道试 -1 和 +3 而不是 +1 和 -3？我们用交叉相乘来检验！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "交叉相乘再相加，看是否等于中间项 +5x",
+          "beforeExpression": "左上(2x) × 右下(+3)  +  左下(x) × 右上(-1)",
+          "operationBadge": "6x - x = +5x",
+          "afterExpression": "+5x（完美命中中间项！）",
+          "plainExplanation": "2x × (+3) = +6x，x × (-1) = -1x，加起来刚好等于 +5x！说明组合配对了！",
+          "ultraBasicNote": "如果不小心试成 +1 和 -3，会算出 -6x + 1x = -5x（符号反了），只要把正负号对调就立刻对了！",
+          "pitfallAlert": "校验时是【交叉】乘，但写答案括号时是【横着】写！"
+        },
+        {
+          "id": "m3-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "横着抄进两个括号里",
+          "beforeExpression": "上行：(2x, -1)；下行：(x, +3)",
+          "operationBadge": "横着直接写括号",
+          "afterExpression": "(2x - 1)(x + 3)",
+          "plainExplanation": "第一行写成 (2x - 1)，第二行写成 (x + 3)。展开验算：2x² + 6x - x - 3 = 2x² + 5x - 3，完全正确！",
+          "ultraBasicNote": "救命外挂：在 Casio 计算器用二次方程模式求 2x²+5x-3=0 的根，会得出 x = 0.5 (即 1/2) 和 x = -3。分母 2 放 x 前面变 (2x - 1)，-3 变号成 (x + 3)！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(2x - 1)(x + 3)",
+      "dseMarkingTip": "交叉相乘凑不出来时，直接用计算器求根反推（见下方计算器攻略），一秒出答案！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m3-q1",
+      "kind": "guidedStep",
+      "prompt": "把 5x² + 5x 抽出公因子后，括号里应该是什么？",
+      "options": ["5x(x)", "5x(x + 1)", "5(x² + 1)", "5x(x + 5)"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "第二项 5x 抽走之后，必须留一个 1 占位，不能直接消失变成 0！不信你乘回去：5x × x = 5x²，原来的 +5x 不见了！",
+        "完全正确！5x × x = 5x²，5x × 1 = +5x，完美！",
+        "虽然 5 能抽，但两项都有 x，没有把公因子 x 抽干净，而且 5×1=5 不是 5x。",
+        "5x 已经把 5 抽走了，第二项留下的是 5x ÷ 5x = 1，不是 5。"
+      ],
+      "hint1Idea": "抽出公因子 5x 后，用原来每一项分别「除以 5x」来填括号里的空位。",
+      "hint2FirstStep": "5x² ÷ 5x = x；+5x ÷ 5x = +1。",
+      "solutionSteps": [
+        {
+          "id": "m3-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "找出数字和字母的最大公因子",
+          "beforeExpression": "5x² + 5x",
+          "operationBadge": "都有 5 和 x",
+          "afterExpression": "公因子 = 5x",
+          "plainExplanation": "两项都有 5，也都有至少一个 x。",
+          "ultraBasicNote": "取 x 次数较少的那一个（x¹）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "用除法算括号里的每一项",
+          "beforeExpression": "[[5x²|5x]] + [[5x|5x]]",
+          "operationBadge": "各自约分",
+          "afterExpression": "5x(x + 1)",
+          "plainExplanation": "第一项剩 x，第二项整项约光等于 1。",
+          "ultraBasicNote": "永远记住：自己除以自己等于 1，不是 0！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "展开验算",
+          "beforeExpression": "5x(x + 1)",
+          "operationBadge": "5x² + 5x",
+          "afterExpression": "与原题完全一致，选 B",
+          "plainExplanation": "100% 正确。",
+          "ultraBasicNote": "每次抽公因子花 2 秒钟乘回去，就能杜绝漏写 +1 的错误。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "5x(x + 1)",
+      "dseTakeaway": "整项被抽走做公因子时，括号里必须留 1 占位。"
+    },
+    {
+      "id": "m3-q2",
+      "kind": "guidedStep",
+      "prompt": "以下哪一条式子【不能】用平方差公式分解？",
+      "options": ["x² - 16", "25 - y²", "x² + 9", "9a² - 1"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "x² - 16 = x² - 4² = (x + 4)(x - 4)，完全可以分解！",
+        "25 - y² = 5² - y² = (5 + y)(5 - y)，完全可以分解！",
+        "选对了！x² + 9 中间是【加号】，叫平方和，在实数范围完全不能分解！",
+        "9a² - 1 = (3a)² - 1² = (3a + 1)(3a - 1)，1 就是 1²，完全可以分解！"
+      ],
+      "hint1Idea": "平方差公式名字里有个「差」字，说明两项中间必须是减号（一正一负）才能拆！",
+      "hint2FirstStep": "检查哪一个选项的两项全都是正号相加。",
+      "solutionSteps": [
+        {
+          "id": "m3-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "检查符号",
+          "beforeExpression": "a² - b² vs a² + b²",
+          "operationBadge": "只有减号能拆",
+          "afterExpression": "x² + 9 是加号",
+          "plainExplanation": "两个平方相加没有任何实数因式分解公式。",
+          "ultraBasicNote": "1 也等于 1²，所以像 9a² - 1 这种遇到 1 也一样可以用平方差！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "排除其他选项",
+          "beforeExpression": "x²-4², 5²-y², (3a)²-1²",
+          "operationBadge": "全都是平方减平方",
+          "afterExpression": "答案 C (x² + 9)",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "记住平方差必须一正一负。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "防踩坑提醒",
+          "beforeExpression": "(x + 3)² ≠ x² + 9",
+          "operationBadge": "展开多了 +6x",
+          "afterExpression": "(x + 3)² = x² + 6x + 9",
+          "plainExplanation": "千万别误以为 x² + 9 等于 (x + 3)²。",
+          "ultraBasicNote": "(x + 3)² 展开中间有 2×3x = 6x。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x² + 9",
+      "dseTakeaway": "平方差只认减号（a² - b²），平方和（a² + b²）拆不开！"
+    },
+    {
+      "id": "m3-q3",
+      "kind": "dseDrill",
+      "prompt": "因式分解（Factorize）：x² - 3x - 10",
+      "options": ["(x - 5)(x + 2)", "(x + 5)(x - 2)", "(x - 10)(x + 1)", "(x - 5)(x - 2)"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太棒了！(-5) × (+2) = -10，而且 (-5) + (+2) = -3，完美！",
+        "正负号反啦！(+5) + (-2) = +3，但原题中间是 -3x！",
+        "(-10) + 1 = -9，不等于中间的 -3。",
+        "(-5) × (-2) = +10，不是原题尾巴的 -10！"
+      ],
+      "hint1Idea": "找两个整数：乘起来等于尾巴 -10，加起来等于中间 -3。",
+      "hint2FirstStep": "乘积是 10 的组合有 (1, 10) 和 (2, 5)，因为相加要是 -3，所以大的那个数取负号！",
+      "solutionSteps": [
+        {
+          "id": "m3-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "列出乘起来等于 -10 的数字对",
+          "beforeExpression": "x² - 3x - 10",
+          "operationBadge": "乘积=-10（一正一负）",
+          "afterExpression": "试试 5 和 2",
+          "plainExplanation": "5 和 2 相差 3，很有机会凑出 -3。",
+          "ultraBasicNote": "因为尾巴 -10 是负数，两个数必然是一个正数、一个负数。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "决定正负号，看中间项 -3",
+          "beforeExpression": "(-5) + (+2) vs (+5) + (-2)",
+          "operationBadge": "中间是负 3 → 大的取负号",
+          "afterExpression": "-5 和 +2",
+          "plainExplanation": "欠 5 块还 2 块 = 欠 3 块 (-3)，命中！",
+          "ultraBasicNote": "符号检验：(-5)×2 = -10（尾巴对），-5+2 = -3（中间对）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "写进括号",
+          "beforeExpression": "-5 和 +2",
+          "operationBadge": "写成乘积形式",
+          "afterExpression": "(x - 5)(x + 2)",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "简单明了！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(x - 5)(x + 2)",
+      "dseTakeaway": "乘积是负数 → 一正一负；中间项是正就大数正，中间项是负就大数负。"
+    },
+    {
+      "id": "m3-q4",
+      "kind": "dseDrill",
+      "prompt": "因式分解（Factorize）：16a² - 49b²",
+      "options": ["(16a + 49b)(16a - 49b)", "(4a - 7b)²", "(4a + 7b)(4a - 7b)", "4(a + 7b)(a - 7b)"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "16 和 49 没有开平方根！16 = 4²，49 = 7²。",
+        "(4a - 7b)² 展开等于 16a² - 56ab + 49b²，这里中间既没有 ab，尾巴也是减号！",
+        "完美！16a² = (4a)²，49b² = (7b)²，直接 (4a + 7b)(4a - 7b)！",
+        "49 不能被 4 整除，不能随便把 4 抽到括号外面。"
+      ],
+      "hint1Idea": "先分别找出 16 和 49 是谁的平方（乘法表 4×4 和 7×7）。",
+      "hint2FirstStep": "改写成 (4a)² - (7b)²，再套 (前 + 后)(前 - 后)。",
+      "solutionSteps": [
+        {
+          "id": "m3-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "把数字也写成平方形式",
+          "beforeExpression": "16a² - 49b²",
+          "operationBadge": "16=4²；49=7²",
+          "afterExpression": "(4a)² - (7b)²",
+          "plainExplanation": "前项是 4a 的平方，后项是 7b 的平方。",
+          "ultraBasicNote": "用计算器按 √16 = 4，√49 = 7，完全不会错。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "套用平方差公式",
+          "beforeExpression": "(4a)² - (7b)²",
+          "operationBadge": "(前 + 后)(前 - 后)",
+          "afterExpression": "(4a + 7b)(4a - 7b)",
+          "plainExplanation": "一加一减写进两个括号。",
+          "ultraBasicNote": "检查 4 和 7 也没有公因子可抽了。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "确定答案",
+          "beforeExpression": "(4a + 7b)(4a - 7b)",
+          "operationBadge": "核对",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "一秒秒杀！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(4a + 7b)(4a - 7b)",
+      "dseTakeaway": "平方差看到数字先用计算器开平方根 √，再写括号。"
+    },
+    {
+      "id": "m3-q5",
+      "kind": "dseDrill",
+      "prompt": "【DSE 真题风格 (b) 问】已知 x² - 6x + 9 = (x - 3)²。由此，因式分解 x² - 6x + 9 - y²。",
+      "options": ["(x - 3 + y)(x - 3 - y)", "(x + 3 + y)(x - 3 - y)", "(x - 3)(x - 3 - y²)", "(x - 3 + y)²"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太棒了！把前 3 项直接替换成 (x - 3)²，整条式子变成 (x - 3)² - y²，再套一次平方差 = (x - 3 + y)(x - 3 - y)！",
+        "注意 (a) 问是 (x - 3)²，两个括号开头都应该是 (x - 3)，不是一个 +3 一个 -3。",
+        "后面 -y² 还在那里，不能抽一个 (x - 3) 出来，因为 y² 里没有 (x - 3)！",
+        "平方差是一加一减，不是完全平方。"
+      ],
+      "hint1Idea": "把题目给你的前半段 x² - 6x + 9 直接擦掉，换成 (x - 3)²，然后看整个式子变成了什么形状！",
+      "hint2FirstStep": "替换后变成 (x - 3)² - y²，这就是一个大号平方差：(前)² - (后)²！",
+      "solutionSteps": [
+        {
+          "id": "m3-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "直接用 (a) 的结论替换前 3 项",
+          "beforeExpression": "x² - 6x + 9 - y²",
+          "operationBadge": "前 3 项 = (x - 3)²",
+          "afterExpression": "(x - 3)² - y²",
+          "plainExplanation": "替换之后变成了「(某个括号)² - y²」，典型的平方差！",
+          "ultraBasicNote": "在心里把 (x - 3) 当成一个整体「大箱子 A」，那式子就是 A² - y²！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "套用平方差公式：(A + y)(A - y)",
+          "beforeExpression": "A² - y²  (其中 A = x - 3)",
+          "operationBadge": "(A + y)(A - y)",
+          "afterExpression": "(x - 3 + y)(x - 3 - y)",
+          "plainExplanation": "把 A 写回 x - 3，得到 (x - 3 + y)(x - 3 - y)。",
+          "ultraBasicNote": "不需要改 -3 的符号，直接把 x - 3 放前面，后面分别写 +y 和 -y。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m3-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "核对选项",
+          "beforeExpression": "(x - 3 + y)(x - 3 - y)",
+          "operationBadge": "完成",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "这题在历年 DSE Paper 1 第 3 题考过很多次！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(x - 3 + y)(x - 3 - y)",
+      "dseTakeaway": "看到「由此 (Hence)」，100% 要把上一小问的括号当成一个整体代入！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "用 Casio 二次方程程式，直接反推出复杂十字相乘的括号！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "遇到 6x² + 11x - 10 这种数字大的分解，凑半天凑不出？",
+    "buttonSequence": ["Prog", "1", "=", "6", "=", "11", "=", "-10", "="],
+    "readingGuide": "如果你的计算器里存了 Quadratic Formula（或内置 EQN 二次方程），输入 a=6, b=11, c=-10，算出两个根 x₁ = 2/3 和 x₂ = -5/2。把分母放 x 前面、分子变号写后面：x₁ = +2/3 → (3x - 2)；x₂ = -5/2 → (2x + 5)！",
+    "warningNote": "如果原题本身还有公因子（例如 12x² + 22x - 20 = 2(6x² + 11x - 10)），记得先把公因子 2 抽出来放在最前面，否则会漏掉 2！"
+  },
+  "examCheatNotes": [
+    "因式分解永远第一步先看能不能抽公因子！",
+    "看到两个东西的平方相减（a² - b²）立刻拆成 (a + b)(a - b)。",
+    "4 项就两两分组，(b) 问出现「由此 Hence」必用 (a) 问答案。",
+    "做完一定要在心里展开或代 x=2 用计算器检验原式和结果是否相等。"
+  ]
+}

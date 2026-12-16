@@ -1,0 +1,481 @@
+{
+  "id": "mod-09",
+  "order": 9,
+  "stage": "pushThree",
+  "title": "基础几何与多边形角度（冲 3 必拿题）",
+  "englishTitle": "Basic Geometry & Polygons",
+  "dsePaperTerms": [
+    "內角和 Sum of interior angles",
+    "外角和 Sum of exterior angles",
+    "正多邊形 Regular polygon",
+    "平行線 Parallel lines"
+  ],
+  "dseWeight": "Paper 1 必考 3–4分 + Paper 2 必考 4分",
+  "targetMinutes": 25,
+  "iconName": "hexagon",
+  "accentColorName": "teal",
+  "prerequisiteNote": "不需要会写复杂的大证明题！只要记住「Z 字角、F 字角、360°、180°」和两个多边形公式，选择题和短答题全靠直接加减乘除！",
+  "introSummary": "很多同学一看到几何图就发抖。其实 Level 2–3 的几何只考最直观的角度计算：① 平行线找 Z、F、C；② 等腰三角形「两腰对两底角相等」；③ 多边形内角和与外角和（特别是外角和永远等于 360° 这条超级捷径）！",
+  "lessons": [
+    {
+      "id": "m9-l1",
+      "title": "第1课：基本角 & 平行线 Z / F / C 字神技",
+      "plainAnalogy": "遇到两根平行线（画着箭头的线）被第三条斜线砍过去，拿笔在图上描字母：\n• 【F 字角 (同位角)】：角相等！\n• 【Z 字角 (错角)】：拐弯里面两个角相等！\n• 【C 字角 (同旁内角)】：弯在肚子里的两个角加起来 = 180°！",
+      "coreFormula": "平角(直线) = 180°；  绕一点一圈 = 360°；  三角形内角和 = 180°",
+      "symbolExplanation": "等腰三角形 (Isosceles triangle) 有两条边画着相同的小短杠，说明对着的那两个底角大小一模一样！三角形外角等于里面另外两个不相邻内角之和。",
+      "miniDemo": [
+        "同一直线上的两个角（邻补角）：已知一个 115°，另一个 = 180° - 115° = 65°",
+        "等腰三角形顶角是 40° → 两个底角一样大 = (180° - 40°) ÷ 2 = 70°",
+        "平行线 C 字角：里面一个是 75°，另一个 = 180° - 75° = 105°"
+      ],
+      "dumbMistakeWarning": "使用 Z / F / C 之前，一定要看清图上两条线是不是真的画了「平行箭头 (>)」！没画箭头不能随便当平行线！"
+    },
+    {
+      "id": "m9-l2",
+      "title": "第2课：多边形内角和 vs 外角和（外角和 360° 神技！）",
+      "plainAnalogy": "不管是三角形、十边形还是 100 边形，你沿操场跑道外圈跑一圈转回原方向，一共转了刚好一圈 360°！所以【任何凸多边形的外角和永远是 360°】！正多边形（每条边、每个角都一样大）求边数时，用外角 360° ÷ 一个外角，1 秒就出答案！",
+      "coreFormula": "n 边形内角和 = (n - 2) × 180°；   外角和永远 = 360°\n正 n 边形：每个外角 = [[360°|n]]，且 1个内角 + 1个外角 = 180°",
+      "symbolExplanation": "n 代表多边形有几条边（例如六边形 n = 6）。看到「正多边形 (regular polygon)」，代表每只内角一样大、每只外角也一样大。",
+      "miniDemo": [
+        "六边形 (n=6) 内角和 = (6 - 2) × 180° = 4 × 180° = 720°",
+        "正十边形 (n=10) 每个外角 = [[360°|10]] = 36° → 每个内角 = 180° - 36° = 144°",
+        "反推边数：正多边形每个内角是 150° → 先算外角 = 180° - 150° = 30° → 边数 n = [[360°|30°]] = 12 边形！"
+      ],
+      "dumbMistakeWarning": "已知正多边形内角求边数时，千万别用 (n-2)×180 ÷ n 去硬解方程！直接用「180° - 内角 = 外角」，再用「360° ÷ 外角 = 边数」，两步心算秒杀！"
+    },
+    {
+      "id": "m9-l3",
+      "title": "第3课：多边形对角线公式 & 经典折角/风车题技巧",
+      "plainAnalogy": "Paper 2 常多问一句：「正 n 边形有多少条对称轴 (axes of reflection) 或几重旋转对称？」记住超爽规律：正 n 边形刚好就有【n 条对称轴】和【n 重旋转对称】！比如正五边形有 5 条对称轴、5 重旋转对称！",
+      "coreFormula": "正 n 边形：对称轴数 = n；旋转对称重数 = n（对角线数 = [[n(n-3)|2]]）",
+      "symbolExplanation": "对称轴 (reflectional symmetry) 是对折能完全重合的折痕；旋转对称重数 (order of rotational symmetry) 是转一圈 360° 内跟原来重合几次。",
+      "miniDemo": [
+        "正八边形 (n=8)：",
+        "• 对称轴数量 = 8",
+        "• 旋转对称重数 = 8",
+        "• 每个外角 = 360° ÷ 8 = 45°；每个内角 = 180° - 45° = 135°"
+      ],
+      "dumbMistakeWarning": "正多边形的内角和外角加起来一定等于 180°（同一条边延长出去组成直线），千万别背成加起来等于 360°！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m9-ex1",
+      "title": "例题1：多边形内角和求未知角度",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "一個五邊形的五個內角分別為 x、x + 20°、100°、110° 和 130°。求 x。",
+      "questionDecoder": [
+        { "examTerm": "五邊形", "plainMeaning": "n = 5，先用 (5 - 2) × 180° 算出 5 个角总和应该是几度" }
+      ],
+      "strategyOverview": "先算五边形内角和 = 540°，再把 5 个角加起来等于 540° 解一次方程。",
+      "steps": [
+        {
+          "id": "m9-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "计算五边形的内角总和",
+          "beforeExpression": "n = 5",
+          "operationBadge": "(n - 2) × 180°",
+          "afterExpression": "(5 - 2) × 180° = 3 × 180° = 540°",
+          "plainExplanation": "把五边形切成 3 个三角形，内角和是 540°。",
+          "ultraBasicNote": "背熟几个常用的可以直接省时间：三角形 180°、四边形 360°、五边形 540°、六边形 720°（每次多一条边就多 180°）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "把五个角相加等于 540°，列出方程",
+          "beforeExpression": "x + (x + 20°) + 100° + 110° + 130° = 540°",
+          "operationBadge": "合并 x 和数字",
+          "afterExpression": "2x + 360° = 540°",
+          "plainExplanation": "x + x = 2x；20 + 100 + 110 + 130 = 360。",
+          "ultraBasicNote": "加的时候用计算器按 20 + 100 + 110 + 130 = 360，别心算按错。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "移项求解 x",
+          "beforeExpression": "2x + 360° = 540°",
+          "operationBadge": "540 - 360 = 180；再 ÷ 2",
+          "afterExpression": "2x = 180°  →  x = 90°",
+          "plainExplanation": "x = 90°（注意如果题干写了 x°，则 x=90 不写单位；如果没写°符号，答案写 90°）。",
+          "ultraBasicNote": "检验：90 + 110 + 100 + 110 + 130 = 540，满分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "90°",
+      "dseMarkingTip": "把 (5 - 2) × 180° 这一行写出来，立刻拿 1 分公式分 (M1)！"
+    },
+    {
+      "id": "m9-ex2",
+      "title": "例题2：DSE Paper 2 必考正多边形外角秒杀题",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "已知一個正多邊形的每個內角為 140°。\n(a) 求該正多邊形的邊數。\n(b) 寫出該正多邊形的對稱軸數目。",
+      "questionDecoder": [
+        { "examTerm": "每個內角為 140°", "plainMeaning": "先用 180° 减去 140° 求出外角，再用 360° 除以它！" }
+      ],
+      "strategyOverview": "绝不硬套内角公式，走「180°减内角 = 外角 → 360°除以外角 = 边数」捷径！",
+      "steps": [
+        {
+          "id": "m9-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "先求每个外角大小",
+          "beforeExpression": "每个内角 = 140°",
+          "operationBadge": "内角 + 外角 = 180°",
+          "afterExpression": "每个外角 = 180° - 140° = 40°",
+          "plainExplanation": "内角和外角排在同一条直线上，加起来永远 180°，所以外角 = 40°。",
+          "ultraBasicNote": "这一步只要小学减法！",
+          "pitfallAlert": "不要用 360° 直接除以 140°（除不尽！必须除以外角 40°）！"
+        },
+        {
+          "id": "m9-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "用外角和 360° 除以单个外角，得出边数",
+          "beforeExpression": "外角和 = 360°，每个外角 = 40°",
+          "operationBadge": "360° ÷ 40°",
+          "afterExpression": "边数 n = 9（正九边形）",
+          "plainExplanation": "360 ÷ 40 = 9，所以它是正九边形！",
+          "ultraBasicNote": "用内角和反查验算：(9 - 2) × 180° ÷ 9 = 1260° ÷ 9 = 140°，完全正确！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "做 (b) 问：对称轴数目",
+          "beforeExpression": "正九边形 (n = 9)",
+          "operationBadge": "正 n 边形有 n 条对称轴",
+          "afterExpression": "9 条",
+          "plainExplanation": "正多边形几条边就有几条对称轴，直接答 9 条！",
+          "ultraBasicNote": "如果还问「旋转对称重数」，同样直接答 9！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) 9 边；  (b) 9 条",
+      "dseMarkingTip": "正多边形求边数记住两步：180 - 内角 = 外角 → 360 ÷ 外角 = 边数！"
+    },
+    {
+      "id": "m9-ex3",
+      "title": "例题3：平行线 + 等腰三角形综合角度题",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "在三角形 ABC 中，AB = AC 且 ∠BAC = 40°。點 D 在 BC 的延長線上，且有一條直線 CE 平行於 AB（其中 E 與 A 在 BC 同側）。求 ∠ACE 和 ∠ACD。",
+      "questionDecoder": [
+        { "examTerm": "AB = AC", "plainMeaning": "等腰三角形！另外两个底角 ∠ABC 和 ∠ACB 一模一样大！" },
+        { "examTerm": "CE 平行於 AB", "plainMeaning": "找 Z 字角或 F 字角！" },
+        { "examTerm": "D 在 BC 延長線上", "plainMeaning": "BCD 是一条直线（平角 180°）" }
+      ],
+      "strategyOverview": "先用三角形 180° 和等腰算出两个底角都是 70°；再用直线 180° 算出外角 ∠ACD = 110°，并用 Z 字角求出 ∠ACE = 40°。",
+      "steps": [
+        {
+          "id": "m9-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "先利用等腰三角形算出两个底角 ∠B 和 ∠ACB",
+          "beforeExpression": "∠BAC = 40°，AB = AC",
+          "operationBadge": "(180° - 40°) ÷ 2",
+          "afterExpression": "∠ABC = ∠ACB = 70°",
+          "plainExplanation": "三角形三个角一共 180°，扣掉顶角 40° 剩下 140°，平分给两个一模一样的底角，各占 70°。",
+          "ultraBasicNote": "等腰三角形（两条腿一样长）对着的两个底角必定相等。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "利用平行线 AB // CE 的 Z 字角求 ∠ACE",
+          "beforeExpression": "AB // CE，∠BAC = 40°",
+          "operationBadge": "B → A → C → E 构成 Z 字错角",
+          "afterExpression": "∠ACE = ∠BAC = 40°",
+          "plainExplanation": "沿着 BA → AC → CE 画一下，正好是一个 Z 字（内错角相等），所以 ∠ACE = 40°。",
+          "ultraBasicNote": "也可以看做 C 字角 ∠BAC + ∠ACE + ∠ACB = 180°（同旁内角），180 - 40 - 70 = 70°？等等！画图看方向：因为 E 和 A 在 BC 同侧，∠BAC 和 ∠ACE 夹在 AC 两侧成 Z 字，所以等于 40°！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "利用直线 BCD (180°) 求 ∠ACD",
+          "beforeExpression": "∠ACB = 70°，BCD 为直线",
+          "operationBadge": "180° - 70°",
+          "afterExpression": "∠ACD = 110°",
+          "plainExplanation": "一条直线 180° 减去里面 70°，外面 ∠ACD = 110°（也可用外角 = 40° + 70° = 110°）。",
+          "ultraBasicNote": "两种方法都得出 110°，刚好互相验算！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "∠ACE = 40°，∠ACD = 110°",
+      "dseMarkingTip": "写 Paper 1 角度计算题不需要背复杂的英文几何理由（如果题目没写 prove），把算式写清楚照样拿全分！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m9-q1",
+      "kind": "guidedStep",
+      "prompt": "一个八边形 (octagon) 的内角和是多少度？",
+      "options": ["900°", "1080°", "1260°", "1440°"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "900° 是七边形 (7-2)×180° 的内角和，题目是八边形 n = 8！",
+        "满分！(8 - 2) × 180° = 6 × 180° = 1080°！",
+        "1260° 是九边形的内角和。",
+        "1440° 是直接用 8 × 180° 忘记减去 2 啦！公式永远要 (n - 2)！"
+      ],
+      "hint1Idea": "套用多边形内角和公式：(边数 - 2) × 180°。",
+      "hint2FirstStep": "把 n = 8 代入 (8 - 2) × 180° = 6 × 180°。",
+      "solutionSteps": [
+        {
+          "id": "m9-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "代入公式 (n - 2) × 180°",
+          "beforeExpression": "n = 8",
+          "operationBadge": "8 - 2 = 6",
+          "afterExpression": "6 × 180°",
+          "plainExplanation": "八边形能分成 6 个三角形。",
+          "ultraBasicNote": "记住要减 2！四边形 = 2×180 = 360°，所以 n 边形永远是 (n - 2)。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "按计算器 6 × 180",
+          "beforeExpression": "6 × 180°",
+          "operationBadge": "计算",
+          "afterExpression": "1080°",
+          "plainExplanation": "结果是 1080°，选 B。",
+          "ultraBasicNote": "简单送分！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "完成",
+          "beforeExpression": "1080°",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "稳稳记住 (n - 2) × 180°。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "1080°",
+      "dseTakeaway": "内角和 = (n - 2) × 180°，绝对不要忘记先减 2！"
+    },
+    {
+      "id": "m9-q2",
+      "kind": "guidedStep",
+      "prompt": "一个正多边形的每个外角都是 30°，它是几边形？",
+      "options": ["10 边形", "12 边形", "15 边形", "6 边形"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "360° ÷ 30° 不等于 10（36 ÷ 3 = 12）！",
+        "完全正确！外角和永远是 360°，所以边数 = 360° ÷ 30° = 12 边形！",
+        "15 边形的外角是 360 ÷ 15 = 24°。",
+        "你用 180° ÷ 30° = 6 啦！外角总和是 360°，不是 180°！"
+      ],
+      "hint1Idea": "所有多边形的外角和永远等于 360°（不管几条边），用 360° 除以一个外角即可！",
+      "hint2FirstStep": "边数 = 360° ÷ 30° = ?",
+      "solutionSteps": [
+        {
+          "id": "m9-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "想起外角和铁律：360°",
+          "beforeExpression": "每个外角 = 30°",
+          "operationBadge": "总外角和 ÷ 每个外角",
+          "afterExpression": "[[360°|30°]] = 12",
+          "plainExplanation": "一共 12 个外角，所以是 12 边形！",
+          "ultraBasicNote": "看到外角就立刻找 360°，一秒做完。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "核对选项",
+          "beforeExpression": "12 边形",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "非常快！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "顺便问如果题目给的是内角 150°",
+          "beforeExpression": "180° - 150° = 30°",
+          "operationBadge": "再算 360 ÷ 30 = 12",
+          "afterExpression": "同样得出 12 边形",
+          "plainExplanation": "内角 150° 和外角 30° 是同一道题的两种问法！",
+          "ultraBasicNote": "记住这招可以秒杀一切正多边形题。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "12 边形",
+      "dseTakeaway": "外角和永远 = 360°，边数 = 360° ÷ 单个外角。"
+    },
+    {
+      "id": "m9-q3",
+      "kind": "dseDrill",
+      "prompt": "一个正十五边形 (regular 15-sided polygon) 的每个内角是多少度？",
+      "options": ["24°", "156°", "150°", "168°"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "24° 是它的【外角】（360° ÷ 15 = 24°）！题目问的是【内角】，用 180° - 24° = 156°！",
+        "神速！先算外角 = 360° ÷ 15 = 24°，再用 180° - 24° = 156°！",
+        "150° 是正十二边形的内角。",
+        "180 - 24 = 156，不是 168。"
+      ],
+      "hint1Idea": "偷懒神技：先算外角 360° ÷ 15，再用 180° 减掉外角就是内角！（当然也可直接算 (15-2)×180 ÷ 15）",
+      "hint2FirstStep": "外角 = 360° ÷ 15 = 24° → 内角 = 180° - 24°。",
+      "solutionSteps": [
+        {
+          "id": "m9-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "先求单个外角",
+          "beforeExpression": "n = 15",
+          "operationBadge": "360° ÷ 15",
+          "afterExpression": "外角 = 24°",
+          "plainExplanation": "360 除以 15 等于 24°。",
+          "ultraBasicNote": "数字超好算，不容易出错。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "用 180° 减外角得出内角",
+          "beforeExpression": "外角 = 24°",
+          "operationBadge": "180° - 24°",
+          "afterExpression": "内角 = 156°",
+          "plainExplanation": "180 - 24 = 156°，选 B。",
+          "ultraBasicNote": "如果用传统方法：(15-2)×180÷15 = 2340÷15 = 156°，一样对但算起来更麻烦。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "156°",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "绝佳技巧！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "156°",
+      "dseTakeaway": "正多边形求内角：先求外角 360÷n，再用 180° 减它，快又准！"
+    },
+    {
+      "id": "m9-q4",
+      "kind": "dseDrill",
+      "prompt": "一个三角形的三个内角分别为 x、2x 和 3x，求最小的那个角与最大的那个角分别是多少？",
+      "options": ["30° 与 90°", "20° 与 60°", "30° 与 60°", "45° 与 90°"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太棒了！x + 2x + 3x = 180° → 6x = 180° → x = 30°，三个角分别是 30°, 60°, 90°！",
+        "1x + 2x + 3x = 6x（不是 9x！），180 ÷ 6 = 30°。",
+        "60° 是中间那个角 (2x)，最大的角是 3x = 90°！",
+        "45 + 90 + 135 = 270° ≠ 180°。"
+      ],
+      "hint1Idea": "三角形内角和等于 180°，把 x + 2x + 3x 加起来等于 180° 求出 x。",
+      "hint2FirstStep": "6x = 180° → x = 30° → 最大角 3x = ?",
+      "solutionSteps": [
+        {
+          "id": "m9-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "利用三角形内角和 = 180° 列方程",
+          "beforeExpression": "x + 2x + 3x = 180°",
+          "operationBadge": "1+2+3=6",
+          "afterExpression": "6x = 180°  →  x = 30°",
+          "plainExplanation": "算出最小角 x = 30°。",
+          "ultraBasicNote": "1x + 2x + 3x 就像 1个+2个+3个 = 6个。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "算出三个角找最小和最大",
+          "beforeExpression": "x=30°, 2x=60°, 3x=90°",
+          "operationBadge": "对比大小",
+          "afterExpression": "最小 30°，最大 90°",
+          "plainExplanation": "最小 30°、最大 90°，选 A。",
+          "ultraBasicNote": "30°+60°+90° = 180°，这是一个经典直角三角形！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 A",
+          "beforeExpression": "30° 与 90°",
+          "operationBadge": "确认",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "稳拿分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "30° 与 90°",
+      "dseTakeaway": "遇到角度比例或倍数题，一律设份数为 x 加起来等于内角和。"
+    },
+    {
+      "id": "m9-q5",
+      "kind": "dseDrill",
+      "prompt": "一个正十边形 (regular 10-sided polygon) 的每一个外角与它的旋转对称重数 (order of rotational symmetry) 分别是多少？",
+      "options": ["36° 与 5", "36° 与 10", "144° 与 10", "144° 与 5"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "正十边形旋转一圈 360° 会和自己重合 10 次（只要每转 36° 就重合一次），不是 5 次！",
+        "满分！外角 = 360° ÷ 10 = 36°，正十边形的旋转对称重数 = 边数 = 10！",
+        "144° 是它的【内角】，题目问的是【外角】！",
+        "内角和对称重数都弄错啦，外角是 36°，重数是 10。"
+      ],
+      "hint1Idea": "外角 = 360° ÷ 边数；正 n 边形的对称轴数和旋转对称重数都刚好等于边数 n！",
+      "hint2FirstStep": "外角 = 360° ÷ 10 = 36°；重数 = n = 10。",
+      "solutionSteps": [
+        {
+          "id": "m9-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "计算外角",
+          "beforeExpression": "n = 10",
+          "operationBadge": "360° ÷ 10",
+          "afterExpression": "36°",
+          "plainExplanation": "每个外角为 36°。",
+          "ultraBasicNote": "不要跟内角 144° 搞混。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "确定正十边形的旋转对称重数",
+          "beforeExpression": "正 n 边形",
+          "operationBadge": "对称重数 = n",
+          "afterExpression": "10",
+          "plainExplanation": "正十边形转一圈重合 10 次，重数 = 10，选 B。",
+          "ultraBasicNote": "Paper 2 考正多边形的对称轴 / 旋转对称时，不管题目是正几边形，答案都等于它的边数 n！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m9-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "36° 与 10",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "记住正 n 边形一切对称数都是 n！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "36° 与 10",
+      "dseTakeaway": "正 n 边形：对称轴数 = n，旋转对称重数 = n！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "快速计算多边形内角和与外角",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "考试怕乘法表背错 180 × 7 等于多少",
+    "buttonSequence": ["(", "9", "-", "2", ")", "×", "1", "8", "0", "="],
+    "readingGuide": "哪怕是九边形、十二边形这种简单数字，也一定要用计算器按一遍 (n-2)×180 或 360÷n，1 秒确认无误！",
+    "warningNote": "算内角和时别按太快漏掉减去 2！"
+  },
+  "examCheatNotes": [
+    "n 边形内角和 = (n - 2) × 180°；任何多边形外角和永远 = 360°。",
+    "正多边形求边数：先用 180° - 内角 算出外角，再 360° ÷ 外角 = 边数。",
+    "正 n 边形永远有 n 条对称轴和 n 重旋转对称。"
+  ]
+}

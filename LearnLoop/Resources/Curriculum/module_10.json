@@ -1,0 +1,488 @@
+{
+  "id": "mod-10",
+  "order": 10,
+  "stage": "pushThree",
+  "title": "统计与基础概率（冲 3 必拿题）",
+  "englishTitle": "Statistics & Basic Probability",
+  "dsePaperTerms": [
+    "平均數 Mean",
+    "中位數 Median",
+    "眾數 Mode",
+    "四分位數間距 Inter-quartile range",
+    "標準差 Standard Deviation",
+    "概率 Probability"
+  ],
+  "dseWeight": "Paper 1 必考 5–7分 + Paper 2 必考 4分",
+  "targetMinutes": 25,
+  "iconName": "chart.bar.fill",
+  "accentColorName": "indigo",
+  "prerequisiteNote": "只要会把数字从小到大排队、会用 Casio 的 STAT (SD) 模式按几下，统计和概率是全卷性价比最高的大题！",
+  "introSummary": "DSE 统计和概率完全不需要背抽象概念！平均数=全部平分，中位数=排队站在最中间那个，众数=出现次数最多那个，四分位间距 IQR = 上四分位 Q₃ - 下四分位 Q₁；概率更是简单到爆：想要的数目 ÷ 全部可能数目！",
+  "lessons": [
+    {
+      "id": "m10-l1",
+      "title": "第1课：统计三剑客——平均数、中位数、众数",
+      "plainAnalogy": "有一组考试分数：60, 70, 70, 80, 100。\n• 【平均数 Mean】：把全部钱凑在一起大家平分（总和 ÷ 人数）。\n• 【中位数 Median】：先把所有人【从矮到高排队】，站正中间那个人！（如果人数是偶数，取中间两个人的平均！）\n• 【众数 Mode】：出现次数最多、最热门的那个数字！",
+      "coreFormula": "平均数 = [[总和|个数]]；  分差 (Range) = 最大值 - 最小值；  IQR = Q₃ - Q₁",
+      "symbolExplanation": "如果所有数据同时加上 5，平均数/中位数/众数也全部加 5；但「分差 Range、四分位间距 IQR、标准差 SD」【完全不变】（因为大家距离没拉远）！",
+      "miniDemo": [
+        "数据：3, 8, 5, 3, 11",
+        "① 先从小到大排队：3, 3, 5, 8, 11",
+        "② 众数 Mode = 3（出现 2 次最多）",
+        "③ 中位数 Median = 5（排在正中间第 3 位）",
+        "④ 平均数 Mean = (3+3+5+8+11) ÷ 5 = 30 ÷ 5 = 6",
+        "⑤ 分差 Range = 最大 11 - 最小 3 = 8"
+      ],
+      "dumbMistakeWarning": "找【中位数】和【四分位数】前，90% 同学忘记先把数字从小到大排队，直接拿原题顺序的中间那个数字，100% 算错！"
+    },
+    {
+      "id": "m10-l2",
+      "title": "第2课：干叶图 (Stem-and-leaf) & 框线图 (Box-and-whisker)",
+      "plainAnalogy": "【干叶图】就像把十位当树干、个位当树叶写出来，好处是它【已经帮你排好队了】！读数时记得把树干和树叶拼起来（例如干 2、叶 5 代表 25）。\n【框线图】就是一个长方盒两边伸出两条天线：最左端 = 最小值，盒子左边 = Q₁，盒子中间竖线 = 中位数 Q₂，盒子右边 = Q₃，最右端 = 最大值！",
+      "coreFormula": "Box-plot：左须 Min ─ [Q₁ | 中位数 | Q₃] ─ 右须 Max；   IQR = Q₃ - Q₁",
+      "symbolExplanation": "如果一共有 N 个数且已排好队，偶数个 N 时先把全队一劈两半：左半边的中位数就是 Q₁，右半边的中位数就是 Q₃！",
+      "miniDemo": [
+        "已排序 8 个数：10, 12, 15, 18 | 20, 24, 26, 30",
+        "• 中位数 = 中间两个平均 = (18 + 20) ÷ 2 = 19",
+        "• 左半边 (10, 12, 15, 18) 的中位数 Q₁ = (12 + 15) ÷ 2 = 13.5",
+        "• 右半边 (20, 24, 26, 30) 的中位数 Q₃ = (24 + 26) ÷ 2 = 25",
+        "• 四分位间距 IQR = 25 - 13.5 = 11.5"
+      ],
+      "dumbMistakeWarning": "记住：全班一起每人加 10 分时，Q₁ 和 Q₃ 都加 10，所以它们的差 IQR = Q₃ - Q₁ 和标准差 SD 一分都不会变！只有每人「乘以 2 倍」时，IQR 和 SD 才会跟着乘 2！"
+    },
+    {
+      "id": "m10-l3",
+      "title": "第3课：基础概率（画表格法 100% 不漏算！）",
+      "plainAnalogy": "概率 (Probability) 就是看你想要的事件占所有可能性的几分之几，结果永远在 0 到 1 之间（绝不可能大于 1！）。遇到扔两颗骰子、或从袋子抽两张卡，千万别脑补，直接在草稿纸画个九宫格/小表格列出来数格子！",
+      "coreFormula": "P(事件 A) = [[符合要求的组合数|所有可能发生的总组合数]]；   P(不发生) = 1 - P(发生)",
+      "symbolExplanation": "分清【放回 (with replacement)】与【不放回 (without replacement)】：抽第一张卡看一眼不放回袋子里，抽第二张时总卡数就少 1 张，而且不可能抽到同一张卡（表格对角线划掉）！",
+      "miniDemo": [
+        "袋里有 3 红球、2 蓝球（共 5 球），随机抽 1 个是红球的概率 = [[3|5]]",
+        "掷 1 颗骰子得到偶数 (2, 4, 6) 的概率 = [[3|6]] = [[1|2]]",
+        "掷两颗骰子总共有 6 × 6 = 36 种组合（画 6×6 表格数出符合条件几格！）"
+      ],
+      "dumbMistakeWarning": "概率算出来如果大于 1（例如 [[5|4]]）或者变成负数，100% 算错了！检查自己是不是分子分母写反了！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m10-ex1",
+      "title": "例题1：计算中位数、众数与已知平均数反推未知数 x",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "考慮以下數據：4, 9, 4, 7, x。已知這組數據的平均數為 6。\n(a) 求 x 的值。\n(b) 求這組數據的中位數和眾數。",
+      "questionDecoder": [
+        { "examTerm": "平均數為 6", "plainMeaning": "5 个数加起来除以 5 等于 6（也就是总和 = 6 × 5 = 30）" },
+        { "examTerm": "中位數", "plainMeaning": "算出 x 之后，必须把 5 个数从小到大重新排队，再找中间那个！" }
+      ],
+      "strategyOverview": "先用「总和 = 平均数 × 个数」求出 x，再把 5 个数从小到大排序找中位数和众数。",
+      "steps": [
+        {
+          "id": "m10-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：总和 = 平均数 × 个数",
+          "beforeExpression": "[[4 + 9 + 4 + 7 + x|5]] = 6",
+          "operationBadge": "两边 × 5；左边相加 = 24 + x",
+          "afterExpression": "24 + x = 30  →  x = 6",
+          "plainExplanation": "5 个数的平均是 6，说明总和是 6 × 5 = 30。已知的 4 个数加起来 4+9+4+7 = 24，所以 x = 30 - 24 = 6！",
+          "ultraBasicNote": "记住这个反推套路：看到给了平均数，立刻先算「平均数 × 人数 = 总和」。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问第一步：把 5 个数字从小到大排队！",
+          "beforeExpression": "4, 9, 4, 7, 6",
+          "operationBadge": "从小到大排序",
+          "afterExpression": "4, 4, 6, 7, 9",
+          "plainExplanation": "排好队后依次是：4, 4, 6, 7, 9。",
+          "ultraBasicNote": "一定要重写排一次，不能拿 4, 9, 4, 7, 6 的第 3 个数字 4 当中位数！",
+          "pitfallAlert": "不排队直接找中间，必错！"
+        },
+        {
+          "id": "m10-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "直接读出中位数和众数",
+          "beforeExpression": "4, 4, [6], 7, 9",
+          "operationBadge": "正中间=6；出现最多=4",
+          "afterExpression": "中位數 = 6，眾數 = 4",
+          "plainExplanation": "站在第 3 位正中间的是 6（中位数）；出现 2 次最多的是 4（众数）。",
+          "ultraBasicNote": "如果个数是偶数（例如 6 个数），中位数就是中间第 3 和第 4 个数字加起来除以 2。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) x = 6；  (b) 中位数 = 6，众数 = 4",
+      "dseMarkingTip": "Paper 1 统计开篇题常把未知数 x 藏在数据里让你用平均数反推，总和 = 平均数 × 个数 稳拿全分！"
+    },
+    {
+      "id": "m10-ex2",
+      "title": "例题2：DSE 真题标准（求 Q₁、Q₃、IQR 与数据变化规律）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "某組 8 名學生的分數由小到大排列如下：42, 48, 52, 56, 60, 66, 72, 80。\n(a) 求該組分數的四分位數間距 (IQR)。\n(b) 若每名學生的分數均加 5 分，求新的四分位數間距。",
+      "questionDecoder": [
+        { "examTerm": "四分位數間距 (IQR)", "plainMeaning": "把数据劈成两半，用右半边的中位数 Q₃ 减去左半边的中位数 Q₁" }
+      ],
+      "strategyOverview": "8 个数正好对半劈成前 4 个和后 4 个，分别算中间两个平均得出 Q₁ 和 Q₃；所有人同时加 5 分时，间距 IQR 保持不变！",
+      "steps": [
+        {
+          "id": "m10-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "把 8 个数对半劈成左 4 个和右 4 个",
+          "beforeExpression": "42, 48, 52, 56  |  60, 66, 72, 80",
+          "operationBadge": "左半边 4 个；右半边 4 个",
+          "afterExpression": "Q₁ 在 48 和 52 中间；Q₃ 在 66 和 72 中间",
+          "plainExplanation": "因为前面有 4 个数（偶数），Q₁ 就是中间第 2 个和第 3 个的平均值；后面也有 4 个数，Q₃ 是第 6 个和第 7 个的平均值。",
+          "ultraBasicNote": "算中位数位置超稳口诀：对半劈！左边留半、右边留半，各找自己的中位数。",
+          "pitfallAlert": "如果总数是奇数比如 9 个，先把正中间第 5 个单独丢出去当 Q₂，剩下左 4 个找 Q₁、右 4 个找 Q₃！"
+        },
+        {
+          "id": "m10-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "算出 Q₁、Q₃ 和 IQR",
+          "beforeExpression": "Q₁ = [[48+52|2]]，Q₃ = [[66+72|2]]",
+          "operationBadge": "Q₃ - Q₁",
+          "afterExpression": "Q₁ = 50，Q₃ = 69  →  IQR = 69 - 50 = 19",
+          "plainExplanation": "48+52=100 除以 2 得 50；66+72=138 除以 2 得 69。所以 IQR = 69 - 50 = 19。",
+          "ultraBasicNote": "按计算器算 (66+72)÷2 时记得加括号或先按 = 再 ÷2！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "做 (b) 问：全体加 5 分后的新 IQR",
+          "beforeExpression": "每人加 5 分",
+          "operationBadge": "(Q₃ + 5) - (Q₁ + 5)",
+          "afterExpression": "新的 IQR = 74 - 55 = 19（完全不变！）",
+          "plainExplanation": "因为 Q₁ 和 Q₃ 一起加了 5，相减时 +5 互相抵消，IQR 还是 19！",
+          "ultraBasicNote": "这题在 Paper 2 年年换个花样考：记住「集体加减一个数，Range、IQR、标准差 SD 统统不变」！",
+          "pitfallAlert": "千万别傻傻算成 19 + 5 = 24！"
+        }
+      ],
+      "finalAnswer": "(a) 19；  (b) 19",
+      "dseMarkingTip": "Paper 2 考数据全体加减 k：平均数/中位数/众数/Q₁/Q₃ 都 +k；分差/IQR/标准差 SD 完全不变！"
+    },
+    {
+      "id": "m10-ex3",
+      "title": "例题3：DSE 经典不放回抽卡概率（表格法）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "袋子裡有 4 張分別寫著數字 1, 2, 3, 4 的卡片。現從袋中隨機抽出 2 張卡片（不放回）。求抽出的兩個數字之和為奇數的概率。",
+      "questionDecoder": [
+        { "examTerm": "不放回 (without replacement)", "plainMeaning": "第一张抽完拿在手里，不可能连抽两次同一张卡片！" },
+        { "examTerm": "之和為奇數", "plainMeaning": "两个数字加起来是单数（例如 1+2=3 是奇数，1+3=4 不是）" }
+      ],
+      "strategyOverview": "4 张卡抽 2 张一共只有 4×3 = 12 种情况，用表格全写出来直接数几格之和是单数！",
+      "steps": [
+        {
+          "id": "m10-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "算总共有多少种抽法（不放回）",
+          "beforeExpression": "共 4 张卡 (1, 2, 3, 4)，依次抽 2 张不放回",
+          "operationBadge": "第1张有4种选择 × 第2张剩3种选择",
+          "afterExpression": "总共有 4 × 3 = 12 种有序抽法",
+          "plainExplanation": "写出来就是：(1,2), (1,3), (1,4), (2,1), (2,3), (2,4), (3,1), (3,2), (3,4), (4,1), (4,2), (4,3)，共 12 个组合。",
+          "ultraBasicNote": "不能出现 (1,1), (2,2), (3,3), (4,4)，因为抽出来不放回，同一张卡不能抽两次！",
+          "pitfallAlert": "如果分母错算成 4×4 = 16，就是忘记「不放回」了！"
+        },
+        {
+          "id": "m10-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "逐个相加，数出「和为奇数（单数）」有几个",
+          "beforeExpression": "1+2=3(奇), 1+3=4, 1+4=5(奇)...",
+          "operationBadge": "列出全部满足条件的",
+          "afterExpression": "(1,2), (1,4), (2,1), (2,3), (3,2), (3,4), (4,1), (4,3) → 共 8 个",
+          "plainExplanation": "总共 12 个里面有 8 个加起来是单数！",
+          "ultraBasicNote": "一奇一偶相加才会是奇数：第1张抽1或3都有2个偶数可配，第1张抽2或4都有2个奇数可配，4×2 = 8 个。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "写成分数并约分至最简",
+          "beforeExpression": "[[8|12]]",
+          "operationBadge": "上下同除以 4",
+          "afterExpression": "[[2|3]]",
+          "plainExplanation": "概率 = [[8|12]] = [[2|3]]。",
+          "ultraBasicNote": "就算你不按顺序去数（只列无序组合 {1,2}, {1,3}, {1,4}, {2,3}, {2,4}, {3,4} 共 6 种，其中 4 种和为奇数），算出来 [[4|6]] = [[2|3]] 完全一模一样！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[2|3]]",
+      "dseMarkingTip": "概率题千万别懒得列举，4 张卡、5 张卡用草稿纸花 20 秒全部写出来数，保证 100% 拿分！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m10-q1",
+      "kind": "guidedStep",
+      "prompt": "求以下这组数据的中位数 (Median)：12, 5, 8, 20, 9",
+      "options": ["8", "9", "10.8", "12"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "8 只是原题顺序排在中间的数字！求中位数【绝对必须先从小到大排队】！",
+        "太棒了！先排好队：5, 8, 9, 12, 20，正中间第 3 个数字是 9！",
+        "10.8 是这 5 个数的【平均数 Mean】((12+5+8+20+9)÷5)，题目问的是【中位数 Median】！",
+        "再从小到大排一遍：5, 8, 9, 12, 20，正中间是第 3 个数字 9。"
+      ],
+      "hint1Idea": "记住中位数第一步铁律：先从小到大排好队！",
+      "hint2FirstStep": "排序：5, 8, 9, 12, 20 → 找正中间的那个数。",
+      "solutionSteps": [
+        {
+          "id": "m10-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "从小到大排序",
+          "beforeExpression": "12, 5, 8, 20, 9",
+          "operationBadge": "排队",
+          "afterExpression": "5, 8, 9, 12, 20",
+          "plainExplanation": "最小的 5 放最左，最大的 20 放最右。",
+          "ultraBasicNote": "数一下还是 5 个数字，没漏掉。",
+          "pitfallAlert": "不排队必错成 8！"
+        },
+        {
+          "id": "m10-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "选正中间第 3 个数",
+          "beforeExpression": "5, 8, [9], 12, 20",
+          "operationBadge": "中位数",
+          "afterExpression": "9",
+          "plainExplanation": "左边划掉 5, 8，右边划掉 12, 20，正中间剩下 9。",
+          "ultraBasicNote": "两边各划掉一个慢慢往中间夹是最稳的找法。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "9",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "棒！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "9",
+      "dseTakeaway": "找中位数和四分位数前，第一件事永远是【从小到大排队】！"
+    },
+    {
+      "id": "m10-q2",
+      "kind": "guidedStep",
+      "prompt": "如果某班所有同学的数学分数同时【乘以 2】后再【加 10 分】，以下哪一个统计量【只乘以 2，不会跟着加 10】？",
+      "options": ["平均数 (Mean)", "中位数 (Median)", "众数 (Mode)", "标准差 (Standard Deviation)"],
+      "correctIndex": 3,
+      "wrongOptionDiagnoses": [
+        "平均数是位置指标，大家一起乘 2 加 10，平均数也会一起乘 2 加 10！",
+        "中位数也是位置指标，大家一起乘 2 加 10，中间那位同学也一起乘 2 加 10！",
+        "众数也会跟着一起乘 2 加 10！",
+        "满分！标准差 (SD)、四分位间距 (IQR)、分差 (Range) 都是「离散程度（距离）」，加减 10 对距离零影响，只有乘以 2 会把距离拉宽 2 倍！"
+      ],
+      "hint1Idea": "想一想：全班分数都在数轴上集体向右平移 10 分，分数之间的「差距/分散度」有变大吗？",
+      "hint2FirstStep": "加减平移只影响位置（平均数/中位数/众数），不影响差距（Range/IQR/SD）。",
+      "solutionSteps": [
+        {
+          "id": "m10-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "分清「位置指标」与「差距指标」",
+          "beforeExpression": "新分数 = 2 × 旧分数 + 10",
+          "operationBadge": "×2 影响所有；+10 不影响差距",
+          "afterExpression": "标准差 SD = 2 × 旧 SD",
+          "plainExplanation": "标准差、四分位间距 IQR 和分差 Range 反映的是「大家拉得多开」，所有人加 10 分并不会让彼此拉得更开！",
+          "ultraBasicNote": "举个最简单的例子：原本两数 1 和 3（差 2）。先全乘 2 变 2 和 6（差变 4，乘 2 了！）；再全加 10 变 12 和 16（差还是 4，加 10 不变！）。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "选 D",
+          "beforeExpression": "标准差 (SD)",
+          "operationBadge": "确认",
+          "afterExpression": "选项 D",
+          "plainExplanation": "选 D。",
+          "ultraBasicNote": "考前最后 5 分钟再看一遍这条规律，Paper 2 每年必送 2 分！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "完成",
+          "beforeExpression": "选 D",
+          "operationBadge": "记住",
+          "afterExpression": "稳拿 2 分",
+          "plainExplanation": "完成。",
+          "ultraBasicNote": "非常清晰！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "标准差 (Standard Deviation)",
+      "dseTakeaway": "加减常数只改位置（Mean/Median/Mode/Q₁/Q₃），完全不改距离（Range/IQR/SD）！"
+    },
+    {
+      "id": "m10-q3",
+      "kind": "dseDrill",
+      "prompt": "有 6 个数已按大小排列：10, 14, 18, 22, 26, 30。求它们的四分位间距 (IQR)。",
+      "options": ["12", "14", "16", "20"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太棒了！左半边 (10, 14, 18) 中位数 Q₁ = 14；右半边 (22, 26, 30) 中位数 Q₃ = 26；IQR = 26 - 14 = 12！",
+        "14 是 Q₁，不是 Q₃ - Q₁！",
+        "再对半劈一次：前 3 个 (10,14,18) 正中间是 14，后 3 个 (22,26,30) 正中间是 26，26 - 14 = 12。",
+        "20 是最大值 30 减最小值 10 的分差 (Range)！题目问的是四分位间距 IQR (Q₃ - Q₁)！"
+      ],
+      "hint1Idea": "6 个数刚好对半劈成前 3 个和后 3 个：前 3 个正中间是 Q₁，后 3 个正中间是 Q₃！",
+      "hint2FirstStep": "Q₁ = 14，Q₃ = 26，然后算 Q₃ - Q₁。",
+      "solutionSteps": [
+        {
+          "id": "m10-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "对半劈开找 Q₁ 和 Q₃",
+          "beforeExpression": "10, [14], 18  |  22, [26], 30",
+          "operationBadge": "左3个中间=Q₁；右3个中间=Q₃",
+          "afterExpression": "Q₁ = 14，Q₃ = 26",
+          "plainExplanation": "前 3 个正中间是 14，后 3 个正中间是 26。",
+          "ultraBasicNote": "不需要求平均，因为 3 个数是奇数，正中间那个就是！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "计算 IQR = Q₃ - Q₁",
+          "beforeExpression": "26 - 14",
+          "operationBadge": "相减",
+          "afterExpression": "12",
+          "plainExplanation": "IQR = 26 - 14 = 12，选 A。",
+          "ultraBasicNote": "不要跟 Range = 30 - 10 = 20 搞混！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 A",
+          "beforeExpression": "12",
+          "operationBadge": "确认",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "秒杀！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "12",
+      "dseTakeaway": "Range = Max - Min；IQR = Q₃ - Q₁，分清两个减法。"
+    },
+    {
+      "id": "m10-q4",
+      "kind": "dseDrill",
+      "prompt": "一个盒子有 5 个红球、3 个绿球和 2 个黄球。随机抽 1 个球，抽出的【不是红球】的概率是多少？",
+      "options": ["[[1|2]]", "[[3|10]]", "[[1|5]]", "[[5|8]]"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "完全正确！总球数 = 5+3+2 = 10 个，不是红球的有 3 个绿 + 2 个黄 = 5 个，概率 = [[5|10]] = [[1|2]]！",
+        "[[3|10]] 只是抽到绿球的概率，漏算了 2 个黄球！",
+        "[[1|5]] 只是抽到黄球的概率。",
+        "分母是所有球加起来共 5+3+2 = 10 个，不是 8 个！"
+      ],
+      "hint1Idea": "先算盒子里一共有几个球；再数「不是红球」（就是绿球 + 黄球）有几个。",
+      "hint2FirstStep": "总数 = 5 + 3 + 2 = 10；非红球 = 3 + 2 = 5。",
+      "solutionSteps": [
+        {
+          "id": "m10-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "算出总球数",
+          "beforeExpression": "5 红 + 3 绿 + 2 黄",
+          "operationBadge": "相加",
+          "afterExpression": "共 10 个球",
+          "plainExplanation": "分母是 10。",
+          "ultraBasicNote": "先把全部加起来做分母。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "算出「不是红球」的球数并约分",
+          "beforeExpression": "3 绿 + 2 黄 = 5 个",
+          "operationBadge": "[[5|10]] 约分",
+          "afterExpression": "[[1|2]]",
+          "plainExplanation": "5 ÷ 10 = [[1|2]]，选 A。（也可用 1 - [[5|10]] = [[1|2]]！）",
+          "ultraBasicNote": "概率题最后记得把分数约分到最简。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "确认答案",
+          "beforeExpression": "[[1|2]]",
+          "operationBadge": "完成",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "超简单！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[1|2]]",
+      "dseTakeaway": "遇到「不是 A」的概率，可以直接把其他全加起来，或用 1 - P(A)。"
+    },
+    {
+      "id": "m10-q5",
+      "kind": "dseDrill",
+      "prompt": "同时投掷两枚公正的六面骰子，两点之和等于 7 的概率是多少？",
+      "options": ["[[1|12]]", "[[1|6]]", "[[7|36]]", "[[1|9]]"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "再多写几个组合数数！不只 3 种，(1,6) 和 (6,1) 是两种不同的扔法！",
+        "满分！共有 6×6 = 36 种组合，和等于 7 的有 (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) 共 6 种，[[6|36]] = [[1|6]]！",
+        "分子应该数满足条件的组合数（6 个），不是拿点数 7 直接做分子！",
+        "重新数一次：(1,6), (2,5), (3,4), (4,3), (5,2), (6,1) 一共有 6 个，[[6|36]] = [[1|6]]。"
+      ],
+      "hint1Idea": "两颗骰子总共有 6 × 6 = 36 种情况。列出第一颗骰子出 1, 2, 3, 4, 5, 6 时，第二颗分别要出几才能凑成 7？",
+      "hint2FirstStep": "(1,6), (2,5), (3,4), (4,3), (5,2), (6,1) 一共有 6 种。",
+      "solutionSteps": [
+        {
+          "id": "m10-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "算出两颗骰子总情况数",
+          "beforeExpression": "每颗 6 个面",
+          "operationBadge": "6 × 6",
+          "afterExpression": "共 36 种",
+          "plainExplanation": "第一颗有 6 种，第二颗有 6 种，总共有 36 种可能。",
+          "ultraBasicNote": "把第一颗当红骰子、第二颗当蓝骰子，所以 (1,6) 和 (6,1) 算两种不同的结果！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "列出所有相加等于 7 的配对",
+          "beforeExpression": "第一颗 1→6, 2→5, 3→4, 4→3, 5→2, 6→1",
+          "operationBadge": "数一数",
+          "afterExpression": "共 6 种",
+          "plainExplanation": "刚好 6 种！",
+          "ultraBasicNote": "从 1 到 6 每个数字都有唯一配对凑成 7。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m10-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "算出概率并约分",
+          "beforeExpression": "[[6|36]]",
+          "operationBadge": "上下 ÷ 6",
+          "afterExpression": "[[1|6]]",
+          "plainExplanation": "答案是 [[1|6]]，选 B。",
+          "ultraBasicNote": "记住这招，扔两颗骰子总分母永远是 36！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[1|6]]",
+      "dseTakeaway": "扔两颗骰子分母永远是 36，(a, b) 和 (b, a) 在不同时（a≠b）算两种情况！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "Casio SD 统计模式一键直接算「平均数 Mean」和「标准差 SD」！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "Paper 1/2 遇到要求 5～10 个数字的平均数或标准差 (SD)",
+    "buttonSequence": ["MODE", "2", "10", "M+", "14", "M+", "18", "M+", "SHIFT", "2"],
+    "readingGuide": "按 MODE → 2 进入 SD 模式（先按 SHIFT → CLR → 1 → = 清除旧统计数据！）。接着每输入一个数字就按一次 [M+]（如果某个数出现 3 次可以按 10 [;] 3 [M+]）。输完后按 [SHIFT] + [2]：选 1 (x̄) 是平均数，选 2 (σn) 是 DSE 用的总体标准差！",
+    "warningNote": "① 每次开始新题统计前，一定要先按 SHIFT + CLR + Scl 清空旧数据！② DSE 数学里的标准差看 σn（选项2），不要看 sx！③ 算完按 MODE → 1 退回 COMP！"
+  },
+  "examCheatNotes": [
+    "找中位数和四分位数 Q₁, Q₃ 前，第一件事必须是把数据【从小到大排队】！",
+    "集体加减常数 k：位置指标 (Mean, Median, Mode, Q₁, Q₃) 都加减 k；距离指标 (Range, IQR, SD) 完全不变！",
+    "集体乘以倍数 m：除了不变之外，几乎所有指标（包括 Range, IQR, SD）全部乘以 |m|！",
+    "算平均数和标准差直接用 Casio SD 模式，又快又准！"
+  ]
+}

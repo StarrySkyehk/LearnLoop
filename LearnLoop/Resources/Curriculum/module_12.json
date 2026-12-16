@@ -1,0 +1,484 @@
+{
+  "id": "mod-12",
+  "order": 12,
+  "stage": "pushThree",
+  "title": "求积法与基础三角比（冲 3 必拿分！）",
+  "englishTitle": "Mensuration & Basic Trigonometry",
+  "dsePaperTerms": [
+    "扇形面積 Area of sector",
+    "弧長 Arc length",
+    "總表面面積 Total surface area",
+    "體積 Volume",
+    "畢氏定理 Pythagoras' theorem",
+    "SOH CAH TOA"
+  ],
+  "dseWeight": "Paper 1 必考 6–8分 + Paper 2 必考 6分",
+  "targetMinutes": 25,
+  "iconName": "triangle",
+  "accentColorName": "emerald",
+  "prerequisiteNote": "这一章几乎全靠套公式和按计算器！哪怕几何空间想象力为零，只要认得半径 r、高度 h，以及记住 SOH CAH TOA，就能狂抢大把分数！",
+  "introSummary": "想在 DSE 数学冲上 Level 3，求积法（圆、扇形、圆柱、圆锥体积与表面积）和直角三角形三角比 (sin, cos, tan) 绝对不能放弃！扇形其实就是把整个圆切走几分之几 (θ/360°)；而直角三角形选 sin/cos/tan 只需要认清「哪条边是对边、邻边、斜边」！",
+  "lessons": [
+    {
+      "id": "m12-l1",
+      "title": "第1课：圆与扇形（切披萨理论，1 秒记住所有公式！）",
+      "plainAnalogy": "整个圆周长是 2πr，整个圆面积是 πr²。一个圆心角为 θ 度的扇形，其实就是从整个大披萨里切走「360 分之 θ」的一块！所以扇形弧长 = 整个圆周 × [[θ|360°]]；扇形面积 = 整个圆面积 × [[θ|360°]]！",
+      "coreFormula": "弧长 = 2πr × [[θ|360°]]；   扇形面积 = πr² × [[θ|360°]]；   扇形周界 = 弧长 + 2r",
+      "symbolExplanation": "r 是半径（圆心到边，注意题目有时给的是直径 Diameter，必须先除以 2 变成半径 r！）。π 尽量先保留不要急着乘 3.14，等题目说「以 π 表示」或最后再按计算器 π 键！",
+      "miniDemo": [
+        "半径 r = 6，圆心角 θ = 60°（占整个圆的 [[60|360]] = [[1|6]]）：",
+        "• 弧长 = 2π(6) × [[60|360]] = 12π × [[1|6]] = 2π",
+        "• 扇形面积 = π(6²) × [[60|360]] = 36π × [[1|6]] = 6π",
+        "• 扇形周界 (Perimeter) = 弧长 2π + 两条直半径 (6 + 6) = 2π + 12！"
+      ],
+      "dumbMistakeWarning": "全港最惨丢分点：① 题目给「直径 10 cm」，忘记除以 2 变成 r = 5！② 算「扇形周界」时只算了弧长，忘记加上两条直直切下去的半径 (+ 2r)！"
+    },
+    {
+      "id": "m12-l2",
+      "title": "第2课：圆柱体 & 圆锥体公式（圆锥体积记得乘 [[1|3]]！）",
+      "plainAnalogy": "【直柱体（圆柱/方柱）】体积最简单：底面积 × 高；【尖顶体（圆锥/金字塔）】肚子变尖了，体积刚好只有同底同高柱体的三分之一：[[1|3]] × 底面积 × 高！",
+      "coreFormula": "圆柱体积 = πr²h；   圆锥体积 = [[1|3]]πr²h；   球体体积 = [[4|3]]πr³\n斜高 l = √(r² + h²)；   圆锥曲面面积 = πrl",
+      "symbolExplanation": "圆锥体有两个「高」千万别混：垂直站在中间的高度叫 h；外面斜着滑梯那条边叫斜高 l (slant height)。算体积用 h，算表面积用斜高 l！",
+      "miniDemo": [
+        "半径 r = 3，高 h = 4 的圆锥：",
+        "① 体积 = [[1|3]] × π × 3² × 4 = [[1|3]] × 36π = 12π",
+        "② 斜高 l = √(3² + 4²) = √25 = 5",
+        "③ 总表面面积 = 曲面 πrl + 圆形底面 πr² = π(3)(5) + π(3²) = 15π + 9π = 24π"
+      ],
+      "dumbMistakeWarning": "算「圆锥体积」时 90% 同学会忘乘前面的 [[1|3]]！另外题目如果用「水倒进另一个杯子」或「熔化重铸成球体」，永远记得：【重铸前后体积相等】！"
+    },
+    {
+      "id": "m12-l3",
+      "title": "第3课：直角三角形终极法宝——毕氏定理 + SOH CAH TOA",
+      "plainAnalogy": "遇到直角三角形：\n• 已知两条边求第三条边 → 用毕氏定理 a² + b² = c²（斜边 c 最长，放等号单独一边）！\n• 扯到角度 θ → 喊出魔法口诀【SOH CAH TOA】：站在角 θ 上看，对着你的是【对边 Opp】，挨着你的是【邻边 Adj】，直角对面最长的是【斜边 Hyp】！",
+      "coreFormula": "sin θ = [[Opp|Hyp]] (SOH)；  cos θ = [[Adj|Hyp]] (CAH)；  tan θ = [[Opp|Adj]] (TOA)",
+      "symbolExplanation": "求边长直接用 sin / cos / tan 乘或除；反过来已知两边求角度 θ，计算器上要按 [SHIFT] + [sin/cos/tan]（即 sin⁻¹ / cos⁻¹ / tan⁻¹）！",
+      "miniDemo": [
+        "例子1（毕氏定理）：两条直角边 6 和 8 → 斜边 = √(6² + 8²) = √100 = 10",
+        "例子2（知斜边=10，角=30°，求对边 x）：用 SOH → sin 30° = [[x|10]] → x = 10 × sin 30° = 5",
+        "例子3（知对边=3，邻边=4，求角 θ）：用 TOA → tan θ = [[3|4]] → 按 SHIFT tan (3÷4) = 36.9°"
+      ],
+      "dumbMistakeWarning": "上考场前第一件事检查计算器屏幕最上方是不是显示一个小「D」(Degree 角度模式)！如果显示「R」或「G」，全卷三角函数算出来全错！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m12-ex1",
+      "title": "例题1：扇形面积与周界（注意以 π 表示）",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "一個扇形的半徑為 9 cm，圓心角為 120°。\n(a) 求該扇形的面積，答案以 π 表示。\n(b) 求該扇形的周界，答案以 π 表示。",
+      "questionDecoder": [
+        { "examTerm": "以 π 表示", "plainMeaning": "绝对不要乘 3.14 或按计算器里的 π！把数字算出来，后面直接带着字母 π 即可！" },
+        { "examTerm": "周界 Perimeter", "plainMeaning": "围着图形外圈走一圈：扇形弧长 + 两条直半径 (2r)" }
+      ],
+      "strategyOverview": "先算比例 [[120|360]] = [[1|3]]，分别套入面积和弧长公式，周界记得加回两条半径 9+9=18！",
+      "steps": [
+        {
+          "id": "m12-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：套用扇形面积公式 πr² × (θ/360°)",
+          "beforeExpression": "r = 9，θ = 120°",
+          "operationBadge": "π × 9² × [[120|360]]",
+          "afterExpression": "81π × [[1|3]] = 27π cm²",
+          "plainExplanation": "9² = 81，120/360 = [[1|3]]，81 ÷ 3 = 27，所以面积是 27π cm²。",
+          "ultraBasicNote": "用计算器算数字部分：9² × 120 ÷ 360 = 27，然后自己手写把 π 贴在后面变成 27π！",
+          "pitfallAlert": "题目说「以 π 表示」时千万别按计算器的 π 键变成 84.82！"
+        },
+        {
+          "id": "m12-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问第一步：先算弯曲的弧长",
+          "beforeExpression": "弧长 = 2πr × [[θ|360°]]",
+          "operationBadge": "2π × 9 × [[120|360]]",
+          "afterExpression": "18π × [[1|3]] = 6π cm",
+          "plainExplanation": "算数字部分 2 × 9 × 120 ÷ 360 = 6，弧长等于 6π cm。",
+          "ultraBasicNote": "弧长公式是 2πr（有 2 没有平方），面积公式是 πr²（有平方），别弄混！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "算总周界：弧长 + 两条半径！",
+          "beforeExpression": "弧长 = 6π，半径 r = 9",
+          "operationBadge": "弧长 + r + r",
+          "afterExpression": "6π + 18 cm",
+          "plainExplanation": "围一圈还要走过两条直边 (9 + 9 = 18)，所以周界 = (6π + 18) cm。",
+          "ultraBasicNote": "6π 和 18 不是同类项（一个有 π 一个没 π），绝对不能加在一起变成 24π！",
+          "pitfallAlert": "90% 同学会忘加 + 18，或者错加在一起变成 24π！"
+        }
+      ],
+      "finalAnswer": "(a) 27π cm²；  (b) (6π + 18) cm",
+      "dseMarkingTip": "遇到「以 π 表示」的题目，计算器里只按纯数字部分，自己手写 π，永远不会出现讨厌的小数！"
+    },
+    {
+      "id": "m12-ex2",
+      "title": "例题2：DSE 真题标准（熔化重铸 / 倒水体积相等）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "一個實心金屬圓錐體的底半徑為 6 cm，高為 12 cm。將該圓錐體熔化並重鑄成兩個相同的小球體。求每個小球體的半徑（如有需要，以根式表示）。",
+      "questionDecoder": [
+        { "examTerm": "熔化並重鑄", "plainMeaning": "铁律：重铸前后【总体积完全相等】！圆锥体积 = 2 × 小球体积" },
+        { "examTerm": "求半徑", "plainMeaning": "设小球半径为 r cm，列出方程后两边直接约掉 π！" }
+      ],
+      "strategyOverview": "先算圆锥体积，再列「圆锥体积 = 2 × ([[4|3]]πr³)」，约掉 π 后开立方根求解 r。",
+      "steps": [
+        {
+          "id": "m12-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "计算原本圆锥体的体积",
+          "beforeExpression": "圆锥 r = 6, h = 12",
+          "operationBadge": "V = [[1|3]]πr²h",
+          "afterExpression": "V = [[1|3]]π(6²)(12) = 144π cm³",
+          "plainExplanation": "6² = 36，36 × 12 ÷ 3 = 144，圆锥体积是 144π cm³。",
+          "ultraBasicNote": "记住圆锥体积前面一定要乘 [[1|3]]！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "设小球半径为 r，列出「体积相等」方程",
+          "beforeExpression": "2 个小球体积 = 圆锥体积",
+          "operationBadge": "球体积 = [[4|3]]πr³",
+          "afterExpression": "2 × ([[4|3]]πr³) = 144π",
+          "plainExplanation": "左边是 2 个球的体积，右边是圆锥体积 144π。",
+          "ultraBasicNote": "球体体积是 [[4|3]]πr³，记住是 3 次方 (r³) 不是平方！",
+          "pitfallAlert": "不要漏掉题目说的「两个」小球（× 2）！"
+        },
+        {
+          "id": "m12-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "两边同时划掉 π，求出 r³ 再开立方根",
+          "beforeExpression": "[[8|3]]πr³ = 144π",
+          "operationBadge": "两边 ÷ π，再 ×3 ÷8",
+          "afterExpression": "r³ = 144 × [[3|8]] = 54  →  r = ∛54 ≈ 3.78 cm",
+          "plainExplanation": "两边先消掉 π：[[8|3]]r³ = 144 → r³ = 144 × 3 ÷ 8 = 54 → 按计算器 [SHIFT] + [√] (即 ∛) 算出 r ≈ 3.78 cm（或 3∛2）。",
+          "ultraBasicNote": "记住：求 r³ 时用计算器按立方根 ∛，不是开平方根 √！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "∛54 cm (约 3.78 cm)",
+      "dseMarkingTip": "熔化重铸题目在 Paper 1 经常值 4 分：写对圆锥体积 (M1) + 写对球体积列等式 (M1) + 算出 r³ (M1) + 最终答案 (A1)！"
+    },
+    {
+      "id": "m12-ex3",
+      "title": "例题3：直角三角形三角比求边与求角（SOH CAH TOA）",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "在直角三角形 ABC 中，∠C = 90°，AB = 15 cm，BC = 9 cm。\n(a) 求 AC 的長度。\n(b) 求 ∠B，答案準確至最接近的度。",
+      "questionDecoder": [
+        { "examTerm": "∠C = 90°", "plainMeaning": "画图！直角蹲在 C 点，那么 C 对面的 AB 就是最长那条斜边 (15 cm)！" }
+      ],
+      "strategyOverview": "(a) 已知斜边 AB=15 和一条直角边 BC=9，用毕氏定理做减法求 AC；(b) 站在 ∠B 上看，BC 是邻边、AB 是斜边，用 CAH (cos B)！",
+      "steps": [
+        {
+          "id": "m12-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "做 (a) 问：用毕氏定理求直角边 AC（注意是减法！）",
+          "beforeExpression": "斜边 AB = 15，直角边 BC = 9",
+          "operationBadge": "AC² + 9² = 15²",
+          "afterExpression": "AC = √(15² - 9²) = √(225 - 81) = √144 = 12 cm",
+          "plainExplanation": "因为 15 是斜边（最长的），求较短的直角边要用【斜边² - 另一直角边²】，得 12 cm。",
+          "ultraBasicNote": "3-4-5 放大 3 倍就是 9-12-15！记住求斜边用加法，求直角边用减法！",
+          "pitfallAlert": "90% 同学不管求哪条边都无脑用加法 √(15² + 9²)，结果算出比斜边 15 还长的边！"
+        },
+        {
+          "id": "m12-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "做 (b) 问：站在 ∠B 上认清邻边和斜边",
+          "beforeExpression": "站 ∠B：邻边 BC = 9，斜边 AB = 15",
+          "operationBadge": "CAH：cos B = [[邻边|斜边]]",
+          "afterExpression": "cos B = [[9|15]] = 0.6",
+          "plainExplanation": "挨着 ∠B 旁边的直角边是 BC=9（邻边），最长的斜边是 AB=15，所以套 cos B = 邻边 ÷ 斜边 = [[9|15]]。",
+          "ultraBasicNote": "其实三边都知道了，你用 sin B = [[12|15]] 或 tan B = [[12|9]] 算出来的角度也是完全一样的，用原本题目给的 9 和 15 最安全！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "用计算器按 SHIFT cos 求角度",
+          "beforeExpression": "cos B = 0.6",
+          "operationBadge": "按 [SHIFT] [cos] 0.6 [=]",
+          "afterExpression": "∠B ≈ 53°",
+          "plainExplanation": "计算器显示 53.1301...°，四舍五入至最接近的度就是 53°！",
+          "ultraBasicNote": "如果显示 0.927，说明你忘了把计算器切回「D (Degree)」模式（目前在 R 弧度模式！），快切回 D！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "(a) 12 cm；  (b) 53°",
+      "dseMarkingTip": "求角度时务必先在草稿纸上标出直角位置，确保没有把直角边和斜边认反！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m12-q1",
+      "kind": "guidedStep",
+      "prompt": "一个圆的【直径 (diameter)】是 10 cm，它的面积是多少？（以 π 表示）",
+      "options": ["100π cm²", "25π cm²", "10π cm²", "50π cm²"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "踩坑啦！题目给的是【直径 10】，半径 r 只有一半 = 5 cm！所以面积是 π × 5² = 25π！",
+        "太警觉了！直径 10 → 半径 r = 5 → 面积 = πr² = π(5²) = 25π cm²！",
+        "10π 是这个圆的【周长 (2πr = 10π)】，题目问的是【面积】！",
+        "面积是 π × 5² = 25π，不是 5 × 10 = 50π。"
+      ],
+      "hint1Idea": "看到题目给「直径」，第一件事先除以 2 算出半径 r！",
+      "hint2FirstStep": "r = 10 ÷ 2 = 5 cm → 圆面积 = π × r²。",
+      "solutionSteps": [
+        {
+          "id": "m12-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "先将直径换成半径",
+          "beforeExpression": "直径 = 10 cm",
+          "operationBadge": "÷ 2",
+          "afterExpression": "半径 r = 5 cm",
+          "plainExplanation": "半径等于直径的一半。",
+          "ultraBasicNote": "拿到直径题立刻用笔划掉 10 并在旁边写 r = 5！",
+          "pitfallAlert": "直接用 10 代入 πr² 是全港第一高频粗心错误！"
+        },
+        {
+          "id": "m12-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "代入圆面积公式 πr²",
+          "beforeExpression": "r = 5",
+          "operationBadge": "π × 5²",
+          "afterExpression": "25π cm²",
+          "plainExplanation": "5² = 25，所以面积是 25π cm²，选 B。",
+          "ultraBasicNote": "记住带着 π 不用乘 3.14。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "25π cm²",
+          "operationBadge": "确认",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "棒！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "25π cm²",
+      "dseTakeaway": "看到「直径 (diameter)」，二话不说先除以 2 写下 r = ...！"
+    },
+    {
+      "id": "m12-q2",
+      "kind": "guidedStep",
+      "prompt": "在直角三角形中，如果站在角 θ 看过去，已知【对边 = 5】和【斜边 = 10】，求角 θ 应该用哪一个三角比？",
+      "options": ["sin θ = [[5|10]]", "cos θ = [[5|10]]", "tan θ = [[5|10]]", "sin θ = [[10|5]]"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "满分！口诀 S-O-H：Sin = Opposite (对边) ÷ Hypotenuse (斜边) = [[5|10]]（即 θ = 30°）！",
+        "CAH 的 C (cos) 用的是「邻边 ÷ 斜边」，题目给的是「对边」和「斜边」！",
+        "TOA 的 T (tan) 用的是「对边 ÷ 邻边」，题目给的是「斜边」不是邻边！",
+        "sin θ 的值绝对不能大于 1！对边在分子，斜边（最长）在分母！"
+      ],
+      "hint1Idea": "默念口诀 SOH - CAH - TOA，看看哪一组包含 O (Opposite 对边) 和 H (Hypotenuse 斜边)！",
+      "hint2FirstStep": "S-O-H → sin θ = 对边 ÷ 斜边。",
+      "solutionSteps": [
+        {
+          "id": "m12-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "对照魔法口诀 SOH CAH TOA",
+          "beforeExpression": "已知：对边 (O) = 5，斜边 (H) = 10",
+          "operationBadge": "O 和 H 找 SOH",
+          "afterExpression": "sin θ = [[O|H]] = [[5|10]]",
+          "plainExplanation": "只有 SOH 同时用到 O 和 H。",
+          "ultraBasicNote": "考卷第一页空白处可以先默写下：S=O/H, C=A/H, T=O/A。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "顺便算出 θ",
+          "beforeExpression": "sin θ = 0.5",
+          "operationBadge": "SHIFT sin 0.5",
+          "afterExpression": "θ = 30°",
+          "plainExplanation": "sin 30° = 0.5，选 A。",
+          "ultraBasicNote": "选 A。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "完成",
+          "beforeExpression": "sin θ = [[5|10]]",
+          "operationBadge": "确认",
+          "afterExpression": "选项 A",
+          "plainExplanation": "选 A。",
+          "ultraBasicNote": "记住斜边 H 永远在 sin 和 cos 的分母！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "sin θ = [[5|10]]",
+      "dseTakeaway": "记住 SOH CAH TOA，斜边永远蹲在分母下面！"
+    },
+    {
+      "id": "m12-q3",
+      "kind": "dseDrill",
+      "prompt": "一个圆心角为 72° 的扇形，半径为 10 cm。求该扇形的【弧长 (arc length)】（以 π 表示）。",
+      "options": ["2π cm", "4π cm", "20π cm", "10π cm"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你用成了 πr 而不是 2πr！圆周长公式是 2πr（有 2 倍！）。",
+        "完全正确！弧长 = 2π(10) × [[72|360]] = 20π × [[1|5]] = 4π cm！",
+        "20π 是扇形【面积】(π×10²×[[72|360]])，题目问的是【弧长】！",
+        "再算一次 2 × 10 × 72 ÷ 360 = ?"
+      ],
+      "hint1Idea": "弧长 = 整个圆周长 (2πr) × [[θ|360°]]。",
+      "hint2FirstStep": "2 × π × 10 × [[72|360]] = 20π × [[1|5]]。",
+      "solutionSteps": [
+        {
+          "id": "m12-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "列出扇形弧长公式",
+          "beforeExpression": "r = 10，θ = 72°",
+          "operationBadge": "2πr × [[θ|360°]]",
+          "afterExpression": "2 × π × 10 × [[72|360]]",
+          "plainExplanation": "72 ÷ 360 刚好等于 [[1|5]]。",
+          "ultraBasicNote": "用计算器按数字：2 × 10 × 72 ÷ 360 = 4。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "写回 π 得出答案",
+          "beforeExpression": "4 × π",
+          "operationBadge": "以 π 表示",
+          "afterExpression": "4π cm",
+          "plainExplanation": "答案 4π cm，选 B。",
+          "ultraBasicNote": "周长/弧长是一维长度，公式用 2πr；面积是二维，公式用 πr²。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "4π cm",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "完美！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "4π cm",
+      "dseTakeaway": "分清弧长公式 (2πr × θ/360) 与扇形面积公式 (πr² × θ/360)！"
+    },
+    {
+      "id": "m12-q4",
+      "kind": "dseDrill",
+      "prompt": "一个直立圆锥体 (right circular cone) 的底半径为 3 cm，高为 4 cm。求它的【总表面面积 (total surface area)】（以 π 表示）。",
+      "options": ["12π cm²", "15π cm²", "24π cm²", "21π cm²"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "12π 是它的【体积】([[1|3]]πr²h = 12π)！而且表面积要用斜高 l = 5，不能用高度 4！",
+        "15π 只是侧面的【曲面面积】(πrl = π×3×5 = 15π)，题目问的是【总表面面积】，必须加上底面圆面积 πr² = 9π！",
+        "太棒了！先用毕氏定理算斜高 l = √(3²+4²) = 5；曲面 πrl = 15π，底圆 πr² = 9π，加起来 = 24π cm²！",
+        "斜高 l = √(3²+4²) = 5，曲面 = 3×5π = 15π，底面积 = 3²π = 9π，15 + 9 = 24π。"
+      ],
+      "hint1Idea": "总表面面积 = 侧面曲面 (πrl) + 底部的圆 (πr²)。注意斜高 l 要先用毕氏定理 √(r² + h²) 算出来！",
+      "hint2FirstStep": "l = √(3² + 4²) = 5 → 曲面 3×5π + 底圆 3²π = ?",
+      "solutionSteps": [
+        {
+          "id": "m12-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "用毕氏定理求斜高 l",
+          "beforeExpression": "r = 3, h = 4",
+          "operationBadge": "l = √(r² + h²)",
+          "afterExpression": "l = √(3² + 4²) = √25 = 5 cm",
+          "plainExplanation": "斜高 l = 5 cm。",
+          "ultraBasicNote": "记住 3, 4, 5 是最常见的直角三角形三边组合！",
+          "pitfallAlert": "算曲面面积不能拿垂直高度 h=4 当斜高！"
+        },
+        {
+          "id": "m12-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "算曲面面积 + 底圆面积",
+          "beforeExpression": "曲面 πrl + 底面 πr²",
+          "operationBadge": "π(3)(5) + π(3²)",
+          "afterExpression": "15π + 9π = 24π cm²",
+          "plainExplanation": "总表面面积 = 24π cm²，选 C。",
+          "ultraBasicNote": "如果题目写「无盖纸杯/圆锥形帽子」，就不用加底面 πr²；写「总表面面积 (total)」就必须加底圆！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 C",
+          "beforeExpression": "24π cm²",
+          "operationBadge": "确认",
+          "afterExpression": "选项 C",
+          "plainExplanation": "选 C。",
+          "ultraBasicNote": "完美拿分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "24π cm²",
+      "dseTakeaway": "圆锥曲面用斜高 l，圆锥体积用垂直高 h；「总表面面积」永远别漏了底面圆 πr²！"
+    },
+    {
+      "id": "m12-q5",
+      "kind": "dseDrill",
+      "prompt": "一个梯子斜靠在垂直的墙壁上，梯长 10 m，梯脚离墙角 6 m。求梯子与地面所成的角（准确至最接近的度）。",
+      "options": ["37°", "53°", "31°", "59°"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "37° 是梯子跟【墙壁】所成的角 (90° - 53°)！看清题目问的是与【地面】所成的角！",
+        "满分！画图：梯长 10 m 是斜边，地面距离 6 m 是夹角的【邻边】，所以 cos θ = [[6|10]] = 0.6 → SHIFT cos 0.6 = 53.1° ≈ 53°！",
+        "31° 是误用了 tan θ = [[6|10]] 算出来的！梯长 10 m 是【斜边】，不是墙高（对边）！",
+        "检查三角比：地面 6 m 是邻边，梯子 10 m 是斜边，用的是 cos θ = [[6|10]]！"
+      ],
+      "hint1Idea": "先在草稿纸画一个墙角直角三角形：地面水平线长 6 m，斜着靠上去的梯子长 10 m。角 θ 在地面和梯子之间！",
+      "hint2FirstStep": "对 θ 而言，6 m 是邻边 (Adj)，10 m 是斜边 (Hyp) → 用 CAH：cos θ = [[6|10]]。",
+      "solutionSteps": [
+        {
+          "id": "m12-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "画出直角三角形并标出已知边",
+          "beforeExpression": "斜边(梯子) = 10 m，地面邻边 = 6 m",
+          "operationBadge": "Adj 与 Hyp → 用 cos",
+          "afterExpression": "cos θ = [[6|10]] = 0.6",
+          "plainExplanation": "因为梯子和地面夹住角 θ，所以地面 6 m 是邻边，梯长 10 m 是斜边。",
+          "ultraBasicNote": "斜靠着的梯子永远是三角形里最长的斜边！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "计算器按 SHIFT cos 0.6",
+          "beforeExpression": "cos θ = 0.6",
+          "operationBadge": "[SHIFT] [cos] 0.6 [=]",
+          "afterExpression": "θ ≈ 53.13° ≈ 53°",
+          "plainExplanation": "四舍五入至最接近的度是 53°，选 B。",
+          "ultraBasicNote": "确保计算器屏幕顶上有「D」字！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m12-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "选 B",
+          "beforeExpression": "53°",
+          "operationBadge": "完成",
+          "afterExpression": "选项 B",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "画图一秒搞定应用题！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "53°",
+      "dseTakeaway": "做三角应用题第一件事：花 5 秒画个直角三角形把数字标上去，再套 SOH CAH TOA！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "三角函数前必检查「D」模式 + π 键与立方根键位置",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "进考场开考前必做检查！防止整卷三角函数全错",
+    "buttonSequence": ["SHIFT", "cos", "(", "6", "÷", "1", "0", ")", "="],
+    "readingGuide": "抬头看计算器屏幕最上方小小的一行字母：必须有【D】(Deg)。如果是 R 或 G，立刻按 MODE 多次直到出现 Deg/Rad/Gra，按 1 选 Deg！求角度 θ 永远要按 [SHIFT] + [sin/cos/tan]！",
+    "warningNote": "如果忘记按 SHIFT，直接按 cos(0.6) 会算成 0.9999... 而不是 53.13°！"
+  },
+  "examCheatNotes": [
+    "看到「直径」先除以 2 变半径 r！",
+    "扇形周界 = 弧长 + 2r；圆锥体积 = [[1|3]]πr²h（别忘了 [[1|3]]！）。",
+    "计算器屏幕顶端必须显示 D，求角度要按 SHIFT + sin/cos/tan！"
+  ]
+}

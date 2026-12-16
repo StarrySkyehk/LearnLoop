@@ -1,0 +1,478 @@
+{
+  "id": "mod-01",
+  "order": 1,
+  "stage": "secureTwo",
+  "title": "指数定律（Paper 1 第1题 必拿3分）",
+  "englishTitle": "Laws of Indices",
+  "dsePaperTerms": ["化簡 Simplify", "以正指數表示 Express with positive indices"],
+  "dseWeight": "Paper 1 第1题必考 3分 + Paper 2 必考 2分",
+  "targetMinutes": 20,
+  "iconName": "function",
+  "accentColorName": "blue",
+  "prerequisiteNote": "只要会整数加减法和乘法表（1位数乘1位数），这一章 100% 是 DSE 考场送分题！",
+  "introSummary": "每年 HKDSE 数学 Paper 1 打开第一页第一题就是「化简指数并写成正指数」，连续十几年几乎从不缺席。只要死守「乘变加、除变减、括号乘进去、负指数翻过楼」这 4 条铁律，开考 1 分钟就能稳拿 3 分！",
+  "lessons": [
+    {
+      "id": "m1-l1",
+      "title": "第1课：底数相同，乘变加、除变减、括号外相乘",
+      "plainAnalogy": "把底数 a 想成「同一种积木」，右上角小数字是指数（有几个积木）。两堆一样积木拼一起（相乘），个数当然【相加】；上面约掉下面（相除），个数【相减】；外面再套括号乘几次方，就把指数【相乘】！",
+      "coreFormula": "aᵐ × aⁿ = aᵐ⁺ⁿ；  [[aᵐ|aⁿ]] = aᵐ⁻ⁿ；  (aᵐ)ⁿ = aᵐⁿ",
+      "symbolExplanation": "a 是底数（必须相同才能合并，比如都是 x 或都是 y）；m 和 n 是右上角的小指数。",
+      "miniDemo": [
+        "同底相乘：x³ × x⁴ = x³⁺⁴ = x⁷（3个x乘4个x，一共7个x）",
+        "同底相除：[[y⁹|y²]] = y⁹⁻² = y⁷（上面9个约掉下面2个，剩7个）",
+        "括号外面有指数：(x³)⁴ = x³ˣ⁴ = x¹²（不要加成 x⁷！）",
+        "括号里有多个字母：(2x³y²)² = 2² × (x³)² × (y²)² = 4x⁶y⁴（前面的数字2也要平方！）"
+      ],
+      "dumbMistakeWarning": "把 (2x³)² 写成 2x⁶ 是全场最常见丢分原因！记住：括号里的普通数字 2（相当于 2¹）也要乘外面的平方，2² = 4，不是 2！"
+    },
+    {
+      "id": "m1-l2",
+      "title": "第2课：负指数「电梯翻楼定律」与零指数",
+      "plainAnalogy": "右上角带着负号（比如 x⁻³），意思不是结果变负数，而是这个字母「蹲错了楼层」！只要把它从楼上（分子）搬去楼下（分母），或者从楼下搬去楼上，负号就会瞬间消失变成正指数！",
+      "coreFormula": "a⁰ = 1 (a ≠ 0)；  a⁻ⁿ = [[1|aⁿ]]；  [[1|a⁻ⁿ]] = aⁿ",
+      "symbolExplanation": "任何非零数（哪怕是 999 或 (-5)）的 0 次方都等于 1。负指数只代表「倒数/换楼层」，不代表数字小于 0。",
+      "miniDemo": [
+        "楼上搬楼下：x⁻³ = [[1|x³]]（负号消失！）",
+        "楼下搬楼上：[[1|y⁻⁴]] = y⁴（负号消失！）",
+        "带数字的混搭：[[3x⁻²|y⁻⁵]] = [[3y⁵|x²]]（3 的指数是 +1 留在楼上，x⁻² 下楼，y⁻⁵ 上楼）",
+        "零次方陷阱：5x⁰ = 5 × 1 = 5（0次方只管它前面的 x，管不到 5！）"
+      ],
+      "dumbMistakeWarning": "看到 x⁻² 千万不能写成 -x²！负指数管的是「上下楼层（分数倒数）」，跟整个数前面加负号完全没有关系！"
+    },
+    {
+      "id": "m1-l3",
+      "title": "第3课：DSE Paper 1 标准三步通关法（一步一分）",
+      "plainAnalogy": "在考场做指数题就像洗衣服：① 先把外面的括号全部拆开；② 让带负指数的字母换楼层（或直接同底相减）；③ 同底数合并，检查最后没有负指数留下！",
+      "coreFormula": "拆括号 (ab)ⁿ = aⁿbⁿ  →  同底数上减下 ([[aᵐ|aⁿ]] = aᵐ⁻ⁿ)  →  负指数全翻走",
+      "symbolExplanation": "Paper 1 一定会写明「并以正指数表示答案」(express your answer with positive indices)，意思是最终答案绝对不能出现负号在右上角。",
+      "miniDemo": [
+        "例子：化简 [[(x²y⁻¹)³|x⁴]]",
+        "① 拆括号：[[x⁶y⁻³|x⁴]]（把 3 乘进括号里每一个指数）",
+        "② 上下同底合并：x⁶⁻⁴ × y⁻³ = x²y⁻³",
+        "③ 把负指数 y⁻³ 搬下楼：[[x²|y³]]"
+      ],
+      "dumbMistakeWarning": "如果遇到 (x³y)⁻² 这种括号外面是负指数，先稳稳把 -2 乘进去变成 x⁻⁶y⁻²，不要急着一边翻楼一边心算乘法，最容易符号搞反！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m1-ex1",
+      "title": "例题1：基础括号与同底相除",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "化簡 [[(a³b)²|a⁴]]，並以正指數表示答案。",
+      "questionDecoder": [
+        { "examTerm": "化簡 Simplify", "plainMeaning": "把括号拆开，相同的字母合并成一个" },
+        { "examTerm": "以正指數表示", "plainMeaning": "最后答案所有字母右上角的小数字都必须是正数" }
+      ],
+      "strategyOverview": "先乘开分子的括号，再把分子的 a 和分母的 a 相减合并。",
+      "steps": [
+        {
+          "id": "m1-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆开分子上的括号 (a³b)²",
+          "beforeExpression": "[[(a³b)²|a⁴]]",
+          "operationBadge": "括号外指数 2 乘进每一项",
+          "afterExpression": "[[a⁶b²|a⁴]]",
+          "plainExplanation": "a³ 的 3 乘以 2 变成 a⁶；没有写指数的 b 其实是 b¹，1 乘以 2 变成 b²。",
+          "ultraBasicNote": "只要字母右上角没写数字，就自动当它是 1 次方（b = b¹）。括号外面的 2 是乘法，所以 3×2=6，千万别加成 3+2=5！",
+          "pitfallAlert": "常见错误：把 (a³b)² 写成 a⁵b² 或忘记给 b 也平方写成 a⁶b。"
+        },
+        {
+          "id": "m1-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "同底数相除，指数「上面减下面」",
+          "beforeExpression": "[[a⁶b²|a⁴]]",
+          "operationBadge": "a⁶⁻⁴",
+          "afterExpression": "a²b²",
+          "plainExplanation": "分子有 a⁶，分母有 a⁴，指数相减：6 - 4 = 2，剩下 a²。b² 没有人跟它消，直接照抄。",
+          "ultraBasicNote": "你可以想象上面有 6 个 a 相乘，下面有 4 个 a 相乘，上下抵消 4 个，上面还剩 2 个 a。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "检查是否全部为正指数",
+          "beforeExpression": "a²b²",
+          "operationBadge": "指数 2 和 2 都是正数",
+          "afterExpression": "a²b²",
+          "plainExplanation": "没有负指数留下，大功告成！",
+          "ultraBasicNote": "DSE 阅卷给分点：拆括号正确拿 1 分，同底相减正确拿 1 分，最终化简全对拿 1 分，一共 3 分！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "a²b²",
+      "dseMarkingTip": "Paper 1 第 1 题通常共 3 分：拆括号 (M1) + 指数相减或翻楼 (M1) + 全对正指数答案 (A1)。"
+    },
+    {
+      "id": "m1-ex2",
+      "title": "例题2：真题标准难度（含负指数）",
+      "difficultyTag": "🛡️ 稳2真题级",
+      "dseStylePrompt": "化簡 [[(x²y⁻³)⁴|x⁵y⁻²]]，並以正指數表示答案。",
+      "questionDecoder": [
+        { "examTerm": "y⁻³", "plainMeaning": "y 的 -3 次方，计算时当普通负数 -3 来乘和减即可" }
+      ],
+      "strategyOverview": "先拆分子括号；接着分子指数减去分母指数（小心减负数变成加）；最后把负指数搬去分母。",
+      "steps": [
+        {
+          "id": "m1-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "先把括号外面的 4 乘进去",
+          "beforeExpression": "[[(x²y⁻³)⁴|x⁵y⁻²]]",
+          "operationBadge": "2×4=8；(-3)×4=-12",
+          "afterExpression": "[[x⁸y⁻¹²|x⁵y⁻²]]",
+          "plainExplanation": "x 的指数 2×4 = 8；y 的指数 (-3)×4 = -12。分母先原封不动照抄。",
+          "ultraBasicNote": "(-3) × 4：一负一正相乘，异号得负，三四十二，所以是 -12。",
+          "pitfallAlert": "先别急着把 y⁻¹² 搬去分母，把分母先抄好一步步算最不容易漏项！"
+        },
+        {
+          "id": "m1-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "分子指数 − 分母指数（极小心双负号！）",
+          "beforeExpression": "[[x⁸y⁻¹²|x⁵y⁻²]]",
+          "operationBadge": "x⁸⁻⁵；y⁻¹²⁻⁽⁻²⁾",
+          "afterExpression": "x³y⁻¹⁰",
+          "plainExplanation": "x 的指数：8 - 5 = 3。y 的指数：(-12) - (-2) = -12 + 2 = -10。",
+          "ultraBasicNote": "为什么是 -12 + 2？因为公式是「上面减下面」，下面本身是 -2，减去负 2（-(-2)）负负得正变成 +2！欠 12 块还 2 块，还欠 10 块（-10）。",
+          "pitfallAlert": "90% 同学这里会把 (-12) - (-2) 算成 -14！用计算器按 (-12) - (-2) 确认只要 2 秒！"
+        },
+        {
+          "id": "m1-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "把负指数搬去分母，变成正指数",
+          "beforeExpression": "x³y⁻¹⁰",
+          "operationBadge": "y⁻¹⁰ 下楼变 [[1|y¹⁰]]",
+          "afterExpression": "[[x³|y¹⁰]]",
+          "plainExplanation": "x³ 的指数 +3 是正的，留在分子；y⁻¹⁰ 带着负指数，下楼去分母并去掉负号，变成 y¹⁰。",
+          "ultraBasicNote": "记住：只搬走带着负指数的 y⁻¹⁰，x³ 乖乖待在分子不动！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[x³|y¹⁰]]",
+      "dseMarkingTip": "遇到带负数的指数相减，一定要把过程写出来，哪怕算错一小步也能保住前面的步骤分 (M1)。"
+    },
+    {
+      "id": "m1-ex3",
+      "title": "例题3：外括号带负指数 & 前面有系数",
+      "difficultyTag": "🚀 冲3进阶",
+      "dseStylePrompt": "化簡 [[(2m⁻¹n²)⁻²|m³n⁻⁵]]，並以正指數表示答案。",
+      "questionDecoder": [
+        { "examTerm": "2m⁻¹n²", "plainMeaning": "括号里其实有 3 样东西：数字 2¹、m⁻¹、n²，外面的 -2 次方要乘到这 3 样里的每一个！" }
+      ],
+      "strategyOverview": "先把 -2 乘进括号内的数字和所有字母（包括 2 变成 2⁻²），再用电梯法则把负指数搬到对的楼层，最后合并同类项。",
+      "steps": [
+        {
+          "id": "m1-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "把外面的 -2 次方分配给数字 2、m⁻¹ 和 n²",
+          "beforeExpression": "[[(2m⁻¹n²)⁻²|m³n⁻⁵]]",
+          "operationBadge": "2¹ˣ⁽⁻²⁾；m⁽⁻¹⁾ˣ⁽⁻²⁾；n²ˣ⁽⁻²⁾",
+          "afterExpression": "[[2⁻² m² n⁻⁴|m³ n⁻⁵]]",
+          "plainExplanation": "数字 2 的指数是 1，1×(-2) = -2（得 2⁻²）；m 的指数 (-1)×(-2) = +2（负负得正！）；n 的指数 2×(-2) = -4。",
+          "ultraBasicNote": "千万别把 2⁻² 算成 -4！2⁻² 意思是 2 的 -2 次方，等一下搬去分母变成 [[1|2²]] = [[1|4]]！",
+          "pitfallAlert": "第一陷阱：把 2⁻² 直接写成了 -4！"
+        },
+        {
+          "id": "m1-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "先全部换成正指数（电梯法则：负指数换楼层）",
+          "beforeExpression": "[[2⁻² m² n⁻⁴|m³ n⁻⁵]]",
+          "operationBadge": "2⁻², n⁻⁴ 下楼；n⁻⁵ 上楼",
+          "afterExpression": "[[m² n⁵|2² m³ n⁴]]",
+          "plainExplanation": "把带负号的指数统统换楼层：楼上的 2⁻² 和 n⁻⁴ 搬去楼下变成 2² 和 n⁴；楼下的 n⁻⁵ 搬去楼上变成 n⁵。正指数 m² 和 m³ 留原位不动。",
+          "ultraBasicNote": "这个方法叫「先搬楼再抵消」，完全不用做负数减法（再也不怕 -4 - (-5) 算错），零基础强烈推荐！",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "算出 2²=4，并上下抵消相同的字母",
+          "beforeExpression": "[[m² n⁵|2² m³ n⁴]]",
+          "operationBadge": "n⁵⁻⁴ = n¹；m 上2个下3个消完剩1个在下面",
+          "afterExpression": "[[n|4m]]",
+          "plainExplanation": "分母 2² = 4；n 上面 5 个、下面 4 个，抵消后上面剩 1 个 n；m 上面 2 个、下面 3 个，抵消后下面剩 1 个 m。",
+          "ultraBasicNote": "m¹ 和 n¹ 在最终答案里习惯把 1 省去，直接写成 n 和 m。看哪里多就留在哪里，彻底告别负号错误！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[n|4m]]",
+      "dseMarkingTip": "「先搬楼消负号，再看分子分母谁多就留谁」是最不容易算错负数的神技！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m1-q1",
+      "kind": "guidedStep",
+      "prompt": "计算 (3x⁴)² 的第一步，以下哪个结果是正确的？",
+      "options": ["3x⁶", "3x⁸", "9x⁶", "9x⁸"],
+      "correctIndex": 3,
+      "wrongOptionDiagnoses": [
+        "你踩了两个坑：数字 3 忘记平方了（3²=9），而且指数应该是相乘（4×2=8）而不是相加！",
+        "数字 3 也坐在括号里面，所以 3 也要平方变成 3² = 9，不能只把 x⁴ 平方！",
+        "3² = 9 算对了！但括号外面再平方时，指数要相乘（4×2=8），不是相加（4+2=6）。",
+        "太稳了！3² = 9，(x⁴)² = x⁴ˣ² = x⁸，答案就是 9x⁸！"
+      ],
+      "hint1Idea": "括号外面的平方就像下雨，括号里的数字 3 和 x⁴ 都要淋到雨！",
+      "hint2FirstStep": "拆成两件事分别做：3² = ? 以及 (x⁴)² = x⁴ˣ² = ?",
+      "solutionSteps": [
+        {
+          "id": "m1-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "数字 3 也要平方",
+          "beforeExpression": "(3x⁴)²",
+          "operationBadge": "3² × (x⁴)²",
+          "afterExpression": "9 × (x⁴)²",
+          "plainExplanation": "3 的平方是 3 × 3 = 9。",
+          "ultraBasicNote": "3 相当于 3¹，外面的 2 乘进去变成 3² = 9。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "指数相乘：4 × 2 = 8",
+          "beforeExpression": "9 × (x⁴)²",
+          "operationBadge": "4 × 2 = 8",
+          "afterExpression": "9x⁸",
+          "plainExplanation": "(x⁴)² 表示 x⁴ × x⁴ = x⁸。",
+          "ultraBasicNote": "记住：两层指数隔着括号时用【乘法】，只有 x⁴ × x² 才是用加法。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "合并检查",
+          "beforeExpression": "9x⁸",
+          "operationBadge": "完成",
+          "afterExpression": "9x⁸",
+          "plainExplanation": "选 D (9x⁸)。",
+          "ultraBasicNote": "可以把 x = 2 代入原式检验：(3 × 2⁴)² = 48² = 2304，而 9 × 2⁸ = 9 × 256 = 2304，完全一致！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "9x⁸",
+      "dseTakeaway": "括号里的系数（数字）永远要一起乘方！"
+    },
+    {
+      "id": "m1-q2",
+      "kind": "guidedStep",
+      "prompt": "把 [[5x⁻³|y⁻²]] 写成全正指数，应该变成什么？",
+      "options": ["[[-5y²|x³]]", "[[5y²|x³]]", "[[y²|5x³]]", "[[5|x³y²]]"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "负指数只是「换楼层」，不会让整个分数变成负数（前面不能多出一个负号 -）！",
+        "满分！5 的指数是 +1 留楼上；x⁻³ 去楼下变 x³；y⁻² 上楼变 y²。",
+        "5 的右上角没有负号（5 = 5¹），它没有犯罪，不需要被踢下楼！",
+        "y⁻² 本来就在楼下，带着负指数要搬去楼上变成 y²，不是继续留在楼下。"
+      ],
+      "hint1Idea": "挨个检查 5、x⁻³、y⁻² 这 3 个家伙：谁的右上角有负号，谁就换楼层；没有负号的待在原地！",
+      "hint2FirstStep": "5 不动留在分子；x⁻³ 从分子搬去分母；y⁻² 从分母搬去分子。",
+      "solutionSteps": [
+        {
+          "id": "m1-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "找出谁的右上角带着负号",
+          "beforeExpression": "[[5x⁻³|y⁻²]]",
+          "operationBadge": "5¹(正)，x⁻³(负)，y⁻²(负)",
+          "afterExpression": "只有 x⁻³ 和 y⁻² 要换楼层",
+          "plainExplanation": "数字 5 没有负指数，待在分子不动。",
+          "ultraBasicNote": "看右上角，不要自己脑补负号。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "x⁻³ 下楼，y⁻² 上楼",
+          "beforeExpression": "[[5x⁻³|y⁻²]]",
+          "operationBadge": "跨过分数线，负号消失",
+          "afterExpression": "[[5y²|x³]]",
+          "plainExplanation": "x⁻³ 移到分母变 x³；y⁻² 移到分子变 y²。",
+          "ultraBasicNote": "电梯法则：只要换了楼层，右上角的负号立刻消掉。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "最终确认",
+          "beforeExpression": "[[5y²|x³]]",
+          "operationBadge": "全正指数",
+          "afterExpression": "[[5y²|x³]]",
+          "plainExplanation": "选 B。",
+          "ultraBasicNote": "简单又稳妥。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[5y²|x³]]",
+      "dseTakeaway": "负指数只搬自己那个字母，前面的普通正整数系数千万别跟着搬！"
+    },
+    {
+      "id": "m1-q3",
+      "kind": "dseDrill",
+      "prompt": "化簡（Simplify）：[[(x³y⁻²)²|x⁴y]]，並以正指數表示答案。",
+      "options": ["[[x²|y⁵]]", "[[x²|y³]]", "[[x|y⁵]]", "x²y⁵"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "完全正确！拆括号得 [[x⁶y⁻⁴|x⁴y¹]]，x⁶⁻⁴ = x²，y⁻⁴搬下楼和 y¹ 合并变成 y⁵ 在分母！",
+        "分子 y⁻⁴ 搬下楼变成 y⁴，跟楼下原本的 y¹ 相乘要相加（4+1=5），而不是相减（4-1=3）！",
+        "分子的 x⁶ 减去分母的 x⁴ 是 6-4 = 2（x²），不是 x¹。",
+        "y 的最终指数是 -4 - 1 = -5，因为带着负号，所以 y⁵ 必须留在分母，不能放分子！"
+      ],
+      "hint1Idea": "先把分子括号拆开，再让负指数的 y 下楼，最后分别合并 x 和 y。",
+      "hint2FirstStep": "第一步：分子 (x³y⁻²)² = x³ˣ² y⁽⁻²⁾ˣ² = x⁶y⁻⁴。",
+      "solutionSteps": [
+        {
+          "id": "m1-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆开分子括号",
+          "beforeExpression": "[[(x³y⁻²)²|x⁴y]]",
+          "operationBadge": "3×2=6；(-2)×2=-4",
+          "afterExpression": "[[x⁶y⁻⁴|x⁴y¹]]",
+          "plainExplanation": "注意分母孤单的 y 其实是 y¹。",
+          "ultraBasicNote": "写出 y¹ 可以提醒自己下面已经有一个 y 了。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 y⁻⁴ 搬去分母变成 y⁴",
+          "beforeExpression": "[[x⁶y⁻⁴|x⁴y¹]]",
+          "operationBadge": "y⁻⁴ 下楼变 y⁴",
+          "afterExpression": "[[x⁶|x⁴ y⁴ y¹]]",
+          "plainExplanation": "分母现在有 y⁴ 和 y¹ 相乘。",
+          "ultraBasicNote": "下楼之后同在分母，两者是相乘关系，所以指数相加：4+1=5。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "合并 x 和 y",
+          "beforeExpression": "[[x⁶|x⁴ y⁴ y¹]]",
+          "operationBadge": "x⁶⁻⁴=x²；y⁴⁺¹=y⁵",
+          "afterExpression": "[[x²|y⁵]]",
+          "plainExplanation": "上面 x 多 2 个，下面 y 一共 5 个，答案 [[x²|y⁵]]。",
+          "ultraBasicNote": "这题就是典型 DSE Paper 1 第一题，3 分全拿！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[x²|y⁵]]",
+      "dseTakeaway": "分母单独写一个字母 y 时，心里要立刻给它补上指数 1 (y¹)。"
+    },
+    {
+      "id": "m1-q4",
+      "kind": "dseDrill",
+      "prompt": "化簡（Simplify）：[[m⁻⁴n⁵|(m⁻¹n²)³]]，並以正指數表示答案。",
+      "options": ["[[1|mn]]", "[[n|m]]", "[[m|n]]", "[[1|m⁷n]]"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太强了！分母拆开是 m⁻³n⁶；m⁻⁴ 和 m⁻³ 换楼后变成 m³ 在上、m⁴ 在下，抵消剩 m 在下；n⁵ 和 n⁶ 抵消剩 n 在下，答案 [[1|mn]]！",
+        "分子 n⁵ 和分母 n⁶ 抵消时，下面有 6 个比上面 5 个多，所以剩的 n 应该留在分母，不能留在分子！",
+        "你把上下楼层搞反了！m 和 n 都是分母比分子多，所以都要留在分母，分子只剩 1。",
+        "注意负号！(-1)×3 = -3，因为本来在分母，m⁻⁴ ÷ m⁻³ = m⁻⁴⁻⁽⁻³⁾ = m⁻¹，不是 m⁻⁷！"
+      ],
+      "hint1Idea": "先拆开分母括号，然后强烈推荐用「电梯法则」先把所有带负指数的 m 搬对楼层，完全避开负数减法！",
+      "hint2FirstStep": "第一步：分母 (m⁻¹n²)³ = m⁻³n⁶，变成 [[m⁻⁴n⁵|m⁻³n⁶]]。",
+      "solutionSteps": [
+        {
+          "id": "m1-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆开分母的括号",
+          "beforeExpression": "[[m⁻⁴n⁵|(m⁻¹n²)³]]",
+          "operationBadge": "(-1)×3=-3；2×3=6",
+          "afterExpression": "[[m⁻⁴n⁵|m⁻³n⁶]]",
+          "plainExplanation": "分母变成 m⁻³n⁶。",
+          "ultraBasicNote": "括号外面是 3，里面指数都乘 3。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "电梯法则：所有负指数交换楼层",
+          "beforeExpression": "[[m⁻⁴n⁵|m⁻³n⁶]]",
+          "operationBadge": "m⁻⁴ 下楼；m⁻³ 上楼",
+          "afterExpression": "[[m³n⁵|m⁴n⁶]]",
+          "plainExplanation": "瞬间把所有负指数全部消光！",
+          "ultraBasicNote": "这一步让你直接做小学减法，绝对不可能算错负负得正。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "上下抵消，谁多留谁",
+          "beforeExpression": "[[m³n⁵|m⁴n⁶]]",
+          "operationBadge": "m: 下4比上3多1；n: 下6比上5多1",
+          "afterExpression": "[[1|mn]]",
+          "plainExplanation": "分子全部消光了不能写 0（约分后都是 1），所以分子填 1，分母剩 mn。",
+          "ultraBasicNote": "约分约光了永远剩下 1，绝对不是 0！（例如 [[5|5]] = 1，不是 0）。",
+          "pitfallAlert": "分子约光时一定要写 1，不能把分数线直接删掉！"
+        }
+      ],
+      "finalAnswer": "[[1|mn]]",
+      "dseTakeaway": "分子所有字母都约光时，分子一定要补写 1！"
+    },
+    {
+      "id": "m1-q5",
+      "kind": "dseDrill",
+      "prompt": "【DSE Paper 2 MC 必考题】计算 4¹⁰ × 25⁹ 的结果是多少？（提示：凑成 10）",
+      "options": ["4 × 10¹⁸", "100¹⁹", "2 × 10¹⁸", "4 × 10⁹"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太聪明了！4 = 2² 所以 4¹⁰ = (2²)¹⁰ = 2²⁰；25⁹ = (5²)⁹ = 5¹⁸；拆成 2² × 2¹⁸ × 5¹⁸ = 4 × (2×5)¹⁸ = 4 × 10¹⁸！",
+        "底数不同（4 和 25）不能直接把指数 10+9 相加！",
+        "你把 4¹⁰ 写成 2²⁰ 后，留下的应该是 2² = 4，而不是 2¹ = 2！",
+        "25 是 5²，所以 25⁹ = 5¹⁸，不是 5⁹。"
+      ],
+      "hint1Idea": "Paper 2 这种大指数计算器按不出来（会溢出），做法是把 4 变成 2²，25 变成 5²，然后凑 2×5 = 10！",
+      "hint2FirstStep": "第一步：4¹⁰ = (2²)¹⁰ = 2²⁰；25⁹ = (5²)⁹ = 5¹⁸。",
+      "solutionSteps": [
+        {
+          "id": "m1-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "把 4 和 25 拆成 2 和 5 的平方",
+          "beforeExpression": "4¹⁰ × 25⁹",
+          "operationBadge": "4=2²；25=5²",
+          "afterExpression": "(2²)¹⁰ × (5²)⁹ = 2²⁰ × 5¹⁸",
+          "plainExplanation": "2×10=20，2×9=18。",
+          "ultraBasicNote": "看到 4 和 25（或者 8 和 125），立刻条件反射凑 2×5=10。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "把 2²⁰ 拆出 2¹⁸ 去跟 5¹⁸ 配对",
+          "beforeExpression": "2²⁰ × 5¹⁸",
+          "operationBadge": "2²⁰ = 2² × 2¹⁸",
+          "afterExpression": "2² × (2¹⁸ × 5¹⁸)",
+          "plainExplanation": "因为 5 有 18 个，所以我们从 20 个 2 里借 18 个来配对，多出 2² = 4。",
+          "ultraBasicNote": "指数 20 = 2 + 18，所以 2²⁰ = 2² × 2¹⁸。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m1-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "利用 aⁿbⁿ = (ab)ⁿ 合并成 10",
+          "beforeExpression": "4 × (2 × 5)¹⁸",
+          "operationBadge": "2×5=10",
+          "afterExpression": "4 × 10¹⁸",
+          "plainExplanation": "结果就是 4 × 10¹⁸，选 A！",
+          "ultraBasicNote": "这种题是 Paper 2 必考变体，也可以尝试把指数缩水（例如算 4² × 25¹ = 400）对比选项规律！",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "4 × 10¹⁸",
+      "dseTakeaway": "Paper 2 遇到超大指数按不出计算器时，把底数拆成 2 和 5 配成 10，或用小数字找规律！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "用计算器 10 秒验算任何指数化简题！",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "考试做完化简后，怕正负号算错？随便代入数字验算！",
+    "buttonSequence": ["2", "SHIFT", "STO", "A", "3", "SHIFT", "STO", "B"],
+    "readingGuide": "令 x = 2、y = 3（不要用 0 和 1，因为 1 的几次方都是 1 会骗人！），把原题式子和你化简后的答案分别按进计算器，只要两个小数完全一样，这道 3 分题就 100% 拿稳了！",
+    "warningNote": "千万不要代入 x = 0 或 x = 1 去验算，因为 1³ 和 1⁵ 都是 1，会让你误以为算对了！"
+  },
+  "examCheatNotes": [
+    "Paper 1 第 1 题连续多年考指数化简，先把括号乘进去，再消负指数。",
+    "任何数（除 0）的 0 次方 = 1，但 3x⁰ = 3 × 1 = 3。",
+    "负指数只代表「分子分母换位置」，跟正负号无关！",
+    "写完一定代 x=2, y=3 进计算器复查原题与答案是否相等。"
+  ]
+}

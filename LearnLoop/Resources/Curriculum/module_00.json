@@ -1,0 +1,512 @@
+{
+  "id": "mod-00",
+  "order": 0,
+  "stage": "zeroBase",
+  "title": "零基础急救包：正负数、去括号、分数与移项",
+  "englishTitle": "Basic Arithmetic & Algebra Rescue",
+  "dsePaperTerms": ["簡化 Simplify", "解方程 Solve", "有向數 Directed Numbers"],
+  "dseWeight": "地基必修（决定后面12章能不能听懂）",
+  "targetMinutes": 25,
+  "iconName": "plusminus",
+  "accentColorName": "amber",
+  "prerequisiteNote": "不需要任何数学基础！哪怕小学四则运算都忘光了，看完这 4 节就能看懂后面所有题目。",
+  "introSummary": "90% 的同学数学考不好，不是因为高中题难，而是卡在「负负得正」「去括号忘记变号」「移项搞错方向」。这一章把这 4 个救命基本功拆成最慢动作彻底讲透。",
+  "lessons": [
+    {
+      "id": "m0-l1",
+      "title": "第1课：正负数加减 vs 乘除（绝对不能混！）",
+      "plainAnalogy": "【加减法】想成「钱包里的钱」：+5 是钱包多了 5 块，-8 是欠人家 8 块；【乘除法】才套「负负得正」口诀！千万别把 -3 + (-5) 算成 +8，欠 3 块再欠 5 块是欠 8 块（-8）！",
+      "coreFormula": "加减看欠钱还是赚钱；乘除看口诀：同号得正(+)，异号得负(-)",
+      "symbolExplanation": "+ 号代表「有钱/前进」，- 号代表「欠钱/后退」；乘除号 × ÷ 两边同时出现两个负号才会变成正号。",
+      "miniDemo": [
+        "加减法例子：-3 - 5 = -8（欠3块又欠5块，总共欠8块）",
+        "加减法例子：-3 + 7 = +4（欠3块还7块，还剩4块）",
+        "双负号紧挨着：5 - (-2) = 5 + 2 = 7（减掉一笔欠债 = 多了钱）",
+        "乘除法例子：(-3) × (-2) = +6（两个负号相乘 → 负负得正）",
+        "乘除法例子：(-12) ÷ 3 = -4（一负一正相除 → 异号得负）"
+      ],
+      "dumbMistakeWarning": "全港最常踩的坑：看到 -2 - 3 就顺口念「负负得正」写成 +5！记住：中间没有乘号也没有除号，绝对不能用负负得正！"
+    },
+    {
+      "id": "m0-l2",
+      "title": "第2课：拆括号与“负号大魔王”分配律",
+      "plainAnalogy": "括号就像一个「塑料袋」，袋子外面那个数要挨个跟袋子里的每一个成员握手（相乘）。如果袋子外面是个「负号 -」，它就像把袋子里每个人的正负号全部翻转！",
+      "coreFormula": "a(b + c) = ab + ac；  -(b - c) = -b + c",
+      "symbolExplanation": "a 是袋子外面的数；b 和 c 是袋子里面的两项；注意括号里的第二项也要乘到，不能只乘第一项！",
+      "miniDemo": [
+        "例子1：3(x + 2) = 3×x + 3×2 = 3x + 6（3 要同时乘 x 和 2）",
+        "例子2：-2(x - 4) = (-2)×x + (-2)×(-4) = -2x + 8（负二乘负四得正八！）",
+        "例子3：-(3a - 5b) = -3a + 5b（括号前只有负号，相当于乘以 -1）"
+      ],
+      "dumbMistakeWarning": "拆 2(x + 5) 时，千万别只乘第一项写成 2x + 5！袋子里有几个人，外面的数就要握手几次！"
+    },
+    {
+      "id": "m0-l3",
+      "title": "第3课：分数加减通分 & 乘除（切比萨法则）",
+      "plainAnalogy": "【加减分数】就像拼不同切法的比萨，必须先切成同样大小（分母一样，通分）才能把块数相加；【乘分数】最爽，直接上面乘上面、下面乘下面；【除分数】把后面的分数倒转过来变成乘法！",
+      "coreFormula": "[[a|b]] × [[c|d]] = [[ac|bd]]；  [[a|b]] ÷ [[c|d]] = [[a|b]] × [[d|c]]",
+      "symbolExplanation": "横线上面叫分子（切了几块），横线下面叫分母（一共切成几份）。分母绝对不能为 0。",
+      "miniDemo": [
+        "通分加法：[[1|2]] + [[1|3]] = [[3|6]] + [[2|6]] = [[5|6]]（都变成 6 份）",
+        "分数乘法：[[2|3]] × [[4|5]] = [[2×4|3×5]] = [[8|15]]",
+        "分数除法：[[2|3]] ÷ [[4|5]] = [[2|3]] × [[5|4]] = [[10|12]] = [[5|6]]"
+      ],
+      "dumbMistakeWarning": "做加法 [[1|2]] + [[1|3]] 时，千万不能上下直接相加写成 [[2|5]]！只有乘法才能上下直接相乘！"
+    },
+    {
+      "id": "m0-l4",
+      "title": "第4课：移项过桥变身法（解方程万能钥匙）",
+      "plainAnalogy": "等号 `=` 是一条河上的独木桥。任何数字或字母只要跨过桥去对面，身上的加减法就会变身（+ 变 -，- 变 +）；如果是「粘在 x 旁边的倍数」，则要用除法把它踢到对面分母去！",
+      "coreFormula": "x + a = b  ⇒  x = b - a；   kx = b  ⇒  x = [[b|k]]",
+      "symbolExplanation": "k 是 x 前面的系数（倍数）；「过桥」就是从等号左边搬到右边，或者右边搬到左边。",
+      "miniDemo": [
+        "例子1：x - 4 = 9  →  把 -4 搬过桥变 +4  →  x = 9 + 4 = 13",
+        "例子2：3x = 12  →  3 乘着 x，踢到右边分母做除法  →  x = [[12|3]] = 4",
+        "例子3：-2x = 10  →  除以 -2（注意不是除以 +2！）  →  x = [[10|-2]] = -5"
+      ],
+      "dumbMistakeWarning": "遇到 -2x = 10，很多人把 -2 移过去变成 x = 10 + 2！记住：-2 和 x 中间是隐藏的乘号（-2 × x），拆散乘法只能用除法（10 ÷ (-2)），而且除过去时 -2 本身的负号要保留！"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "m0-ex1",
+      "title": "例题1：正负数与去括号混合运算",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "化简（Simplify）：5 - 2(3x - 4) + x",
+      "questionDecoder": [
+        { "examTerm": "化簡 Simplify", "plainMeaning": "把括号拆开，把带 x 的合并在一起，纯数字合并在一起" },
+        { "examTerm": "-2(3x - 4)", "plainMeaning": "括号外面是 -2，要连带负号一起乘进括号里的每一项" }
+      ],
+      "strategyOverview": "先用分配律拆掉括号，再把「有 x 的家族」和「纯数字家族」分别合并。",
+      "steps": [
+        {
+          "id": "m0-ex1-s1",
+          "stepNumber": 1,
+          "actionTitle": "先拆括号：把 -2 乘进 (3x - 4) 里的每一项",
+          "beforeExpression": "5 - 2(3x - 4) + x",
+          "operationBadge": "拆括号：(-2)×3x 和 (-2)×(-4)",
+          "afterExpression": "5 - 6x + 8 + x",
+          "plainExplanation": "先不要管最前面的 5，先把 -2(3x - 4) 拆开：(-2) × 3x = -6x，(-2) × (-4) = +8。",
+          "ultraBasicNote": "千万不要先算 5 - 2 = 3！小学先乘除后加减规则在这里一样有效：2 粘在括号上面（代表乘法），必须先把乘法做完才能和前面的 5 加减。",
+          "pitfallAlert": "90% 零基础会写成 5 - 6x - 8（忘记 (-2)×(-4) 是正数）或先算 5-2=3！"
+        },
+        {
+          "id": "m0-ex1-s2",
+          "stepNumber": 2,
+          "actionTitle": "把同类项排排坐（数字放一起，x 放一起）",
+          "beforeExpression": "5 - 6x + 8 + x",
+          "operationBadge": "带好各自前面的符号搬位置",
+          "afterExpression": "(5 + 8) + (-6x + 1x)",
+          "plainExplanation": "纯数字有 +5 和 +8；带 x 的有 -6x 和 +x（单个 x 就是 +1x）。搬位置时记得把数字前面的符号一起带走！",
+          "ultraBasicNote": "看到孤零零的 +x，心里自动帮它补一个 1，变成 +1x，这样就不会算错 -6 + 1。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-ex1-s3",
+          "stepNumber": 3,
+          "actionTitle": "分别算出最后结果",
+          "beforeExpression": "(5 + 8) + (-6x + 1x)",
+          "operationBadge": "5+8=13；-6+1=-5",
+          "afterExpression": "13 - 5x（或写 -5x + 13）",
+          "plainExplanation": "数字部分 5 + 8 = 13；x 部分 -6 + 1 = -5，合起来就是 -5x + 13（或 13 - 5x）。",
+          "ultraBasicNote": "如果卡在 -6 + 1，想成：欠别人 6 块钱，还了 1 块钱，还欠 5 块钱（-5）。另外 13 和 -5x 不是同类项（一个没 x 一个有 x），不能再合并成 8x！",
+          "pitfallAlert": "不要把 13 - 5x 合并成 8x！数字和字母不能直接加减。"
+        }
+      ],
+      "finalAnswer": "-5x + 13（或 13 - 5x）",
+      "dseMarkingTip": "虽然 DSE 不单独考这题，但它是 Paper 1 第 2 题（主项变换）和第 4 题（不等式）的必经第一步，错一个负号后面全题扣分。"
+    },
+    {
+      "id": "m0-ex2",
+      "title": "例题2：带括号的一元一次方程（过桥移项）",
+      "difficultyTag": "🍼 超级入门",
+      "dseStylePrompt": "解方程（Solve）：3(x - 2) = x + 4",
+      "questionDecoder": [
+        { "examTerm": "解方程 Solve", "plainMeaning": "想办法算出 x 到底等于几" }
+      ],
+      "strategyOverview": "口诀：一拆括号 → 二分家（x去左，数字去右）→ 三合并 → 四除过去。",
+      "steps": [
+        {
+          "id": "m0-ex2-s1",
+          "stepNumber": 1,
+          "actionTitle": "拆开左边的括号",
+          "beforeExpression": "3(x - 2) = x + 4",
+          "operationBadge": "3×x 和 3×(-2)",
+          "afterExpression": "3x - 6 = x + 4",
+          "plainExplanation": "把 3 分别乘以括号里的 x 和 -2：3×x = 3x，3×(-2) = -6。",
+          "ultraBasicNote": "3 × (-2)：一正一负相乘，异号得负，所以是 -6。不要漏乘 -2 而写成 3x - 2。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-ex2-s2",
+          "stepNumber": 2,
+          "actionTitle": "移项分家（带 x 去左边，纯数字去右边）",
+          "beforeExpression": "3x - 6 = x + 4",
+          "operationBadge": "+x 过桥变 -x；-6 过桥变 +6",
+          "afterExpression": "3x - x = 4 + 6",
+          "plainExplanation": "把右边的 +x 搬到左边变成 -x；把左边的 -6 搬到右边变成 +6。",
+          "ultraBasicNote": "记住：原本留在自己家不动的（3x 和 +4）符号完全不变；只有跨过等号“桥”搬家的才需要变符号。",
+          "pitfallAlert": "搬 -6 过去时最容易忘记改成 +6！"
+        },
+        {
+          "id": "m0-ex2-s3",
+          "stepNumber": 3,
+          "actionTitle": "两边各自合并计算",
+          "beforeExpression": "3x - x = 4 + 6",
+          "operationBadge": "3-1=2；4+6=10",
+          "afterExpression": "2x = 10",
+          "plainExplanation": "3 个 x 减掉 1 个 x 剩下 2x；4 加 6 等于 10。",
+          "ultraBasicNote": "3x - x 不是等于 3（不能把 x 消光！），而是 3 个 x 减掉 1 个 x，等于 2 个 x。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-ex2-s4",
+          "stepNumber": 4,
+          "actionTitle": "两边同时除以 2，得出 x",
+          "beforeExpression": "2x = 10",
+          "operationBadge": "两边 ÷ 2",
+          "afterExpression": "x = [[10|2]] = 5",
+          "plainExplanation": "把粘在 x 前面的 2 除到右边去，10 ÷ 2 = 5。代入原式验算：左边 3(5-2)=9，右边 5+4=9，完全正确！",
+          "ultraBasicNote": "2x 意思是 2 × x，把乘法消掉的唯一办法就是除法（÷2）。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = 5",
+      "dseMarkingTip": "做完方程一定要随手把 x=5 代回原式心算 5 秒钟，确认左右相等再跳下一题。"
+    },
+    {
+      "id": "m0-ex3",
+      "title": "例题3：消灭分母（分式方程急救）",
+      "difficultyTag": "🛡️ 稳2热身",
+      "dseStylePrompt": "解方程（Solve）：[[x + 1|2]] + [[x|3]] = 5",
+      "questionDecoder": [
+        { "examTerm": "[[x+1|2]]", "plainMeaning": "整个 x+1 都在分子上面，外面其实隐形包着一对括号 (x+1)" }
+      ],
+      "strategyOverview": "看到分母就头晕？只要把方程「每一项」同时乘以分母的最小公倍数（这里是 2×3=6），分母就会瞬间全部消失！",
+      "steps": [
+        {
+          "id": "m0-ex3-s1",
+          "stepNumber": 1,
+          "actionTitle": "找分母 2 和 3 的公倍数（2×3 = 6），整条方程所有项乘 6",
+          "beforeExpression": "[[x + 1|2]] + [[x|3]] = 5",
+          "operationBadge": "左1、左2、右边的 5 全都 × 6",
+          "afterExpression": "6 × [[x + 1|2]] + 6 × [[x|3]] = 6 × 5",
+          "plainExplanation": "天平两边每一项都乘以 6！右边孤单的 5 也必须乘以 6！",
+          "ultraBasicNote": "为什么乘以 6？因为 6 既能被 2 整除（6÷2=3），又能被 3 整除（6÷3=2），一次就能把两个分母全约光！",
+          "pitfallAlert": "99% 初学者会忘记把等号右边的 5 一起乘 6！"
+        },
+        {
+          "id": "m0-ex3-s2",
+          "stepNumber": 2,
+          "actionTitle": "先约分，去掉分母（记得给分子加括号！）",
+          "beforeExpression": "6 × [[x + 1|2]] + 6 × [[x|3]] = 30",
+          "operationBadge": "6÷2=3；6÷3=2",
+          "afterExpression": "3(x + 1) + 2x = 30",
+          "plainExplanation": "第一个分数 6÷2=3，剩下 3 乘以整个分子 (x+1)；第二个分数 6÷3=2，剩下 2 乘以 x；右边是 30。",
+          "ultraBasicNote": "一定要把 x + 1 放进括号里写成 3(x + 1)，否则写成 3x + 1 就会少乘了那个 +1！",
+          "pitfallAlert": "千万不能漏掉括号而写成 3x + 1！"
+        },
+        {
+          "id": "m0-ex3-s3",
+          "stepNumber": 3,
+          "actionTitle": "拆括号并合并同类项",
+          "beforeExpression": "3(x + 1) + 2x = 30",
+          "operationBadge": "3x + 3 + 2x = 30",
+          "afterExpression": "5x + 3 = 30",
+          "plainExplanation": "拆括号得到 3x + 3，再把 3x 和 +2x 合并成 5x。",
+          "ultraBasicNote": "3x + 2x = (3+2)x = 5x。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-ex3-s4",
+          "stepNumber": 4,
+          "actionTitle": "移项后除以 5",
+          "beforeExpression": "5x + 3 = 30",
+          "operationBadge": "+3 过桥变 -3；再 ÷5",
+          "afterExpression": "5x = 27  →  x = [[27|5]]（或 5.4）",
+          "plainExplanation": "30 - 3 = 27，然后两边除以 5 得到 [[27|5]]（即 5.4）。",
+          "ultraBasicNote": "DSE 数学题答案可以是假分数 [[27|5]] 也可以是小数 5.4，用假分数最安全，不需要写成带分数。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = [[27|5]]（或 5.4）",
+      "dseMarkingTip": "记住「全式乘以最小公倍数去分母」，这招在主项变换、联立方程、不等式里到处都要用！"
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "m0-q1",
+      "kind": "guidedStep",
+      "prompt": "计算：-4 - 6 + 3 = ?",
+      "options": ["-7", "13", "-13", "7"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太棒了！欠 4 块再欠 6 块是欠 10 块 (-10)，还了 3 块还欠 7 块 (-7)。",
+        "你把 -4 - 6 用成「负负得正」变成 +10 再 +3 了！加减法没有负负得正，只有乘除才有。",
+        "你算出了 -4 - 6 = -10，但最后是 +3（还钱），应该是 -10 + 3 = -7，而不是 -10 - 3。",
+        "欠 10 块还 3 块，欠的比还的多，结果应该还是负数 (-7) 才对。"
+      ],
+      "hint1Idea": "把正负号想成存钱和欠钱，按顺序从左算到右，千万别用「负负得正」。",
+      "hint2FirstStep": "第一步先算前面两个：-4 - 6 = 欠 4 块又欠 6 块 = -10。",
+      "solutionSteps": [
+        {
+          "id": "m0-q1-s1",
+          "stepNumber": 1,
+          "actionTitle": "先算前两项 -4 - 6",
+          "beforeExpression": "-4 - 6 + 3",
+          "operationBadge": "欠4块再欠6块",
+          "afterExpression": "-10 + 3",
+          "plainExplanation": "-4 - 6 = -10。",
+          "ultraBasicNote": "没有乘号就没有负负得正，两笔欠债加起来更欠了，所以是 -10。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q1-s2",
+          "stepNumber": 2,
+          "actionTitle": "再算 -10 + 3",
+          "beforeExpression": "-10 + 3",
+          "operationBadge": "欠10块还3块",
+          "afterExpression": "-7",
+          "plainExplanation": "还了 3 块之后还欠 7 块，结果是 -7。",
+          "ultraBasicNote": "异号相加减：大数减掉小数（10 - 3 = 7），符号跟着绝对值较大的那个数（-10），所以是 -7。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q1-s3",
+          "stepNumber": 3,
+          "actionTitle": "用计算器确认",
+          "beforeExpression": "按 [(-)] [4] [-] [6] [+] [3] [=]",
+          "operationBadge": "核对",
+          "afterExpression": "-7",
+          "plainExplanation": "计算器屏幕显示 -7，选 A。",
+          "ultraBasicNote": "记得开头的负号按 [(-)] 键。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "-7",
+      "dseTakeaway": "加减法看钱包盈亏，乘除法才看「负负得正」。"
+    },
+    {
+      "id": "m0-q2",
+      "kind": "guidedStep",
+      "prompt": "拆开括号化简：8 - 3(2x - 1) 的正确结果是？",
+      "options": ["10x - 5", "11 - 6x", "5 - 6x", "11 + 6x"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你先算了 8 - 3 = 5 再去乘括号！记住先乘除后加减，3 粘在括号上，不能先被 8 减掉。",
+        "完全正确！(-3)×2x = -6x，(-3)×(-1) = +3，再把 8 + 3 = 11，得到 11 - 6x。",
+        "最后一步 (-3)×(-1) 算错了！负三乘以负一是正三 (+3)，不是 -3，所以 8 + 3 = 11，不是 8 - 3 = 5。",
+        "第一项 (-3) × 2x 是一负一正相乘，应该得负 (-6x)，不是 +6x。"
+      ],
+      "hint1Idea": "先不要碰前面的 8！先把 -3 连同负号一起乘进括号里的每一项。",
+      "hint2FirstStep": "第一步：8 + (-3)×2x + (-3)×(-1) = 8 - 6x + 3。",
+      "solutionSteps": [
+        {
+          "id": "m0-q2-s1",
+          "stepNumber": 1,
+          "actionTitle": "把 -3 分配乘进括号",
+          "beforeExpression": "8 - 3(2x - 1)",
+          "operationBadge": "(-3)×2x = -6x；(-3)×(-1) = +3",
+          "afterExpression": "8 - 6x + 3",
+          "plainExplanation": "乘法先做：-3 乘以 2x 得 -6x，-3 乘以 -1 得 +3。",
+          "ultraBasicNote": "因为括号和 -3 中间是乘法，这里才可以用「负负得正」：(-3)×(-1) = +3。",
+          "pitfallAlert": "绝对不能先算 8 - 3 = 5！"
+        },
+        {
+          "id": "m0-q2-s2",
+          "stepNumber": 2,
+          "actionTitle": "合并数字 8 和 +3",
+          "beforeExpression": "8 - 6x + 3",
+          "operationBadge": "8 + 3 = 11",
+          "afterExpression": "11 - 6x",
+          "plainExplanation": "数字 8 + 3 = 11，-6x 照抄，得到 11 - 6x。",
+          "ultraBasicNote": "也可以写成 -6x + 11，意思完全相同。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q2-s3",
+          "stepNumber": 3,
+          "actionTitle": "检查能不能继续合并",
+          "beforeExpression": "11 - 6x",
+          "operationBadge": "非同类项",
+          "afterExpression": "11 - 6x",
+          "plainExplanation": "11 没有 x，-6x 有 x，不能再合并了，选 B。",
+          "ultraBasicNote": "就像 11 块钱和 6 个苹果不能相减成 5 个苹果。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "11 - 6x",
+      "dseTakeaway": "拆括号先看外面带不带负号，千万别先算前面的加减！"
+    },
+    {
+      "id": "m0-q3",
+      "kind": "dseDrill",
+      "prompt": "解方程（Solve）：4x - 7 = x + 8",
+      "options": ["x = 1", "x = 3", "x = 5", "x = [[1|3]]"],
+      "correctIndex": 2,
+      "wrongOptionDiagnoses": [
+        "把 -7 搬到右边时忘记变号啦！你算成了 8 - 7 = 1，但 -7 过桥应该变成 +7，所以右边是 8 + 7 = 15。",
+        "左边合并 x 时加成了 4x + x = 5x（应该是 4x - x = 3x）！",
+        "满分！移项得到 4x - x = 8 + 7 → 3x = 15 → x = 5。",
+        "两边移项都没有变号，导致算成 5x = 1，再检查一下“过桥变身”规则！"
+      ],
+      "hint1Idea": "把带 x 的全搬到等号左边，纯数字全搬到等号右边，跨过等号的项要变正负号。",
+      "hint2FirstStep": "第一步：4x - x = 8 + 7。",
+      "solutionSteps": [
+        {
+          "id": "m0-q3-s1",
+          "stepNumber": 1,
+          "actionTitle": "移项分家",
+          "beforeExpression": "4x - 7 = x + 8",
+          "operationBadge": "+x 过桥变 -x；-7 过桥变 +7",
+          "afterExpression": "4x - x = 8 + 7",
+          "plainExplanation": "右边的 x 搬到左边变 -x，左边的 -7 搬到右边变 +7。",
+          "ultraBasicNote": "留在原位的 4x 和 8 符号保持不动。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q3-s2",
+          "stepNumber": 2,
+          "actionTitle": "合并同类项",
+          "beforeExpression": "4x - x = 8 + 7",
+          "operationBadge": "4-1=3；8+7=15",
+          "afterExpression": "3x = 15",
+          "plainExplanation": "左边是 3x，右边是 15。",
+          "ultraBasicNote": "4 个 x 减去 1 个 x 等于 3 个 x。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q3-s3",
+          "stepNumber": 3,
+          "actionTitle": "除以 3 求解并验算",
+          "beforeExpression": "3x = 15",
+          "operationBadge": "两边 ÷ 3",
+          "afterExpression": "x = 5",
+          "plainExplanation": "x = 15 ÷ 3 = 5。验算：4(5)-7 = 13，5+8 = 13，正确！",
+          "ultraBasicNote": "养成 5 秒验算习惯，白送的分数绝不丢。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = 5",
+      "dseTakeaway": "移项只改跨过等号那一项的符号，不跨桥的不改。"
+    },
+    {
+      "id": "m0-q4",
+      "kind": "dseDrill",
+      "prompt": "解方程（Solve）：-3x + 5 = 17",
+      "options": ["x = -4", "x = 4", "x = -[[22|3]]", "x = 15"],
+      "correctIndex": 0,
+      "wrongOptionDiagnoses": [
+        "太棒了！-3x = 12，然后 12 ÷ (-3) = -4，正负号完全没被坑到！",
+        "最后一步除以 -3 时丢了负号！正数 12 除以负数 -3，异号得负，答案是 -4 不是 +4。",
+        "把 +5 搬到右边时忘记变减号，算成了 17 + 5 = 22，应该是 17 - 5 = 12。",
+        "把 -3 当成加减法移到右边变成了 12 + 3 = 15！记住 -3 和 x 中间是乘法，要除以 (-3)。"
+      ],
+      "hint1Idea": "先把 +5 移到右边，再把粘在 x 前面的 -3 整个带负号除过去。",
+      "hint2FirstStep": "第一步：-3x = 17 - 5 = 12。",
+      "solutionSteps": [
+        {
+          "id": "m0-q4-s1",
+          "stepNumber": 1,
+          "actionTitle": "把 +5 移到右边",
+          "beforeExpression": "-3x + 5 = 17",
+          "operationBadge": "+5 过桥变 -5",
+          "afterExpression": "-3x = 17 - 5 = 12",
+          "plainExplanation": "先把常数 +5 移到右边，变成 17 - 5 = 12。",
+          "ultraBasicNote": "此时左边剩下 -3x，注意它前面的负号跟着 3 一起留着。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q4-s2",
+          "stepNumber": 2,
+          "actionTitle": "两边同时除以 -3",
+          "beforeExpression": "-3x = 12",
+          "operationBadge": "两边 ÷ (-3)",
+          "afterExpression": "x = [[12|-3]] = -4",
+          "plainExplanation": "把乘法中的 -3 除到右边分母，正 12 除以负 3，异号得负，等于 -4。",
+          "ultraBasicNote": "注意：除以 -3 时，负号保留在 3 上面，不会变成除以 +3！",
+          "pitfallAlert": "常见错误：把 -3x = 12 变成 x = 12 + 3！"
+        },
+        {
+          "id": "m0-q4-s3",
+          "stepNumber": 3,
+          "actionTitle": "代回原方程验算",
+          "beforeExpression": "-3(-4) + 5",
+          "operationBadge": "(-3)×(-4)=12",
+          "afterExpression": "12 + 5 = 17",
+          "plainExplanation": "左边等于 17，与右边完全一致！",
+          "ultraBasicNote": "负负得正：(-3)×(-4) = +12。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "x = -4",
+      "dseTakeaway": "系数如果是负数（例如 -3x），除过去时负号原封不动带去分母。"
+    },
+    {
+      "id": "m0-q5",
+      "kind": "dseDrill",
+      "prompt": "计算分数：[[2|3]] ÷ [[4|9]] = ?",
+      "options": ["[[8|27]]", "[[3|2]]", "[[2|3]]", "[[6|12]]"],
+      "correctIndex": 1,
+      "wrongOptionDiagnoses": [
+        "你直接拿 [[2|3]] 去乘 [[4|9]] 了！题目中间是除号 ÷，必须把后面的 [[4|9]] 倒转成 [[9|4]] 再乘。",
+        "完全正确！[[2|3]] × [[9|4]] = [[18|12]]，上下同时除以 6 约分得 [[3|2]]！",
+        "约分时出错啦，再把 [[2|3]] × [[9|4]] 上下分别乘出来看看：上面 2×9=18，下面 3×4=12，18÷12 不是 [[2|3]]。",
+        "除号不能上下直接相加或乱约，必须「除变乘，后面分数上下颠倒」。"
+      ],
+      "hint1Idea": "记住口诀：分数除法 → 除号变乘号，后面那个分数上下颠倒！",
+      "hint2FirstStep": "第一步：把 [[2|3]] ÷ [[4|9]] 改写成 [[2|3]] × [[9|4]]。",
+      "solutionSteps": [
+        {
+          "id": "m0-q5-s1",
+          "stepNumber": 1,
+          "actionTitle": "除号变乘号，后面的分数倒转",
+          "beforeExpression": "[[2|3]] ÷ [[4|9]]",
+          "operationBadge": "前面不动，后面上下颠倒",
+          "afterExpression": "[[2|3]] × [[9|4]]",
+          "plainExplanation": "前面的 [[2|3]] 保持不动，÷ 变成 ×，后面的 [[4|9]] 倒转成 [[9|4]]。",
+          "ultraBasicNote": "千万不要把前面的 [[2|3]] 也一起倒转！永远只倒转除号后面那个分数。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q5-s2",
+          "stepNumber": 2,
+          "actionTitle": "分子乘分子，分母乘分母",
+          "beforeExpression": "[[2|3]] × [[9|4]]",
+          "operationBadge": "2×9=18；3×4=12",
+          "afterExpression": "[[18|12]]",
+          "plainExplanation": "乘出来是 [[18|12]]。",
+          "ultraBasicNote": "也可以在乘之前先交叉约分（2和4约成1和2，3和9约成1和3），结果一样。",
+          "pitfallAlert": null
+        },
+        {
+          "id": "m0-q5-s3",
+          "stepNumber": 3,
+          "actionTitle": "化简成最简分数",
+          "beforeExpression": "[[18|12]]",
+          "operationBadge": "上下同除以 6",
+          "afterExpression": "[[3|2]]",
+          "plainExplanation": "18÷6 = 3，12÷6 = 2，最简分数是 [[3|2]]。",
+          "ultraBasicNote": "在 Casio 计算器上直接按分数键 `a b/c` 也能直接算出最简分数 `1⌋1⌋2`（再按 `SHIFT` + `a b/c` 变假分数 `3⌋2`）。",
+          "pitfallAlert": null
+        }
+      ],
+      "finalAnswer": "[[3|2]]",
+      "dseTakeaway": "分数除法口诀：前不动、除变乘、后倒转！"
+    }
+  ],
+  "calculatorTip": {
+    "title": "Casio 计算器防错：负号键 vs 减号键 & 分数键",
+    "modelName": "Casio fx-50FH II / fx-3650P II",
+    "scenario": "输入负数（如 (-3)²）和分数（如 [[2|3]]）时，不按错键的方法",
+    "buttonSequence": ["(", "(-)", "3", ")", "x²", "="],
+    "readingGuide": "计算 (-3)² 时按上面 6 个键，屏幕一定会输出正数 9；如果不加括号直接按 -3 x²，计算器会算成 -(3²)=-9！分数输入使用 [a b/c] 键，出现 a⌋b⌋c 表示带分数，按 [SHIFT] + [a b/c] 就能变成假分数 d/c。",
+    "warningNote": "遇到负号开头或括号里的负数时，尽量用括号旁边的 [(-)] 键，特别是做乘方 x² 时一定要整个负数加括号！"
+  },
+  "examCheatNotes": [
+    "加减法没有「负负得正」，只有乘除法和括号紧挨着两个负号（如 -(-3)）才有负负得正！",
+    "括号外面有数字或负号时，要给括号里每一项都乘到，不能只乘第一项。",
+    "跨过等号的移项：+ 变 -，- 变 +；粘在 x 旁边的倍数用除法踢去对面分母。",
+    "所有解方程题目，做完用 5 秒钟代回原式验算左边是否等于右边，错题率直降 80%。"
+  ]
+}
