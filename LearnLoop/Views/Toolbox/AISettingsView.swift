@@ -9,6 +9,7 @@ struct AISettingsView: View {
     @State private var apiKey: String = ""
     @State private var modelName: String = ""
     @State private var extraInstruction: String = ""
+    @State private var enableStreaming: Bool = true
     @State private var showAPIKey: Bool = false
 
     @State private var isTesting: Bool = false
@@ -98,10 +99,19 @@ struct AISettingsView: View {
             } header: {
                 Text("第 2 步：填写 Key 与模型")
             } footer: {
-                Text("你的 API Key 只会保存在你自己的 iPhone 本地钥匙串中，直接请求你设置的接口地址，不经过任何第三方服务器。")
+                Text("你的 API Key 只会保存在你自己的 iPhone 本地钥匙串中，直接请求你设置的接口地址。若需使用「拍照/上传题目图片」，请选择支持识图 (Vision) 的模型（如 gpt-4o-mini / gpt-4o / gemini-2.5-flash）。")
             }
 
-            Section("第 3 步：个性化补习风格（可选）") {
+            Section("第 3 步：显示与补习偏好（可选）") {
+                Toggle(isOn: $enableStreaming) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("打字机流式输出")
+                        Text("边生成边显示文字，阅读等待感更低（推荐开启）")
+                            .font(.caption2)
+                            .foregroundColor(.secondary)
+                    }
+                }
+
                 TextField("例如：请多用粤语习惯词汇 / 我经常搞错负号", text: $extraInstruction, axis: .vertical)
                     .lineLimit(2...4)
             }
@@ -175,6 +185,7 @@ struct AISettingsView: View {
             baseURL = cfg.baseURL
             modelName = cfg.modelName
             extraInstruction = cfg.extraInstruction
+            enableStreaming = cfg.enableStreaming
             apiKey = aiService.apiKey
         }
     }
@@ -185,7 +196,8 @@ struct AISettingsView: View {
             baseURL: baseURL.trimmingCharacters(in: .whitespacesAndNewlines),
             modelName: modelName.trimmingCharacters(in: .whitespacesAndNewlines),
             temperature: 0.3,
-            extraInstruction: extraInstruction.trimmingCharacters(in: .whitespacesAndNewlines)
+            extraInstruction: extraInstruction.trimmingCharacters(in: .whitespacesAndNewlines),
+            enableStreaming: enableStreaming
         )
         aiService.saveConfiguration(config: updated, newAPIKey: apiKey)
         withAnimation {
