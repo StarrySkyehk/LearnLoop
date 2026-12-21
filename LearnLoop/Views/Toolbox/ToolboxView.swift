@@ -15,8 +15,8 @@ struct ToolboxView: View {
                         showGeneralAITutor = true
                     } label: {
                         toolRow(
-                            title: "AI 数学家教（自由问任何不会的题）",
-                            subtitle: "遇到课外题或软件里没听懂的步骤，随时发给 AI 用大白话慢动作拆解",
+                            title: "AI 数学家教（拍照识图 · 自由追问）",
+                            subtitle: "支持拍照/上传题目截图、打字机流式讲解、自动转换公式，对话自动保存",
                             icon: "sparkles",
                             color: AppTheme.indigo
                         )

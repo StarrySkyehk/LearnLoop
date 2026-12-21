@@ -1,4 +1,5 @@
 import XCTest
+import UIKit
 @testable import LearnLoop
 
 final class LearnLoopTests: XCTestCase {
@@ -178,6 +179,197 @@ final class LearnLoopTests: XCTestCase {
             context: .general
         )
         XCTAssertTrue(reply.contains("平方变成4"))
+    }
+
+    func testAIMathTextFormatterConvertsLaTeXAndPreservesPrices() {
+        let quadratic = AIMathTextFormatter.format(#"$$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$"#)
+        XCTAssertFalse(quadratic.contains("\\frac"))
+        XCTAssertFalse(quadratic.contains("\\pm"))
+        XCTAssertFalse(quadratic.contains("\\sqrt"))
+        XCTAssertFalse(quadratic.contains("$$"))
+        XCTAssertTrue(quadratic.contains("[[-b ± √(b² - 4ac)|2a]]"))
+
+        let inline = AIMathTextFormatter.format(#"所以 \(\frac{3}{4} \times 8 = 6\)，而且 $x^2 \geq 0$"#)
+        XCTAssertTrue(inline.contains("[[3|4]]"))
+        XCTAssertTrue(inline.contains("×"))
+        XCTAssertTrue(inline.contains("x²"))
+        XCTAssertTrue(inline.contains("≥"))
+        XCTAssertFalse(inline.contains("\\("))
+        XCTAssertFalse(inline.contains("\\)"))
+
+        let prices = AIMathTextFormatter.format("标价 $420，打折后售价 $294，节省 $126。")
+        XCTAssertTrue(prices.contains("$420"))
+        XCTAssertTrue(prices.contains("$294"))
+        XCTAssertTrue(prices.contains("$126"))
+
+        let aligned = AIMathTextFormatter.format(#"\begin{aligned} 2x + 3 &= 11 \\ x &= 4 \end{aligned}"#)
+        XCTAssertFalse(aligned.contains("\\begin"))
+        XCTAssertTrue(aligned.contains("2x + 3 = 11"))
+        XCTAssertTrue(aligned.contains("x = 4"))
+
+        let nested = AIMathTextFormatter.format(#"\frac{\frac{1}{2}}{x}"#)
+        XCTAssertFalse(nested.contains("\\frac"))
+        XCTAssertTrue(nested.contains("[[1/2|x]]"))
+
+        let textWrapped = AIMathTextFormatter.format(#"\frac{\text{盈利}}{\text{成本}} \times 100\%"#)
+        XCTAssertTrue(textWrapped.contains("[[盈利|成本]]"))
+        XCTAssertTrue(textWrapped.contains("× 100%"))
+
+        // Streaming partial LaTeX must never crash
+        let partial = AIMathTextFormatter.format(#"下一步：\frac{2x"#)
+        XCTAssertFalse(partial.isEmpty)
+    }
+
+    func testAITutorSessionPersistenceAndSSEParser() {
+        let suiteName = "com.starryskyehk.learnloop.aisession.\(UUID().uuidString)"
+        guard let defaults = UserDefaults(suiteName: suiteName) else {
+            XCTFail("Failed to create isolated UserDefaults")
+            return
+        }
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        let tempDir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("LearnLoopMediaTest-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: tempDir) }
+
+        let keyStorage = InMemoryAPIKeyStorage()
+        let service = AITutorService(userDefaults: defaults, keyStorage: keyStorage, mediaDirectory: tempDir)
+
+        let ctx = AITutorContext(
+            title: "例题1",
+            topicName: "指数定律",
+            problemText: "(2x³)²",
+            officialStepsSummary: "",
+            userChosenAnswer: nil,
+            correctAnswer: "4x⁶"
+        )
+        let key = ctx.storageKey
+        XCTAssertNotEqual(key, "general")
+        XCTAssertEqual(key, ctx.storageKey) // deterministic across re-creation
+
+        let msg = AIChatMessage(role: .user, content: "这一步没看懂")
+        service.saveSession(AITutorChatSession(messages: [msg], draftText: "为什么2也要平方"), for: key)
+
+        let reloadedService = AITutorService(userDefaults: defaults, keyStorage: keyStorage, mediaDirectory: tempDir)
+        let loaded = reloadedService.loadSession(for: key)
+        XCTAssertEqual(loaded.messages.count, 1)
+        XCTAssertEqual(loaded.messages.first?.content, "这一步没看懂")
+        XCTAssertEqual(loaded.draftText, "为什么2也要平方")
+
+        reloadedService.clearSession(for: key)
+        XCTAssertTrue(reloadedService.loadSession(for: key).isEmpty)
+
+        // SSE parser checks
+        XCTAssertEqual(
+            AITutorService.parseSSELine(#"data: {"choices":[{"delta":{"content":"你好"}}]}"#),
+            .delta("你好")
+        )
+        XCTAssertEqual(AITutorService.parseSSELine("data: [DONE]"), .done)
+        XCTAssertEqual(AITutorService.parseSSELine(": keep-alive"), .ignore)
+        XCTAssertEqual(
+            AITutorService.parseSSELine(#"data: {"choices":[{"delta":{}}]}"#),
+            .ignore
+        )
+    }
+
+    func testAITutorLegacyConfigDecodesWithStreamingEnabled() throws {
+        let legacyJSON = """
+        {
+          "providerPreset": "deepSeek",
+          "baseURL": "https://api.deepseek.com/v1",
+          "modelName": "deepseek-chat",
+          "temperature": 0.3,
+          "extraInstruction": ""
+        }
+        """.data(using: .utf8)!
+        let decoded = try JSONDecoder().decode(AIConfiguration.self, from: legacyJSON)
+        XCTAssertTrue(decoded.enableStreaming)
+    }
+
+    func testAITutorVisionPayloadAndMediaStore() async throws {
+        let suiteName = "com.starryskyehk.learnloop.aivision.\(UUID().uuidString)"
+        guard let defaults = UserDefaults(suiteName: suiteName) else {
+            XCTFail("Failed to create isolated UserDefaults")
+            return
+        }
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        let tempDir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("LearnLoopVisionTest-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: tempDir) }
+
+        // Create a tiny test UIImage and save it
+        let renderer = UIGraphicsImageRenderer(size: CGSize(width: 24, height: 24))
+        let testImage = renderer.image { ctx in
+            UIColor.blue.setFill()
+            ctx.fill(CGRect(x: 0, y: 0, width: 24, height: 24))
+        }
+        guard let fileName = AITutorMediaStore.saveImage(testImage, directory: tempDir) else {
+            XCTFail("Failed to save test image")
+            return
+        }
+        XCTAssertNotNil(AITutorMediaStore.loadImage(fileName: fileName, directory: tempDir))
+        XCTAssertTrue(
+            AITutorMediaStore.loadBase64DataURL(fileName: fileName, directory: tempDir)?
+                .hasPrefix("data:image/jpeg;base64,") == true
+        )
+
+        let config = URLSessionConfiguration.ephemeral
+        config.protocolClasses = [MockAIURLProtocol.self]
+        let mockSession = URLSession(configuration: config)
+        let keyStorage = InMemoryAPIKeyStorage()
+
+        MockAIURLProtocol.handler = { request in
+            if let body = request.httpBody,
+               let bodyStr = String(data: body, encoding: .utf8) {
+                XCTAssertTrue(bodyStr.contains("image_url"))
+                XCTAssertTrue(bodyStr.contains("data:image/jpeg;base64,"))
+            } else if let stream = request.httpBodyStream {
+                stream.open()
+                defer { stream.close() }
+                var data = Data()
+                var buffer = [UInt8](repeating: 0, count: 4096)
+                while stream.hasBytesAvailable {
+                    let count = stream.read(&buffer, maxLength: buffer.count)
+                    if count > 0 {
+                        data.append(buffer, count: count)
+                    } else {
+                        break
+                    }
+                }
+                let bodyStr = String(data: data, encoding: .utf8) ?? ""
+                XCTAssertTrue(bodyStr.contains("image_url"))
+                XCTAssertTrue(bodyStr.contains("data:image/jpeg;base64,"))
+            }
+            let json = """
+            {
+              "choices": [
+                { "message": { "content": "我看到图片里的题目了！" } }
+              ]
+            }
+            """.data(using: .utf8)!
+            let response = HTTPURLResponse(
+                url: request.url!,
+                statusCode: 200,
+                httpVersion: nil,
+                headerFields: nil
+            )!
+            return (response, json)
+        }
+
+        let service = AITutorService(
+            userDefaults: defaults,
+            keyStorage: keyStorage,
+            session: mockSession,
+            mediaDirectory: tempDir
+        )
+        service.saveConfiguration(config: .default, newAPIKey: "sk-vision-test")
+
+        let reply = try await service.sendChat(
+            history: [AIChatMessage(role: .user, content: "帮我看看这题", imageFileName: fileName)],
+            context: .general
+        )
+        XCTAssertTrue(reply.contains("题目"))
     }
 }
 
